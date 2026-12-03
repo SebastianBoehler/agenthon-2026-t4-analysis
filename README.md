@@ -32,7 +32,7 @@ public example units, the reference baselines, the local scorer and the checkers
 
 The [agent README](baselines/vector_agent/README.md) gives every rule in detail.
 [ARTIFACT_PROVENANCE.md](baselines/vector_agent/ARTIFACT_PROVENANCE.md) records how each constant was
-chosen and what data each choice used.
+chosen and what data each choice used. The [experiment lineage](docs/experiment-lineage.md) records development checks, alternatives that did not make it into the final system, and the limits of the public-practice evidence.
 
 ## Reproducing the submission
 
