@@ -1,0 +1,8 @@
+{
+ "i": 11,
+ "secs": 2.9,
+ "prompt_chars": 55454,
+ "temperature": 0.7,
+ "error": null,
+ "reply": "{\"entity_id\": \"AAPL\", \"analysis\": \"Abnormal return = stock return minus SPY return over 2024-02-01 close to 2024-02-02 close. Baseline: 0% (no change). Signals: No earnings guidance or specific forward-looking statements in 10-K/8-K filings before cutoff; historical volatility suggests typical daily move ~2-3%. Abnormal return likely small given absence of material news. Expected change near 0%. Sigma: 2.5% based on typical single-day stock volatility around earnings.\", \"baseline\": 0, \"point_forecast\": 0.0, \"level_forecast\": null, \"base_value\": null, \"sigma\": 2.5, \"lo\": -4.1, \"hi\": 4.1, \"label\": \"flat\", \"probability\": 0.6, \"evidence\": [{\"doc_id\": \"E2\", \"quote\": \"The Company expects to make further business changes in the future, including as a result of legislative initiatives impacting the App Store, such as the European Union (\u201cEU\u201d) Digital Markets Act, which the Company is required to comply with by March 2024.\"}]}"
+}

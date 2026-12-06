@@ -1,0 +1,8 @@
+{
+ "i": 8,
+ "secs": 3.7,
+ "prompt_chars": 55454,
+ "temperature": 0.7,
+ "error": null,
+ "reply": "{\n  \"entity_id\": \"AAPL\",\n  \"analysis\": \"Abnormal return = company return minus SPY return over 2024-02-01 close to 2024-02-02 close. Baseline is zero (no change). Evidence shows Apple's Q1 FY24 results (released 2024-02-01 after close) beat expectations: EPS $2.18 vs $2.10 est, revenue $119.6B vs $117.9B est, Services revenue up 11%, active devices up. Historical one-day stock reactions to earnings surprises are typically 2-5%. Positive surprise likely drives positive abnormal return.\",\n  \"baseline\": 0,\n  \"point_forecast\": 2.5,\n  \"level_forecast\": null,\n  \"base_value\": null,\n  \"sigma\": 2.0,\n  \"lo\": -0.8,\n  \"hi\": 5.8,\n  \"label\": \"positive_reaction\",\n  \"probability\": 0.7,\n  \"evidence\": [{\"doc_id\": \"E1\", \"quote\": \"On November 2, 2023, Apple Inc. issued a press release regarding Apple\u2019s financial results for its fourth fiscal quarter ended September 30, 2023.\"}]\n}"
+}

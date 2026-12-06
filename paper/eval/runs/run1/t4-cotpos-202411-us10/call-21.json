@@ -1,0 +1,8 @@
+{
+ "i": 21,
+ "secs": 2.4,
+ "prompt_chars": 66840,
+ "temperature": 0.7,
+ "error": null,
+ "reply": "{\"predictions\": [{\"entity_id\": \"CORN_CBT\", \"analysis\": \"net_positioning_change_pct_oi: baseline +1.09; recent net % OI rose from -4.38 to +1.09 over 4wks (+5.47ppt). Election/FOMC likely unwind crowded longs; mean reversion suggests decline. Forecast -2ppt change.\", \"baseline\": 1.09, \"point_forecast\": -0.91, \"level_forecast\": 0.18, \"base_value\": null, \"sigma\": 1.5, \"lo\": -3.0, \"hi\": 1.2, \"evidence\": [{\"doc_id\": \"COT_CORN_CBT_20241025\", \"quote\": \"Over the four reports from 2024-09-24 to 2024-10-22, the net position moved by +82,062 contracts (from -64,222 to +17,840).\"}]}]}"
+}

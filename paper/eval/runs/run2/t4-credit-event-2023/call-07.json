@@ -1,0 +1,8 @@
+{
+ "i": 7,
+ "secs": 8.6,
+ "prompt_chars": 93683,
+ "temperature": 0.7,
+ "error": null,
+ "reply": "{\n  \"predictions\": [\n    {\n      \"entity_id\": \"RAD\",\n      \"analysis\": \"Credit event probability: high due to significant net losses ($508.6M 39wks), goodwill impairment ($252.2M), high indebtedness, and covenant risks. Liquidity of $1.32B provides buffer but declining trends and debt maturities increase near-term stress.\",\n      \"baseline\": 0.05,\n      \"point_forecast\": 0.35,\n      \"level_forecast\": null,\n      \"base_value\": null,\n      \"sigma\": 0.25,\n      \"lo\": 0.05,\n      \"hi\": 0.65,\n      \"label\": \"no_event\",\n      \"probability\": 0.65,\n      \"evidence\": [\n        {\n          \"doc_id\": \"EDGAR_0000084129_10Q_20230104\",\n          \"quote\": \"Our net loss for the thirty-nine week period ended November 26, 2022 was $508.6 million\"\n        }\n      ]\n    },\n    {\n      \"entity_id\": \"WBA\",\n      \"analysis\": \"Credit event probability: low. Strong liquidity ($2.0B cash), compliance with debt covenants, and access to credit facilities support stability. Net loss in 6M reflects non-cash items and strategic investments, not operational insolvency.\",\n      \"baseline\": 0.02,\n      \"point_forecast\": 0.10,\n      \"level_forecast\": null,\n      \"base_value\": null,\n      \"sigma\": 0.08,\n      \"lo\": 0.01,\n      \"hi\": 0.19,\n      \"label\": \"no_event\",\n      \"probability\": 0.90,\n      \"evidence\": [\n        {\n          \"doc_id\": \"EDGAR_0001618921_10Q_20230328\",\n          \"quote\": \"Cash, cash equivalents, marketable securities and restricted cash were $2.0 billion\"\n        }\n      ]\n    }\n  ]\n}"
+}

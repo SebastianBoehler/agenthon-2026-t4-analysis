@@ -1,0 +1,8 @@
+{
+ "i": 16,
+ "secs": 2.3,
+ "prompt_chars": 55781,
+ "temperature": 0.7,
+ "error": null,
+ "reply": "{\"entity_id\": \"META\", \"analysis\": \"Abnormal return = company total return minus SPY return over 2024-02-01 close to 2024-02-02 close. Baseline: 0% (no change). Signals: Q3 2023 results show strong growth - revenue up 23% YoY, income from operations up 143% YoY, net income $11.58B (up from $4.39B), EPS $4.39 (up from $1.64). Family daily active people up 7% YoY. These indicate better-than-expected earnings likely to drive positive price reaction. Typical one-day earnings reaction for large caps is 3-10%, suggesting sigma ~5%. Expected abnormal return ~3.5%.\", \"baseline\": 0, \"point_forecast\": 3.5, \"level_forecast\": null, \"base_value\": null, \"sigma\": 5.0, \"lo\": -4.7, \"hi\": 11.7, \"label\": \"positive_reaction\", \"probability\": 0.7, \"evidence\": [{\"doc_id\": \"E15\", \"quote\": \"Income from operations for the third quarter of 2023 was $13.75 billion, an increase of $8.08 billion, or 143%, compared to the third quarter of 2022.\"}]}"
+}

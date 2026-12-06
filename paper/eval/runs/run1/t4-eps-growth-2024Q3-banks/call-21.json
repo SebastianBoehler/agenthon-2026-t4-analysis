@@ -1,0 +1,8 @@
+{
+ "i": 21,
+ "secs": 3.9,
+ "prompt_chars": 93108,
+ "temperature": 0.7,
+ "error": null,
+ "reply": "{\n  \"predictions\": [\n    {\n      \"entity_id\": \"BAC\",\n      \"analysis\": \"YoY EPS growth in percent; base value 0.9; baseline 0; Q3 2024 EPS expected to be flat to slightly down due to higher provisions and expenses offsetting NII and fee growth; point forecast -5% implies EPS ~0.855; sigma 10 based on historical quarterly EPS volatility.\",\n      \"baseline\": 0,\n      \"point_forecast\": -5,\n      \"level_forecast\": 0.855,\n      \"base_value\": 0.9,\n      \"latest_level\": 0.83,\n      \"sigma\": 10,\n      \"lo\": -21.45,\n      \"hi\": 11.45,\n      \"evidence\": [\n        {\n          \"doc_id\": \"EDGAR_0000070858_10Q_20240730\",\n          \"quote\": \"Net income was $6.9 billion and $13.6 billion, or $0.83 and $1.59 per diluted share, for the three and six months ended June 30, 2024\"\n        }\n      ]\n    },\n    {\n      \"entity_id\": \"C\",\n      \"analysis\": \"YoY EPS growth in percent; base value 1.63; baseline 0; Q3 2024 EPS expected up modestly from revenue growth and lower expenses; point forecast 10% implies EPS ~1.793; sigma 12 based on historical quarterly EPS volatility.\",\n      \"baseline\": 0,\n      \"point_forecast\": 10,\n      \"level_forecast\": 1.793,\n      \"base_value\": 1.63,\n      \"latest_level\": 1.52,\n      \"sigma\": 12,\n      \"lo\": -9.74,\n      \"hi\": 29.74,\n      \"evidence\": [\n        {\n          \"doc_id\": \"EDGAR_0000831001_10Q_20240802\",\n          \"quote\": \"Net income increased 10% versus the prior-year period, as the higher revenues and the lower expenses more than offset the higher cost of credit.\"\n        }\n      ]\n    }\n  ]\n}"
+}

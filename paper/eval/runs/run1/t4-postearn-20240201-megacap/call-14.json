@@ -1,0 +1,8 @@
+{
+ "i": 14,
+ "secs": 3.4,
+ "prompt_chars": 55454,
+ "temperature": 0.7,
+ "error": null,
+ "reply": "{\n  \"entity_id\": \"AAPL\",\n  \"analysis\": \"Abnormal return = (company total return from 2024-02-01 close to 2024-02-02 close) minus SPY return. Baseline: 0% (no change). No explicit earnings guidance in evidence; historical volatility suggests typical one-day earnings move ~3-10%. Recent trends show mixed signals: Services growth (+9%) offset by product declines, FX headwinds, and regulatory risks. No strong directional signal.\",\n  \"baseline\": 0,\n  \"point_forecast\": 0,\n  \"level_forecast\": null,\n  \"base_value\": null,\n  \"sigma\": 5,\n  \"lo\": -8.225,\n  \"hi\": 8.225,\n  \"label\": \"flat\",\n  \"probability\": 0.6,\n  \"evidence\": [{\"doc_id\": \"E10\", \"quote\": \"Services net sales increased 9% or $7.1 billion during 2023 compared to 2022\"}]\n}"
+}

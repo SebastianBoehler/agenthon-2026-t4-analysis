@@ -1,0 +1,8 @@
+{
+ "i": 13,
+ "secs": 4.2,
+ "prompt_chars": 93108,
+ "temperature": 0.7,
+ "error": null,
+ "reply": "{\n  \"predictions\": [\n    {\n      \"entity_id\": \"BAC\",\n      \"analysis\": \"YoY EPS growth in percent; base value 0.9; baseline 0; latest_level 0.83; signals: NII down 4%, provision up $383M, noninterest income up from fees and investment banking, expense up slightly; expect modest EPS decline vs prior year; typical quarterly EPS change ~0.05; sigma 0.06.\",\n      \"baseline\": 0,\n      \"point_forecast\": -7.8,\n      \"level_forecast\": 0.83,\n      \"base_value\": 0.9,\n      \"latest_level\": 0.83,\n      \"sigma\": 0.06,\n      \"lo\": -16.0,\n      \"hi\": 0.4,\n      \"evidence\": [\n        {\n          \"doc_id\": \"EDGAR_0000070858_10Q_20240730\",\n          \"quote\": \"Net income was $6.9 billion and $13.6 billion, or $0.83 and $1.59 per diluted share, for the three and six months ended June 30, 2024\"\n        }\n      ]\n    },\n    {\n      \"entity_id\": \"C\",\n      \"analysis\": \"YoY EPS growth in percent; base value 1.63; baseline 0; latest_level 1.52; signals: revenue up 4%, expenses down 2%, credit benefit, tax rate down; expect EPS growth vs prior year; typical quarterly EPS change ~0.10; sigma 0.15.\",\n      \"baseline\": 0,\n      \"point_forecast\": -6.7,\n      \"level_forecast\": 1.52,\n      \"base_value\": 1.63,\n      \"latest_level\": 1.52,\n      \"sigma\": 0.15,\n      \"lo\": -30.4,\n      \"hi\": 17.0,\n      \"evidence\": [\n        {\n          \"doc_id\": \"EDGAR_0000831001_10Q_20240802\",\n          \"quote\": \"Citigroup\u2019s net income $ 3,217 \u00a0 $ 2,915\u00a0 10 \u00a0 % $ 6,588 \u00a0 $ 7,521\u00a0 (12) %\"\n        }\n      ]\n    }\n  ]\n}"
+}

@@ -1,0 +1,252 @@
+{
+ "task_id": "t4-fomc-curve-20240918",
+ "schema_version": "3",
+ "target_type": "regression",
+ "entity_predictions": [
+  {
+   "entity_id": "UST10Y",
+   "point_forecast": -5.0,
+   "interval": {
+    "level": 0.9,
+    "lo": -75.0506,
+    "hi": 65.0506
+   },
+   "claims": [
+    {
+     "doc_id": "RATES_SNAPSHOT_20240919",
+     "span_start": 1343,
+     "span_end": 1448,
+     "claim": "Market-implied paths going into the meeting were more aggressive than the Committee's own projected path."
+    },
+    {
+     "doc_id": "FOMC_SEP_20240918",
+     "span_start": 0,
+     "span_end": 342,
+     "claim": "Summary of Economic Projections, September 18, 2024 (FOMC). Projections of the change in real GDP, the unemployment rate, PCE inflation, and the appropriate federal funds rate, made by FOMC participants in conjunction with the September 17-18, 2024 meeting. Medians, central tendencies, and ranges; June-2024 projections shown for comparison."
+    }
+   ]
+  },
+  {
+   "entity_id": "UST2Y",
+   "point_forecast": -5.0,
+   "interval": {
+    "level": 0.9,
+    "lo": -114.622,
+    "hi": 104.622
+   },
+   "claims": [
+    {
+     "doc_id": "RATES_SNAPSHOT_20240919",
+     "span_start": 1030,
+     "span_end": 1407,
+     "claim": "Positioning context. Treasury yields had already fallen substantially into this meeting as markets priced an easing cycle: the 2-year yield ended 2024-09-19 at 3.59 percent, roughly 120 basis points below its 4.77 percent close on 2024-07-01, and the 2s10s spread recently turned positive after a long inversion. Market-implied paths going into the meeting were more aggressive"
+    },
+    {
+     "doc_id": "FOMC_SEP_20240918",
+     "span_start": 0,
+     "span_end": 342,
+     "claim": "Summary of Economic Projections, September 18, 2024 (FOMC). Projections of the change in real GDP, the unemployment rate, PCE inflation, and the appropriate federal funds rate, made by FOMC participants in conjunction with the September 17-18, 2024 meeting. Medians, central tendencies, and ranges; June-2024 projections shown for comparison."
+    }
+   ]
+  },
+  {
+   "entity_id": "UST30Y",
+   "point_forecast": 0.0,
+   "interval": {
+    "level": 0.9,
+    "lo": -79.6649,
+    "hi": 79.6649
+   },
+   "claims": [
+    {
+     "doc_id": "RATES_SNAPSHOT_20240919",
+     "span_start": 1343,
+     "span_end": 1448,
+     "claim": "Market-implied paths going into the meeting were more aggressive than the Committee's own projected path."
+    },
+    {
+     "doc_id": "FOMC_SEP_20240918",
+     "span_start": 0,
+     "span_end": 342,
+     "claim": "Summary of Economic Projections, September 18, 2024 (FOMC). Projections of the change in real GDP, the unemployment rate, PCE inflation, and the appropriate federal funds rate, made by FOMC participants in conjunction with the September 17-18, 2024 meeting. Medians, central tendencies, and ranges; June-2024 projections shown for comparison."
+    }
+   ]
+  },
+  {
+   "entity_id": "UST3Y",
+   "point_forecast": -8.0,
+   "interval": {
+    "level": 0.9,
+    "lo": -122.487,
+    "hi": 106.487
+   },
+   "claims": [
+    {
+     "doc_id": "FOMC_SEP_20240918",
+     "span_start": 1898,
+     "span_end": 1946,
+     "claim": "Federal funds rate \n 4.4 \n 3.4 \n 2.9 \n 2.9 \n 2.9"
+    },
+    {
+     "doc_id": "FOMC_SEP_20240918",
+     "span_start": 0,
+     "span_end": 342,
+     "claim": "Summary of Economic Projections, September 18, 2024 (FOMC). Projections of the change in real GDP, the unemployment rate, PCE inflation, and the appropriate federal funds rate, made by FOMC participants in conjunction with the September 17-18, 2024 meeting. Medians, central tendencies, and ranges; June-2024 projections shown for comparison."
+    }
+   ]
+  },
+  {
+   "entity_id": "UST5Y",
+   "point_forecast": -5.0,
+   "interval": {
+    "level": 0.9,
+    "lo": -79.0241,
+    "hi": 69.0241
+   },
+   "claims": [
+    {
+     "doc_id": "FOMC_SEP_20240918",
+     "span_start": 1898,
+     "span_end": 1946,
+     "claim": "Federal funds rate \n 4.4 \n 3.4 \n 2.9 \n 2.9 \n 2.9"
+    },
+    {
+     "doc_id": "FOMC_SEP_20240918",
+     "span_start": 0,
+     "span_end": 342,
+     "claim": "Summary of Economic Projections, September 18, 2024 (FOMC). Projections of the change in real GDP, the unemployment rate, PCE inflation, and the appropriate federal funds rate, made by FOMC participants in conjunction with the September 17-18, 2024 meeting. Medians, central tendencies, and ranges; June-2024 projections shown for comparison."
+    }
+   ]
+  },
+  {
+   "entity_id": "UST7Y",
+   "point_forecast": -5.0,
+   "interval": {
+    "level": 0.9,
+    "lo": -78.8767,
+    "hi": 68.8767
+   },
+   "claims": [
+    {
+     "doc_id": "FOMC_SEP_20240918",
+     "span_start": 1898,
+     "span_end": 1946,
+     "claim": "Federal funds rate \n 4.4 \n 3.4 \n 2.9 \n 2.9 \n 2.9"
+    },
+    {
+     "doc_id": "FOMC_SEP_20240918",
+     "span_start": 0,
+     "span_end": 342,
+     "claim": "Summary of Economic Projections, September 18, 2024 (FOMC). Projections of the change in real GDP, the unemployment rate, PCE inflation, and the appropriate federal funds rate, made by FOMC participants in conjunction with the September 17-18, 2024 meeting. Medians, central tendencies, and ranges; June-2024 projections shown for comparison."
+    }
+   ]
+  }
+ ],
+ "evidence_trace": "full-context: 3 admitted documents dated on or before 2024-09-19; 23 House requests; forecasts are medians of sampled House replies; claims quote admitted documents verbatim; reasons 3 reasons.",
+ "notes": {
+  "samples_per_entity": {
+   "UST10Y": 20,
+   "UST2Y": 21,
+   "UST30Y": 20,
+   "UST3Y": 21,
+   "UST5Y": 21,
+   "UST7Y": 20
+  }
+ },
+ "submitted_reasons": [
+  {
+   "reason_id": "r1",
+   "premise": "Positioning context. Treasury yields had already fallen substantially into this meeting as markets priced an easing cycle: the 2-year yield ended 2024-09-19 at 3.59 percent, roughly 120 basis points below its 4.77 percent close on 2024-07-01, and the 2s10s spread recently turned positive after a long inversion. Market-implied paths going into the meeting were more aggressive",
+   "mechanism": "Markets had already priced substantial easing, with the 2-year yield ~120 bps below its July 2024 peak and curve pricing an aggressive cut cycle; SEP median FFR shows 4.4% for 2024 and 3.4% for 2025, implying only ~50 bps of additional cuts beyond what was priced, limiting further downside.",
+   "answer_implication": "UST2Y point_forecast -5.0 bps reflects limited further downside from aggressive pricing; UST10Y -5.0 bps, UST3Y -8.0 bps, UST5Y -5.0 bps, UST7Y -5.0 bps, UST30Y 0.0 bps all consistent with modest additional easing as priced path exceeds SEP path; long end less sensitive, hence UST30Y near zero.",
+   "citations": [
+    {
+     "doc_id": "RATES_SNAPSHOT_20240919",
+     "span_start": 1030,
+     "span_end": 1590
+    },
+    {
+     "doc_id": "FOMC_SEP_20240918",
+     "span_start": 1172,
+     "span_end": 2191
+    }
+   ],
+   "scope": {
+    "entities": [
+     "UST2Y",
+     "UST10Y",
+     "UST3Y",
+     "UST5Y",
+     "UST7Y",
+     "UST30Y"
+    ]
+   }
+  },
+  {
+   "reason_id": "r2",
+   "premise": "be expected to converge under appropriate monetary policy and in the absence of further shocks to the economy. The projections for the federal funds rate are the value of the midpoint of the projected appropriate target range for the federal funds rate or the projected appropriate target level for the federal funds rate at the end of the specified calendar year or over the",
+   "mechanism": "Front-end yields (e.g., 2Y at 3.59%) sit below the SEP median FFR midpoint (4.4% for 2024), indicating policy is restrictive relative to market levels; this suggests room for further cuts, but the gap is partially closed by aggressive pricing, so only modest additional declines expected across curve.",
+   "answer_implication": "UST2Y -5.0 bps and UST3Y -8.0 bps reflect front-end yields below policy midpoint allowing modest declines; UST5Y -5.0 bps, UST7Y -5.0 bps, UST10Y -5.0 bps show transmission to intermediate/longer tenors; UST30Y 0.0 bps as long end less affected by front-end policy gaps.",
+   "citations": [
+    {
+     "doc_id": "FOMC_SEP_20240918",
+     "span_start": 2193,
+     "span_end": 3464
+    },
+    {
+     "doc_id": "FOMC_SEP_20240918",
+     "span_start": 6621,
+     "span_end": 6765
+    },
+    {
+     "doc_id": "RATES_SNAPSHOT_20240919",
+     "span_start": 1030,
+     "span_end": 1590
+    }
+   ],
+   "scope": {
+    "entities": [
+     "UST2Y",
+     "UST3Y",
+     "UST5Y",
+     "UST7Y",
+     "UST10Y",
+     "UST30Y"
+    ]
+   }
+  },
+  {
+   "reason_id": "r3",
+   "premise": "than the Committee's own projected path. The next scheduled FOMC meeting concludes 2024-11-07; the U.S. general election is scheduled for 2024-11-05, inside the inter-meeting window.",
+   "mechanism": "The inter-meeting window includes the U.S. general election (2024-11-05) and the FOMC meeting conclusion (2024-11-07), creating potential volatility; however, markets had already priced in easing, and SEP path limits surprise, so net effect is modest yield changes with election uncertainty balanced by policy clarity.",
+   "answer_implication": "All entities show modest changes (UST2Y -5.0, UST3Y -8.0, UST5Y -5.0, UST7Y -5.0, UST10Y -5.0, UST30Y 0.0) as election and FOMC events in window are offset by pre-priced easing and SEP guidance, preventing large moves.",
+   "citations": [
+    {
+     "doc_id": "RATES_SNAPSHOT_20240919",
+     "span_start": 1030,
+     "span_end": 1590
+    },
+    {
+     "doc_id": "FOMC_STATEMENT_20240918",
+     "span_start": 1966,
+     "span_end": 2390
+    },
+    {
+     "doc_id": "FOMC_SEP_20240918",
+     "span_start": 2193,
+     "span_end": 3464
+    }
+   ],
+   "scope": {
+    "entities": [
+     "UST2Y",
+     "UST3Y",
+     "UST5Y",
+     "UST7Y",
+     "UST10Y",
+     "UST30Y"
+    ]
+   }
+  }
+ ]
+}

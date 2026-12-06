@@ -1,0 +1,8 @@
+{
+ "i": 21,
+ "secs": 4.5,
+ "prompt_chars": 93219,
+ "temperature": 0.7,
+ "error": null,
+ "reply": "{\"predictions\": [{\"entity_id\": \"IBM\", \"analysis\": \"Target: GAAP diluted EPS for Q2 2023 vs prior-year quarter (0.81). Baseline: prior-year quarter EPS 0.81. IBM Q1 2023 diluted EPS was 1.01, up 24.7% YoY, with income from continuing operations up 41.1%. Revenue growth 0.4% as reported, 4.4% constant currency. Operating trends and margin expansion suggest continued improvement. Forecast level: 1.05.\", \"baseline\": 0.81, \"point_forecast\": 1.05, \"level_forecast\": 1.05, \"base_value\": 0.81, \"sigma\": 0.15, \"lo\": 0.80, \"hi\": 1.30, \"label\": \"up\", \"probability\": 0.85, \"evidence\": [{\"doc_id\": \"EDGAR_0000051143_10Q_20230425\", \"quote\": \"Consolidated earnings per share - assuming dilution $ 1.01 $ 0.81 24.7 %\"}]}], \"predictions\": [{\"entity_id\": \"TMO\", \"analysis\": \"Target: GAAP diluted EPS for Q2 2023 vs prior-year quarter (5.61). Baseline: prior-year quarter EPS 5.61. TMO Q1 2023 diluted EPS was 3.32, down 41% YoY from 5.61, driven by lower COVID-19 volumes and restructuring charges. Organic revenue declined 8%. Weak trend suggests continued decline. Forecast level: 3.00.\", \"baseline\": 5.61, \"point_forecast\": 3.00, \"level_forecast\": 3.00, \"base_value\": 5.61, \"sigma\": 0.80, \"lo\": 1.68, \"hi\": 4.32, \"label\": \"down\", \"probability\": 0.90, \"evidence\": [{\"doc_id\": \"EDGAR_0000097745_10Q_20230505\", \"quote\": \"GAAP diluted earnings per share attributable to Thermo Fisher Scientific Inc. 3.32 5.61 (41) %\"}]}]}"
+}

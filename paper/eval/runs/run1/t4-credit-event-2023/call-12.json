@@ -1,0 +1,8 @@
+{
+ "i": 12,
+ "secs": 1.4,
+ "prompt_chars": 52032,
+ "temperature": 0.7,
+ "error": null,
+ "reply": "{\"expected_count\": 2, \"ranking\": [\"BBBY\", \"WE\", \"RAD\", \"YELL\", \"M\", \"WBA\", \"BBY\", \"ODFL\"], \"why\": \"BBBY explicitly states substantial doubt about going concern and covenant defaults. WE has liquidity but high leverage and losses; RAD shows refinancing risk and high debt. Others have stronger liquidity, profits, or no going-concern warnings.\"}"
+}

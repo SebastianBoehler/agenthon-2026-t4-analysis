@@ -1,0 +1,3 @@
+mode=full-context launched={'unit': 20} succeeded={'unit': 20} requests=20 elapsed=37.1s
+wrote paper/eval/runs/run3/t4-fomc-curve-20220728/answer.json: 6 entities, 12 claims, reasons 3 reasons, 44.1s
+ok

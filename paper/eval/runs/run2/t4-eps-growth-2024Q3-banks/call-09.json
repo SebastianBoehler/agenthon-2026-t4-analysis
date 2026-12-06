@@ -1,0 +1,8 @@
+{
+ "i": 9,
+ "secs": 7.7,
+ "prompt_chars": 93108,
+ "temperature": 0.7,
+ "error": null,
+ "reply": "{\"predictions\": [{\"entity_id\": \"BAC\", \"analysis\": \"YoY EPS growth in percent; base value 0.9; baseline 0 (carry forward prior quarter's QoQ change); signals: net interest income down 4% QoQ, provision for credit losses up $383M YoY, investment banking fees up $349M QoQ, asset management fees up $481M QoQ; expected level ~0.77, change -0.13 vs base; sigma 0.15 based on historical quarterly EPS volatility\", \"baseline\": 0, \"point_forecast\": -14.4, \"level_forecast\": 0.77, \"base_value\": 0.9, \"latest_level\": 0.83, \"sigma\": 0.15, \"lo\": -39.0, \"hi\": 10.2, \"evidence\": [{\"doc_id\": \"EDGAR_0000070858_10Q_20240730\", \"quote\": \"Net income was $6.9 billion and $13.6 billion, or $0.83 and $1.59 per diluted share, for the three and six months ended June 30, 2024 compared to $7.4 billion and $15.6 billion, or $0.88 and $1.82 per diluted share, for the same periods in 2023.\"}]}, {\"entity_id\": \"C\", \"analysis\": \"YoY EPS growth in percent; base value 1.63; baseline 0 (carry forward prior quarter's QoQ change); signals: net income up 10% YoY in Q2, revenues up 4%, expenses down 2%, cost of credit benefit vs prior period; expected level ~1.79, change +0.16 vs base; sigma 0.20 based on historical quarterly EPS volatility\", \"baseline\": 0, \"point_forecast\": 9.8, \"level_forecast\": 1.79, \"base_value\": 1.63, \"latest_level\": 1.54, \"sigma\": 0.20, \"lo\": -23.1, \"hi\": 42.7, \"evidence\": [{\"doc_id\": \"EDGAR_0000831001_10Q_20240802\", \"quote\": \"Net income increased 10% versus the prior-year period, as the higher revenues and the lower expenses more than offset the higher cost of credit.\"}]}]}"
+}

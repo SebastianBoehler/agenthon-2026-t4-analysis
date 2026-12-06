@@ -1,0 +1,8 @@
+{
+ "i": 5,
+ "secs": 4.4,
+ "prompt_chars": 55454,
+ "temperature": 0.7,
+ "error": null,
+ "reply": "{\n  \"entity_id\": \"AAPL\",\n  \"analysis\": \"Abnormal return = company total return minus SPY return over 2024-02-01 close to 2024-02-02 close. Baseline is 0% (no change). Earnings release on 2024-02-01 after close; historical one-day reactions to Apple earnings commonly move 3-10%. No specific forward guidance or material changes in evidence suggest abnormal return outside \u00b11%. Expected abnormal return near 0% with typical move size of ~4% (one sigma).\",\n  \"baseline\": 0,\n  \"point_forecast\": 0,\n  \"level_forecast\": null,\n  \"base_value\": null,\n  \"sigma\": 4,\n  \"lo\": -6.58,\n  \"hi\": 6.58,\n  \"label\": \"flat\",\n  \"probability\": 0.68,\n  \"evidence\": [{\"doc_id\": \"E2\", \"quote\": \"The Company expects to make further business changes in the future, including as a result of legislative initiatives impacting the App Store, such as the European Union (\u201cEU\u201d) Digital Markets Act, which the Company is required to comply with by March 2024.\"}]\n}"
+}

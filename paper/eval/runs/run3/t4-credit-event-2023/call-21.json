@@ -1,0 +1,8 @@
+{
+ "i": 21,
+ "secs": 2.7,
+ "prompt_chars": 93072,
+ "temperature": 0.7,
+ "error": null,
+ "reply": "{\"predictions\": [{\"entity_id\": \"M\", \"analysis\": \"Target: credit_event_12m (probability). Baseline: no_event (no prior credit event in table). Signals: strong liquidity ($2.531B ABL availability, $1.615B CFO), investment-grade credit ratings (BBB-/Ba1), manageable debt maturities, no going-concern language. Expect low credit event probability.\", \"baseline\": 0, \"point_forecast\": 0.05, \"level_forecast\": null, \"base_value\": null, \"sigma\": 0.03, \"lo\": 0.01, \"hi\": 0.09, \"label\": \"no_event\", \"probability\": 0.95, \"evidence\": [{\"doc_id\": \"EDGAR_0000794367_10K_20230324\", \"quote\": \"As of January 28, 2023, borrowing capacity of the ABL Credit Facility was $2,935 million... borrowing availability was $2,531 million\"}]}]}"
+}

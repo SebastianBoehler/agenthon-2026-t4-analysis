@@ -1,0 +1,8 @@
+{
+ "i": 11,
+ "secs": 15.1,
+ "prompt_chars": 52032,
+ "temperature": 0.7,
+ "error": null,
+ "reply": "{\n  \"expected_count\": 1,\n  \"ranking\": [\"BBBY\", \"WE\", \"RAD\", \"YELL\", \"M\", \"BBY\", \"WBA\", \"ODFL\"],\n  \"why\": \"BBBY shows explicit going-concern doubt and covenant defaults in Q1 2023 filings, making it the only near-certain credit event candidate. WE has liquidity but high leverage and losses; RAD has refinancing risk; YELL faces margin pressure. Others show adequate coverage, profitability, or no distress signals.\"\n}"
+}

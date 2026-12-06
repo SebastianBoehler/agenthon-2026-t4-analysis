@@ -1,0 +1,8 @@
+{
+ "i": 5,
+ "secs": 5.3,
+ "prompt_chars": 93026,
+ "temperature": 0.7,
+ "error": null,
+ "reply": "{\"predictions\": [{\"entity_id\": \"DOW\", \"analysis\": \"GAAP diluted EPS for quarter ended 2023-06-30 vs prior year quarter ended 2022-06-30. Prior year EPS: $2.26. Baseline: carry forward prior year EPS ($2.26). Q1 2023 EPS was ($0.13) per diluted share, down sharply from $2.11 in Q1 2022. Weak demand, lower prices, and volume declines across segments signal continued weakness in Q2 2023. Expect lower EPS YoY.\", \"baseline\": 2.26, \"point_forecast\": 0.50, \"level_forecast\": null, \"base_value\": null, \"sigma\": 0.80, \"lo\": -0.52, \"hi\": 1.52, \"label\": \"down\", \"probability\": 0.80, \"evidence\": [{\"doc_id\": \"EDGAR_0001751788_10Q_20230426\", \"quote\": \"Earnings (loss) per common share - diluted $ ( 0.13 ) $ 2.11\"}]}, {\"entity_id\": \"HON\", \"analysis\": \"GAAP diluted EPS for quarter ended 2023-06-30 vs prior year quarter ended 2022-06-30. Prior year EPS: $1.84. Baseline: carry forward prior year EPS ($1.84). Q1 2023 EPS was $2.07 diluted, up from $1.64 in Q1 2022. Strong segment profit growth, lower repositioning charges, and pricing power support continued EPS growth in Q2 2023. Expect higher EPS YoY.\", \"baseline\": 1.84, \"point_forecast\": 2.20, \"level_forecast\": null, \"base_value\": null, \"sigma\": 0.30, \"lo\": 1.71, \"hi\": 2.69, \"label\": \"up\", \"probability\": 0.85, \"evidence\": [{\"doc_id\": \"EDGAR_0000773840_10Q_20230427\", \"quote\": \"Earnings per share of common stock\u2014assuming dilution $ 2.07 \u00a0 $ 1.64\"}]}]}"
+}

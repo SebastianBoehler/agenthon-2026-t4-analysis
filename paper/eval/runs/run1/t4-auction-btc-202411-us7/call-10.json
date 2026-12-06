@@ -1,0 +1,8 @@
+{
+ "i": 10,
+ "secs": 3.9,
+ "prompt_chars": 29181,
+ "temperature": 0.7,
+ "error": null,
+ "reply": "{\"predictions\": [{\"entity_id\": \"AUC_10Y_20241105\", \"analysis\": \"Bid-to-cover ratio (level). Baseline 2.48 from latest auction 2024-10-09. Recent mean 2.530, slight mean reversion. Offering size $42B unchanged from prior new issues. Expected ~2.50.\", \"baseline\": 2.48, \"point_forecast\": 2.50, \"level_forecast\": null, \"base_value\": null, \"sigma\": 0.10, \"lo\": 2.34, \"hi\": 2.66, \"evidence\": [{\"doc_id\": \"TDIRECT_AUCTIONS_10Y_20241031\", \"quote\": \"2024-10-09 | 9-Year 10-Month | reopen | 39.0 | 2.48 | 4.066 | 77.6\"}]}]}"
+}

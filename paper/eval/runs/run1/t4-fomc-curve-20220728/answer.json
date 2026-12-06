@@ -1,0 +1,252 @@
+{
+ "task_id": "t4-fomc-curve-20220728",
+ "schema_version": "3",
+ "target_type": "regression",
+ "entity_predictions": [
+  {
+   "entity_id": "UST10Y",
+   "point_forecast": 10.0,
+   "interval": {
+    "level": 0.9,
+    "lo": -34.2673,
+    "hi": 57.4771
+   },
+   "claims": [
+    {
+     "doc_id": "FOMC_STATEMENT_20220727",
+     "span_start": 662,
+     "span_end": 1033,
+     "claim": "The Committee seeks to achieve maximum employment and inflation at the rate of 2 percent over the longer run. In support of these goals, the Committee decided to raise the target range for the federal funds rate to 2-1/4 to 2-1/2 percent and anticipates that ongoing increases in the target range will be appropriate. In addition, the Committee will continue reducing its"
+    },
+    {
+     "doc_id": "FOMC_STATEMENT_20220727",
+     "span_start": 0,
+     "span_end": 83,
+     "claim": "Federal Reserve issues FOMC statement. For release at 2:00 p.m. EDT, July 27, 2022."
+    }
+   ]
+  },
+  {
+   "entity_id": "UST2Y",
+   "point_forecast": 25.0,
+   "interval": {
+    "level": 0.9,
+    "lo": -39.7783,
+    "hi": 103.658
+   },
+   "claims": [
+    {
+     "doc_id": "RATES_SNAPSHOT_20220728",
+     "span_start": 925,
+     "span_end": 1298,
+     "claim": "Curve shape. The curve was flat-to-inverted at the front: the 2-year yield sat above the 10-year yield, a 2s10s spread of about -17 basis points, reflecting a policy rate being pushed up faster than long-run growth and inflation expectations. Front-end yields are the most sensitive to the expected path of the federal funds rate, while long-end yields are anchored more by"
+    },
+    {
+     "doc_id": "FOMC_STATEMENT_20220727",
+     "span_start": 0,
+     "span_end": 83,
+     "claim": "Federal Reserve issues FOMC statement. For release at 2:00 p.m. EDT, July 27, 2022."
+    }
+   ]
+  },
+  {
+   "entity_id": "UST30Y",
+   "point_forecast": 5.0,
+   "interval": {
+    "level": 0.9,
+    "lo": -28.9736,
+    "hi": 42.283
+   },
+   "claims": [
+    {
+     "doc_id": "RATES_SNAPSHOT_20220728",
+     "span_start": 1262,
+     "span_end": 1341,
+     "claim": "long-end yields are anchored more by long-run growth and inflation expectations"
+    },
+    {
+     "doc_id": "FOMC_STATEMENT_20220727",
+     "span_start": 662,
+     "span_end": 1033,
+     "claim": "The Committee seeks to achieve maximum employment and inflation at the rate of 2 percent over the longer run. In support of these goals, the Committee decided to raise the target range for the federal funds rate to 2-1/4 to 2-1/2 percent and anticipates that ongoing increases in the target range will be appropriate. In addition, the Committee will continue reducing its"
+    }
+   ]
+  },
+  {
+   "entity_id": "UST3Y",
+   "point_forecast": 20.0,
+   "interval": {
+    "level": 0.9,
+    "lo": -36.1588,
+    "hi": 85.7158
+   },
+   "claims": [
+    {
+     "doc_id": "RATES_SNAPSHOT_20220728",
+     "span_start": 925,
+     "span_end": 1298,
+     "claim": "Curve shape. The curve was flat-to-inverted at the front: the 2-year yield sat above the 10-year yield, a 2s10s spread of about -17 basis points, reflecting a policy rate being pushed up faster than long-run growth and inflation expectations. Front-end yields are the most sensitive to the expected path of the federal funds rate, while long-end yields are anchored more by"
+    },
+    {
+     "doc_id": "FOMC_STATEMENT_20220727",
+     "span_start": 0,
+     "span_end": 83,
+     "claim": "Federal Reserve issues FOMC statement. For release at 2:00 p.m. EDT, July 27, 2022."
+    }
+   ]
+  },
+  {
+   "entity_id": "UST5Y",
+   "point_forecast": 15.0,
+   "interval": {
+    "level": 0.9,
+    "lo": -33.3339,
+    "hi": 72.7875
+   },
+   "claims": [
+    {
+     "doc_id": "RATES_SNAPSHOT_20220728",
+     "span_start": 925,
+     "span_end": 1298,
+     "claim": "Curve shape. The curve was flat-to-inverted at the front: the 2-year yield sat above the 10-year yield, a 2s10s spread of about -17 basis points, reflecting a policy rate being pushed up faster than long-run growth and inflation expectations. Front-end yields are the most sensitive to the expected path of the federal funds rate, while long-end yields are anchored more by"
+    },
+    {
+     "doc_id": "FOMC_STATEMENT_20220727",
+     "span_start": 0,
+     "span_end": 83,
+     "claim": "Federal Reserve issues FOMC statement. For release at 2:00 p.m. EDT, July 27, 2022."
+    }
+   ]
+  },
+  {
+   "entity_id": "UST7Y",
+   "point_forecast": 12.0,
+   "interval": {
+    "level": 0.9,
+    "lo": -31.183,
+    "hi": 67.623
+   },
+   "claims": [
+    {
+     "doc_id": "RATES_SNAPSHOT_20220728",
+     "span_start": 925,
+     "span_end": 1298,
+     "claim": "Curve shape. The curve was flat-to-inverted at the front: the 2-year yield sat above the 10-year yield, a 2s10s spread of about -17 basis points, reflecting a policy rate being pushed up faster than long-run growth and inflation expectations. Front-end yields are the most sensitive to the expected path of the federal funds rate, while long-end yields are anchored more by"
+    },
+    {
+     "doc_id": "FOMC_STATEMENT_20220727",
+     "span_start": 0,
+     "span_end": 83,
+     "claim": "Federal Reserve issues FOMC statement. For release at 2:00 p.m. EDT, July 27, 2022."
+    }
+   ]
+  }
+ ],
+ "evidence_trace": "full-context: 2 admitted documents dated on or before 2022-07-28; 22 House requests; forecasts are medians of sampled House replies; claims quote admitted documents verbatim; reasons 3 reasons.",
+ "notes": {
+  "samples_per_entity": {
+   "UST10Y": 20,
+   "UST2Y": 20,
+   "UST30Y": 20,
+   "UST3Y": 20,
+   "UST5Y": 20,
+   "UST7Y": 20
+  }
+ },
+ "submitted_reasons": [
+  {
+   "reason_id": "r1",
+   "premise": "Monetary policy. On 2022-07-27 the Federal Open Market Committee raised the target range for the federal funds rate to 2-1/4 to 2-1/2 percent, its second consecutive 75 basis point increase, and signaled that ongoing increases would be appropriate. Inflation remained elevated and the Committee described itself as highly attentive to inflation risks.",
+   "mechanism": "The FOMC raised the federal funds rate to 2.25-2.50% and signaled that ongoing increases would be appropriate, indicating a continued tightening bias. This forward-looking policy stance exerts upward pressure on yields across the curve, as market participants adjust expectations for the future path of short-term rates.",
+   "answer_implication": "UST2Y point_forecast 25.0 bps, UST3Y 20.0 bps, UST5Y 15.0 bps, UST7Y 12.0 bps, UST10Y 10.0 bps, UST30Y 5.0 bps. The policy stance drives the positive sign of yield changes across all maturities, with the magnitude decreasing at longer tenors as reflected in the submitted forecasts.",
+   "citations": [
+    {
+     "doc_id": "RATES_SNAPSHOT_20220728",
+     "span_start": 224,
+     "span_end": 575
+    },
+    {
+     "doc_id": "FOMC_STATEMENT_20220727",
+     "span_start": 1321,
+     "span_end": 1880
+    },
+    {
+     "doc_id": "FOMC_STATEMENT_20220727",
+     "span_start": 662,
+     "span_end": 1319
+    }
+   ],
+   "scope": {
+    "entities": [
+     "UST2Y",
+     "UST3Y",
+     "UST5Y",
+     "UST7Y",
+     "UST10Y",
+     "UST30Y"
+    ]
+   }
+  },
+  {
+   "reason_id": "r2",
+   "premise": "Treasury yields (constant maturity). The 2-year Treasury yield was 2.85 percent. The 3-year Treasury yield was 2.81 percent. The 5-year Treasury yield was 2.69 percent. The 7-year Treasury yield was 2.69 percent. The 10-year Treasury yield was 2.68 percent. The 30-year Treasury yield was 3.02 percent. The 1-year Treasury yield was 2.93 percent.",
+   "mechanism": "The snapshot shows the 2-year yield at 2.85%, 3-year at 2.81%, 5-year and 7-year at 2.69%, 10-year at 2.68%, and 30-year at 3.02%. Yield sensitivity to policy expectations diminishes with maturity, so the same shift in near-term rate expectations produces larger basis point changes at the front end and smaller changes at the long end.",
+   "answer_implication": "UST2Y point_forecast 25.0 bps (highest due to front-end position), UST3Y 20.0 bps, UST5Y and UST7Y 15.0 and 12.0 bps respectively, UST10Y 10.0 bps, UST30Y 5.0 bps (lowest due to long-end anchoring). The submitted values reflect decreasing sensitivity with maturity, consistent with the curve levels in R3.",
+   "citations": [
+    {
+     "doc_id": "RATES_SNAPSHOT_20220728",
+     "span_start": 577,
+     "span_end": 923
+    },
+    {
+     "doc_id": "RATES_SNAPSHOT_20220728",
+     "span_start": 0,
+     "span_end": 222
+    }
+   ],
+   "scope": {
+    "entities": [
+     "UST2Y",
+     "UST3Y",
+     "UST5Y",
+     "UST7Y",
+     "UST10Y",
+     "UST30Y"
+    ]
+   }
+  },
+  {
+   "reason_id": "r3",
+   "premise": "Curve shape. The curve was flat-to-inverted at the front: the 2-year yield sat above the 10-year yield, a 2s10s spread of about -17 basis points, reflecting a policy rate being pushed up faster than long-run growth and inflation expectations. Front-end yields are the most sensitive to the expected path of the federal funds rate, while long-end yields are anchored more by",
+   "mechanism": "The curve was flat-to-inverted at the front, with the 2-year yield above the 10-year yield (2s10s spread of about -17 bps), indicating that front-end yields are driven by near-term policy expectations while long-end yields reflect slower-moving fundamentals. This structure implies that policy-driven moves are largest at the short end and progressively attenuated toward the long end.",
+   "answer_implication": "UST2Y point_forecast 25.0 bps (most sensitive, front-end), UST3Y 20.0 bps, UST5Y 15.0 bps, UST7Y 12.0 bps, UST10Y 10.0 bps (moderate sensitivity, mid-to-long end), UST30Y 5.0 bps (least sensitive, long-end anchored). The forecast magnitudes align with the sensitivity gradient described in R5, where front-end yields react most to policy path and long-end yields are anchored by long-run expectations.",
+   "citations": [
+    {
+     "doc_id": "RATES_SNAPSHOT_20220728",
+     "span_start": 925,
+     "span_end": 1342
+    },
+    {
+     "doc_id": "FOMC_STATEMENT_20220727",
+     "span_start": 662,
+     "span_end": 1319
+    },
+    {
+     "doc_id": "FOMC_STATEMENT_20220727",
+     "span_start": 1321,
+     "span_end": 1880
+    }
+   ],
+   "scope": {
+    "entities": [
+     "UST2Y",
+     "UST3Y",
+     "UST5Y",
+     "UST7Y",
+     "UST10Y",
+     "UST30Y"
+    ]
+   }
+  }
+ ]
+}

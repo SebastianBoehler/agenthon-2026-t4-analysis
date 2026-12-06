@@ -1,0 +1,67 @@
+{
+  "unit_id": "t4-postearn-20240201-megacap",
+  "target": "earnings_reaction",
+  "retrieved": "2026-10-07",
+  "entities": {
+    "AAPL": {
+      "value": -1.5933,
+      "label": "negative_reaction",
+      "inputs": {
+        "close_2024_01_31": 184.4,
+        "task_pre_earnings_close_2024_01_31": 184.4,
+        "close_2024_02_01": 186.86,
+        "close_2024_02_02": 185.85,
+        "stock_return_pct": -0.540512,
+        "spy_close_2024_02_01": 489.2,
+        "spy_close_2024_02_02": 494.35,
+        "spy_return_pct": 1.052739,
+        "spy_nav_2024_02_01": 489.131264,
+        "spy_nav_2024_02_02": 494.373354,
+        "dividends_in_window": false,
+        "formula": "(close_0202/close_0201 - 1)*100 - (spy_close_0202/spy_close_0201 - 1)*100"
+      },
+      "source": "https://api.nasdaq.com/api/quote/AAPL/historical?assetclass=stocks&fromdate=2021-10-08&limit=9999&todate=2026-10-06",
+      "notes": "Unadjusted official closes from Nasdaq historical quotes API (2024-01-31 close matches task's pre_earnings_close exactly, confirming no split/dividend adjustment). Price return = total return because no ex-dividend date falls in (2024-02-01, 2024-02-02]. AAPL dividend $0.24 declared 2024-02-01, record 2024-02-12, payable 2024-02-15 (Apple 8-K Ex.99.1 https://www.sec.gov/Archives/edgar/data/320193/000032019324000005/a8-kex991q1202412302023.htm); ex-date 2024-02-09 per Nasdaq dividend history -> outside window. SPY ex-dates 2023-12-15 and 2024-03-15 per State Street SPDR historical distributions file (https://www.ssga.com/library-content/products/fund-data/etfs/us/spdr-etf-historical-distributions.xlsx) -> none in window; SPY closes from https://api.nasdaq.com/api/quote/SPY/historical?assetclass=etf&fromdate=2021-10-08&limit=9999&todate=2026-10-06; cross-check with SSGA NAV history (navhist-us-en-spy.xlsx) gives SPY NAV return 1.0717% vs market-price 1.0527% (label unaffected). Stooq CSV was behind a JS bot check and Yahoo was rate-limited, so no third price source; Nasdaq is the primary listing exchange for AAPL/AMZN/META. Unrounded abnormal return = -1.593251%."
+    },
+    "AMZN": {
+      "value": 6.8139,
+      "label": "positive_reaction",
+      "inputs": {
+        "close_2024_01_31": 155.2,
+        "task_pre_earnings_close_2024_01_31": 155.2,
+        "close_2024_02_01": 159.28,
+        "close_2024_02_02": 171.81,
+        "stock_return_pct": 7.86665,
+        "spy_close_2024_02_01": 489.2,
+        "spy_close_2024_02_02": 494.35,
+        "spy_return_pct": 1.052739,
+        "spy_nav_2024_02_01": 489.131264,
+        "spy_nav_2024_02_02": 494.373354,
+        "dividends_in_window": false,
+        "formula": "(close_0202/close_0201 - 1)*100 - (spy_close_0202/spy_close_0201 - 1)*100"
+      },
+      "source": "https://api.nasdaq.com/api/quote/AMZN/historical?assetclass=stocks&fromdate=2021-10-08&limit=9999&todate=2026-10-06",
+      "notes": "Unadjusted official closes from Nasdaq historical quotes API (2024-01-31 close matches task's pre_earnings_close exactly, confirming no split/dividend adjustment). Price return = total return because no ex-dividend date falls in (2024-02-01, 2024-02-02]. AMZN paid no cash dividend (Nasdaq dividend history empty) -> no ex-date in window. SPY ex-dates 2023-12-15 and 2024-03-15 per State Street SPDR historical distributions file (https://www.ssga.com/library-content/products/fund-data/etfs/us/spdr-etf-historical-distributions.xlsx) -> none in window; SPY closes from https://api.nasdaq.com/api/quote/SPY/historical?assetclass=etf&fromdate=2021-10-08&limit=9999&todate=2026-10-06; cross-check with SSGA NAV history (navhist-us-en-spy.xlsx) gives SPY NAV return 1.0717% vs market-price 1.0527% (label unaffected). Stooq CSV was behind a JS bot check and Yahoo was rate-limited, so no third price source; Nasdaq is the primary listing exchange for AAPL/AMZN/META. Unrounded abnormal return = 6.813911%."
+    },
+    "META": {
+      "value": 19.2649,
+      "label": "positive_reaction",
+      "inputs": {
+        "close_2024_01_31": 390.14,
+        "task_pre_earnings_close_2024_01_31": 390.14,
+        "close_2024_02_01": 394.78,
+        "close_2024_02_02": 474.99,
+        "stock_return_pct": 20.317645,
+        "spy_close_2024_02_01": 489.2,
+        "spy_close_2024_02_02": 494.35,
+        "spy_return_pct": 1.052739,
+        "spy_nav_2024_02_01": 489.131264,
+        "spy_nav_2024_02_02": 494.373354,
+        "dividends_in_window": false,
+        "formula": "(close_0202/close_0201 - 1)*100 - (spy_close_0202/spy_close_0201 - 1)*100"
+      },
+      "source": "https://api.nasdaq.com/api/quote/META/historical?assetclass=stocks&fromdate=2021-10-08&limit=9999&todate=2026-10-06",
+      "notes": "Unadjusted official closes from Nasdaq historical quotes API (2024-01-31 close matches task's pre_earnings_close exactly, confirming no split/dividend adjustment). Price return = total return because no ex-dividend date falls in (2024-02-01, 2024-02-02]. META first-ever dividend $0.50 declared 2024-02-01, record 2024-02-22, payable 2024-03-26 (Meta 8-K https://www.sec.gov/Archives/edgar/data/1326801/000132680124000010/meta-20240201.htm); ex-date 2024-02-21 per Nasdaq dividend history -> outside window. SPY ex-dates 2023-12-15 and 2024-03-15 per State Street SPDR historical distributions file (https://www.ssga.com/library-content/products/fund-data/etfs/us/spdr-etf-historical-distributions.xlsx) -> none in window; SPY closes from https://api.nasdaq.com/api/quote/SPY/historical?assetclass=etf&fromdate=2021-10-08&limit=9999&todate=2026-10-06; cross-check with SSGA NAV history (navhist-us-en-spy.xlsx) gives SPY NAV return 1.0717% vs market-price 1.0527% (label unaffected). Stooq CSV was behind a JS bot check and Yahoo was rate-limited, so no third price source; Nasdaq is the primary listing exchange for AAPL/AMZN/META. Unrounded abnormal return = 19.264906%."
+    }
+  }
+}

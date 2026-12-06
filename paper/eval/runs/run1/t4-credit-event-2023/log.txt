@@ -1,0 +1,4 @@
+mode=retrieval launched={'group': 18, 'cohort': 3} succeeded={'group': 18, 'cohort': 3} requests=21 elapsed=51.8s
+  cohort: k=2 from counts [2.0, 2.0, 2.0]
+wrote paper/eval/runs/run1/t4-credit-event-2023/answer.json: 8 entities, 16 claims, reasons 3 reasons, 58.2s
+ok

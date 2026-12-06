@@ -1,0 +1,8 @@
+{
+ "i": 11,
+ "secs": 2.8,
+ "prompt_chars": 55454,
+ "temperature": 0.7,
+ "error": null,
+ "reply": "{\n  \"entity_id\": \"AAPL\",\n  \"analysis\": \"Abnormal return = (company total return from 2024-02-01 close to 2024-02-02 close) minus SPY return. Baseline: 0% (naive carryforward of no change). Evidence shows Apple's Q4 FY2023 results (released 2023-11-02) indicated total net sales decreased 3% year-over-year due to foreign currency weakness, partially offset by Services growth. No specific guidance or forward-looking statements about Q1 FY2024 (relevant to 2024-02-01 earnings) are present in the frozen corpus. Typical one-day stock reaction to earnings releases for large-cap tech stocks is 3-10%, suggesting sigma ~5%. Absent directional signals, forecast remains near baseline.\",\n  \"baseline\": 0,\n  \"point_forecast\": 0,\n  \"level_forecast\": null,\n  \"base_value\": null,\n  \"sigma\": 5,\n  \"lo\": -8.225,\n  \"hi\": 8.225,\n  \"label\": \"flat\",\n  \"probability\": 0.68,\n  \"evidence\": [{\"doc_id\": \"E9\", \"quote\": \"The Company\u2019s total net sales were $383.3 billion and net income was $97.0 billion during 2023. The Company\u2019s total net sales decreased 3% or $11.0 billion during 2023 compared to 2022.\"}]\n}"
+}

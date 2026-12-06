@@ -1,0 +1,321 @@
+{
+ "task_id": "t4-eps-growth-2024Q3-banks",
+ "schema_version": "3",
+ "target_type": "regression",
+ "entity_predictions": [
+  {
+   "entity_id": "BAC",
+   "point_forecast": -6.66667,
+   "interval": {
+    "level": 0.9,
+    "lo": -48.6953,
+    "hi": 31.9399
+   },
+   "claims": [
+    {
+     "doc_id": "EDGAR_0000070858_10Q_20240730",
+     "span_start": 22353,
+     "span_end": 22598,
+     "claim": "Net income was $6.9 billion and $13.6 billion, or $0.83 and $1.59 per diluted share, for the three and six months ended June 30, 2024 compared to $7.4 billion and $15.6 billion, or $0.88 and $1.82 per diluted share, for the same periods in 2023."
+    },
+    {
+     "doc_id": "EDGAR_0000070858_10Q_20240730",
+     "span_start": 68501,
+     "span_end": 68875,
+     "claim": "The increase in client balances was primarily due to the impact of higher end-of-period market valuations and positive net client flows. 15 Bank of America Global Banking Three Months Ended June 30 Six Months Ended June 30 (Dollars in millions) 2024 2023 % Change 2024 2023 % Change Net interest income $ 3,275 \u00a0 $ 3,690\u00a0 (11) % $ 6,735 \u00a0 $ 7,597\u00a0 (11) % Noninterest income:"
+    }
+   ]
+  },
+  {
+   "entity_id": "C",
+   "point_forecast": 9.90798,
+   "interval": {
+    "level": 0.9,
+    "lo": -38.2816,
+    "hi": 42.6655
+   },
+   "claims": [
+    {
+     "doc_id": "EDGAR_0000831001_10Q_20240802",
+     "span_start": 14137,
+     "span_end": 14281,
+     "claim": "Net income increased 10% versus the prior-year period, as the higher revenues and the lower expenses more than offset the higher cost of credit."
+    },
+    {
+     "doc_id": "EDGAR_0000831001_10Q_20240802",
+     "span_start": 343407,
+     "span_end": 343782,
+     "claim": "Value Elections 211 Note 25\u2014Guarantees and Commitments 215 Note 26\u2014Leases 218 Note 27\u2014Contingencies 219 Note 28\u2014Subsidiary Guarantees 221 101 CONSOLIDATED FINANCIAL STATEMENTS CONSOLIDATED STATEMENT OF INCOME (UNAUDITED) Citigroup\u00a0Inc. and Subsidiaries Three Months Ended June 30, Six Months Ended June 30, In millions of dollars, except per share amounts 2024 2023 2024 2023"
+    }
+   ]
+  },
+  {
+   "entity_id": "GS",
+   "point_forecast": 50.0,
+   "interval": {
+    "level": 0.9,
+    "lo": -19.379,
+    "hi": 89.5989
+   },
+   "claims": [
+    {
+     "doc_id": "EDGAR_0000886982_10Q_20240802",
+     "span_start": 466856,
+     "span_end": 466989,
+     "claim": "Diluted earnings per common share (EPS) was $8.62 for the second quarter of 2024, compared with $3.08 for the second quarter of 2023."
+    },
+    {
+     "doc_id": "EDGAR_0000886982_10Q_20240802",
+     "span_start": 496509,
+     "span_end": 496888,
+     "claim": "Three Months Ended June Six Months Ended June $ in millions 2024 2023 2024 2023 Investment banking $ 1,733 \u00a0 $ 1,432\u00a0 $ 3,818 \u00a0 $ 3,010\u00a0 Investment management 2,533 \u00a0 2,356\u00a0 5,024 \u00a0 4,645\u00a0 Commissions and fees 1,051 \u00a0 893\u00a0 2,128 \u00a0 1,981\u00a0 Market making 4,225 \u00a0 4,351\u00a0 10,217 \u00a0 9,784\u00a0 Other principal transactions 947 \u00a0 179\u00a0 1,907 \u00a0 234\u00a0 Total non-interest revenues 10,489 \u00a0 9,211\u00a0"
+    }
+   ]
+  },
+  {
+   "entity_id": "JPM",
+   "point_forecast": 24.9423,
+   "interval": {
+    "level": 0.9,
+    "lo": -25.506,
+    "hi": 103.26
+   },
+   "claims": [
+    {
+     "doc_id": "EDGAR_0000019617_10Q_20240802",
+     "span_start": 17186,
+     "span_end": 17246,
+     "claim": "Diluted earnings per share 6.12 \u00a0 4.75\u00a0 29\u00a0 10.56 \u00a0 8.85\u00a0 19"
+    },
+    {
+     "doc_id": "EDGAR_0000019617_10Q_20240802",
+     "span_start": 16493,
+     "span_end": 16865,
+     "claim": "Financial performance of JPMorgan Chase (unaudited) As of or for the period ended, (in millions, except per share data and ratios) Three months ended June 30, Six months ended June 30, 2024 2023 Change 2024 2023 Change Selected income statement data Noninterest revenue $ 27,454 \u00a0 $ 19,528\u00a0 41\u00a0 % $ 46,306 \u00a0 $ 37,166\u00a0 25\u00a0 % Net interest income 22,746 \u00a0 21,779\u00a0 4\u00a0 45,828 \u00a0"
+    }
+   ]
+  },
+  {
+   "entity_id": "MS",
+   "point_forecast": 39.1304,
+   "interval": {
+    "level": 0.9,
+    "lo": -12.5069,
+    "hi": 92.2809
+   },
+   "claims": [
+    {
+     "doc_id": "EDGAR_0000895421_10Q_20240805",
+     "span_start": 15992,
+     "span_end": 16106,
+     "claim": "Diluted earnings per common share was $1.82, which increased by 47% compared with $1.24 in the prior year quarter."
+    },
+    {
+     "doc_id": "EDGAR_0000895421_10Q_20240805",
+     "span_start": 326852,
+     "span_end": 327229,
+     "claim": "Morgan Stanley $ 1,520 \u00a0 $ 1,403 \u00a0 $ 165 \u00a0 $ ( 12 ) $ 3,076 \u00a0 75 June 2024 Form 10-Q Table of Contents Notes to Consolidated Financial Statements (Unaudited) \u00a0 Three Months Ended June 30, 2023 $ in millions IS WM IM I/E Total Investment banking $ 1,075 \u00a0 $ 109 \u00a0 $ \u2014 \u00a0 $ ( 29 ) $ 1,155 \u00a0 Trading 3,594 \u00a0 208 \u00a0 ( 10 ) 10 \u00a0 3,802 \u00a0 Investments 23 \u00a0 22 \u00a0 50 \u00a0 \u2014 \u00a0 95 \u00a0 Commissions"
+    }
+   ]
+  },
+  {
+   "entity_id": "PNC",
+   "point_forecast": 5.0,
+   "interval": {
+    "level": 0.9,
+    "lo": -36.7834,
+    "hi": 37.9659
+   },
+   "claims": [
+    {
+     "doc_id": "EDGAR_0000713676_10Q_20240802",
+     "span_start": 163498,
+     "span_end": 163877,
+     "claim": "Net income attributable to noncontrolling interests 18 \u00a0 17 \u00a0 32 \u00a0 34 \u00a0 Preferred stock dividends 95 \u00a0 127 \u00a0 176 \u00a0 195 \u00a0 Preferred stock discount accretion and redemptions 2 \u00a0 2 \u00a0 4 \u00a0 4 \u00a0 Net income attributable to common shareholders $ 1,362 \u00a0 $ 1,354 \u00a0 $ 2,609 \u00a0 $ 2,961 \u00a0 Earnings Per Common Share Basic $ 3.39 \u00a0 $ 3.36 \u00a0 $ 6.49 \u00a0 $ 7.35 \u00a0 Diluted $ 3.39 \u00a0 $ 3.36 \u00a0 $ 6.48 \u00a0 $"
+    },
+    {
+     "doc_id": "EDGAR_0000713676_10Q_20240802",
+     "span_start": 212977,
+     "span_end": 213167,
+     "claim": "The PNC Financial Services Group, Inc. \u2013 Form 10-Q 59\u00a0 \u00a0 Table 46 presents the weighted average financial effect of FDMs granted during the three and six months ended June\u00a030, 2024 and 2023."
+    }
+   ]
+  },
+  {
+   "entity_id": "USB",
+   "point_forecast": 15.3846,
+   "interval": {
+    "level": 0.9,
+    "lo": -12.7588,
+    "hi": 35.9935
+   },
+   "claims": [
+    {
+     "doc_id": "EDGAR_0000036104_10Q_20240806",
+     "span_start": 229598,
+     "span_end": 229757,
+     "claim": "Three Months Ended June 30 Six Months Ended June 30 (Dollars and Shares in Millions, Except Per Share Data) 2024 2023 2024 2023 Net income attributable to U.S."
+    },
+    {
+     "doc_id": "EDGAR_0000036104_10Q_20240806",
+     "span_start": 200926,
+     "span_end": 201304,
+     "claim": "Three Months Ended June 30 Weighted-Average Interest Rate Reduction Weighted-Average Months of Term Extension 2024 Commercial (a) 20.6 \u00a0 % 5 Commercial real estate 2.2 \u00a0 8 Residential mortgages .5 \u00a0 86 Credit card 16.3 \u00a0 \u2014 Other retail 7.6 \u00a0 5 Loans purchased from GNMA mortgage pools .5 \u00a0 119 2023 Commercial 21.3 \u00a0 % 8 Commercial real estate \u2014 \u00a0 10 Residential mortgages 1.4 \u00a0"
+    }
+   ]
+  },
+  {
+   "entity_id": "WFC",
+   "point_forecast": 6.0,
+   "interval": {
+    "level": 0.9,
+    "lo": -38.8744,
+    "hi": 21.0008
+   },
+   "claims": [
+    {
+     "doc_id": "EDGAR_0000072971_10Q_20240801",
+     "span_start": 22905,
+     "span_end": 23280,
+     "claim": "We expect a significant reduction to our debit card interchange fees, which are included in card fees, if the rule is adopted as currently proposed. 4 Wells Fargo & Company Financial Performance Consolidated Financial Highlights Quarter ended June 30, Six months ended June 30, ($ in millions) 2024 2023 $ Change % Change 2024 2023 $ Change % Change Selected income statement"
+    },
+    {
+     "doc_id": "EDGAR_0000072971_10Q_20240801",
+     "span_start": 467040,
+     "span_end": 467252,
+     "claim": "Earnings Per Common Share Calculations Quarter ended June 30, Six months ended June 30, (in millions, except per share amounts) 2024 2023 2024 2023 Wells Fargo net income $ 4,910 \u00a0 4,938 \u00a0 $ 9,529 \u00a0 9,929 \u00a0 Less:"
+    }
+   ]
+  }
+ ],
+ "evidence_trace": "retrieval: 12 admitted documents dated on or before 2024-10-10; 23 House requests; forecasts are medians of sampled House replies; claims quote admitted documents verbatim; reasons 3 reasons.",
+ "notes": {
+  "samples_per_entity": {
+   "BAC": 6,
+   "C": 6,
+   "GS": 3,
+   "JPM": 5,
+   "MS": 5,
+   "PNC": 5,
+   "USB": 5,
+   "WFC": 5
+  }
+ },
+ "submitted_reasons": [
+  {
+   "reason_id": "r1",
+   "premise": "Net interest income was $1.6 billion, up 2%.",
+   "mechanism": "JPM net interest income up 2%; C net income increased 10% driven by higher revenues; MS diluted EPS up 47% YoY. Rising or stable NII supports EPS growth across banks, offsetting pressures elsewhere.",
+   "answer_implication": "JPM point forecast 24.9423% (NII up 2% supports growth); C point forecast 9.90798% (higher revenues drove 10% net income increase); MS point forecast 39.1304% (EPS up 47% YoY reflects revenue strength); BAC, GS, PNC, USB, WFC also benefit from stable or improving NII trends in their forecasts.",
+   "citations": [
+    {
+     "doc_id": "EDGAR_0000019617_10Q_20240802",
+     "span_start": 113671,
+     "span_end": 115171
+    },
+    {
+     "doc_id": "EDGAR_0000831001_10Q_20240802",
+     "span_start": 13459,
+     "span_end": 14959
+    },
+    {
+     "doc_id": "EDGAR_0000895421_10Q_20240805",
+     "span_start": 15299,
+     "span_end": 16799
+    }
+   ],
+   "scope": {
+    "entities": [
+     "JPM",
+     "C",
+     "MS",
+     "BAC",
+     "GS",
+     "PNC",
+     "USB",
+     "WFC"
+    ]
+   }
+  },
+  {
+   "reason_id": "r2",
+   "premise": "\u2022 Investment Banking revenue was $4.7 billion, up 35%.",
+   "mechanism": "JPM Investment Banking revenue up 35%, fees up 7%; GS provisions down vs prior periods and EPS $8.62 vs $3.08; strong trading and IB revenues; JPM noninterest revenue up 41% and EPS $6.12 vs $4.75. Higher IB/markets revenue and fees boost EPS, while lower credit losses improve net income, driving growth forecasts.",
+   "answer_implication": "JPM point forecast 24.9423% (IB up 35%, fees up 7%, noninterest revenue up 41%); GS point forecast 50.0% (EPS $8.62 vs $3.08, provisions down); C point forecast 9.90798% (Services net income up 21%, Banking revenues up 38%); BAC, MS, USB, WFC forecasts reflect similar IB/fees strength; PNC forecast modest due to weaker trends.",
+   "citations": [
+    {
+     "doc_id": "EDGAR_0000019617_10Q_20240802",
+     "span_start": 97587,
+     "span_end": 99087
+    },
+    {
+     "doc_id": "EDGAR_0000886982_10Q_20240802",
+     "span_start": 575645,
+     "span_end": 577145
+    },
+    {
+     "doc_id": "EDGAR_0000019617_10Q_20240802",
+     "span_start": 98086,
+     "span_end": 99586
+    },
+    {
+     "doc_id": "EDGAR_0000886982_10Q_20240802",
+     "span_start": 466173,
+     "span_end": 467673
+    }
+   ],
+   "scope": {
+    "entities": [
+     "JPM",
+     "GS",
+     "C",
+     "BAC",
+     "MS",
+     "USB",
+     "WFC",
+     "PNC"
+    ]
+   }
+  },
+  {
+   "reason_id": "r3",
+   "premise": "\u2022 Management expects adjusted expense to be approximately $92 billion, market dependent.",
+   "mechanism": "JPM expects adjusted expense ~$92B; GS interest income/expense noted; BAC net income $6.9B, EPS $0.83 vs $0.88 YoY; C higher revenues offset lower expenses; MS wealth management drives revenue and compensation; PNC expenses stable. Expense control or stability supports EPS growth where revenues rise, while increases pressure forecasts.",
+   "answer_implication": "JPM point forecast 24.9423% (expense expectations factored into outlook); C point forecast 9.90798% (lower expenses helped 10% net income increase); MS point forecast 39.1304% (wealth management driving revenue and compensation); BAC point forecast -6.66667% (EPS $0.83 vs $0.88 YoY reflects expense pressures); WFC point forecast 6.0% (expenses up 2% offset by other drivers); PNC, USB, GS forecasts reflect expense stability or management.",
+   "citations": [
+    {
+     "doc_id": "EDGAR_0000019617_10Q_20240802",
+     "span_start": 27470,
+     "span_end": 28970
+    },
+    {
+     "doc_id": "EDGAR_0000886982_10Q_20240802",
+     "span_start": 4080,
+     "span_end": 5580
+    },
+    {
+     "doc_id": "EDGAR_0000070858_10Q_20240730",
+     "span_start": 21726,
+     "span_end": 23226
+    },
+    {
+     "doc_id": "EDGAR_0000831001_10Q_20240802",
+     "span_start": 13459,
+     "span_end": 14959
+    }
+   ],
+   "scope": {
+    "entities": [
+     "JPM",
+     "C",
+     "MS",
+     "BAC",
+     "WFC",
+     "PNC",
+     "USB",
+     "GS"
+    ]
+   }
+  }
+ ]
+}

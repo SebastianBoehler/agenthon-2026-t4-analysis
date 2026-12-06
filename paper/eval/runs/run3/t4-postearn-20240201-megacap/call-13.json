@@ -1,0 +1,8 @@
+{
+ "i": 13,
+ "secs": 3.0,
+ "prompt_chars": 55781,
+ "temperature": 0.7,
+ "error": null,
+ "reply": "{\"entity_id\": \"META\", \"analysis\": \"Abnormal return = company total return minus SPY return over 2024-02-01 close to 2024-02-02 close. Baseline: 0% (naive no change). Signals: Q3 2023 results show strong growth: revenue up 23% YoY to $34.1B, income from operations up 143% YoY to $13.75B, net income $11.58B, EPS $4.39. Advertising revenue up 24%, ad impressions up 31%, Family daily active people up 7% YoY. Foreign exchange had favorable impact on revenue. These indicate positive earnings surprise likely to drive abnormal return >1%. Expected abnormal return: +2.5%. Sigma: 3.5% (typical one-day earnings move for large caps).\", \"baseline\": 0, \"point_forecast\": 2.5, \"level_forecast\": null, \"base_value\": null, \"sigma\": 3.5, \"lo\": -3.25, \"hi\": 8.25, \"label\": \"positive_reaction\", \"probability\": 0.7, \"evidence\": [{\"doc_id\": \"E15\", \"quote\": \"Income from operations for the third quarter of 2023 was $13.75billion, an increase of $8.08billion, or 143%, compared to the third quarter of 2022\"}]}"
+}

@@ -1,0 +1,133 @@
+{
+  "unit_id": "t4-fomc-curve-20220728",
+  "target": "yield_change_bps_intermeeting",
+  "retrieved": "2026-10-07",
+  "entities": {
+    "UST10Y": {
+      "value": 89.0,
+      "inputs": {
+        "series": "DGS10",
+        "treasury_par_curve_column": "10 Yr",
+        "start_date": "2022-07-28",
+        "start_close_pct": 2.68,
+        "end_date": "2022-09-20",
+        "end_close_pct": 3.57,
+        "task_start_yield_pct": 2.68,
+        "task_start_matches_source": true,
+        "fred_current_start_pct": 2.68,
+        "fred_current_end_pct": 3.57,
+        "alfred_first_release_start_pct": 2.68,
+        "alfred_first_release_start_vintage": "DGS10_20220729",
+        "alfred_first_release_end_pct": 3.57,
+        "alfred_first_release_end_vintage": "DGS10_20220921"
+      },
+      "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2022/all?type=daily_treasury_yield_curve&field_tdr_date_value=2022&page&_format=csv",
+      "notes": "Change = (end_close - start_close) x 100 bps on CMT par yields. U.S. Treasury Daily Par Yield Curve CSV, FRED DGS10 (current) and ALFRED first-release vintages (https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=DGS10&vintage_date=<next-day>) all agree; first-published value equals current value. Task start_yield_pct matches source."
+    },
+    "UST2Y": {
+      "value": 111.0,
+      "inputs": {
+        "series": "DGS2",
+        "treasury_par_curve_column": "2 Yr",
+        "start_date": "2022-07-28",
+        "start_close_pct": 2.85,
+        "end_date": "2022-09-20",
+        "end_close_pct": 3.96,
+        "task_start_yield_pct": 2.85,
+        "task_start_matches_source": true,
+        "fred_current_start_pct": 2.85,
+        "fred_current_end_pct": 3.96,
+        "alfred_first_release_start_pct": 2.85,
+        "alfred_first_release_start_vintage": "DGS2_20220729",
+        "alfred_first_release_end_pct": 3.96,
+        "alfred_first_release_end_vintage": "DGS2_20220921"
+      },
+      "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2022/all?type=daily_treasury_yield_curve&field_tdr_date_value=2022&page&_format=csv",
+      "notes": "Change = (end_close - start_close) x 100 bps on CMT par yields. U.S. Treasury Daily Par Yield Curve CSV, FRED DGS2 (current) and ALFRED first-release vintages (https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=DGS2&vintage_date=<next-day>) all agree; first-published value equals current value. Task start_yield_pct matches source."
+    },
+    "UST30Y": {
+      "value": 57.0,
+      "inputs": {
+        "series": "DGS30",
+        "treasury_par_curve_column": "30 Yr",
+        "start_date": "2022-07-28",
+        "start_close_pct": 3.02,
+        "end_date": "2022-09-20",
+        "end_close_pct": 3.59,
+        "task_start_yield_pct": 3.02,
+        "task_start_matches_source": true,
+        "fred_current_start_pct": 3.02,
+        "fred_current_end_pct": 3.59,
+        "alfred_first_release_start_pct": 3.02,
+        "alfred_first_release_start_vintage": "DGS30_20220729",
+        "alfred_first_release_end_pct": 3.59,
+        "alfred_first_release_end_vintage": "DGS30_20220921"
+      },
+      "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2022/all?type=daily_treasury_yield_curve&field_tdr_date_value=2022&page&_format=csv",
+      "notes": "Change = (end_close - start_close) x 100 bps on CMT par yields. U.S. Treasury Daily Par Yield Curve CSV, FRED DGS30 (current) and ALFRED first-release vintages (https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=DGS30&vintage_date=<next-day>) all agree; first-published value equals current value. Task start_yield_pct matches source."
+    },
+    "UST3Y": {
+      "value": 113.0,
+      "inputs": {
+        "series": "DGS3",
+        "treasury_par_curve_column": "3 Yr",
+        "start_date": "2022-07-28",
+        "start_close_pct": 2.81,
+        "end_date": "2022-09-20",
+        "end_close_pct": 3.94,
+        "task_start_yield_pct": 2.81,
+        "task_start_matches_source": true,
+        "fred_current_start_pct": 2.81,
+        "fred_current_end_pct": 3.94,
+        "alfred_first_release_start_pct": 2.81,
+        "alfred_first_release_start_vintage": "DGS3_20220729",
+        "alfred_first_release_end_pct": 3.94,
+        "alfred_first_release_end_vintage": "DGS3_20220921"
+      },
+      "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2022/all?type=daily_treasury_yield_curve&field_tdr_date_value=2022&page&_format=csv",
+      "notes": "Change = (end_close - start_close) x 100 bps on CMT par yields. U.S. Treasury Daily Par Yield Curve CSV, FRED DGS3 (current) and ALFRED first-release vintages (https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=DGS3&vintage_date=<next-day>) all agree; first-published value equals current value. Task start_yield_pct matches source."
+    },
+    "UST5Y": {
+      "value": 106.0,
+      "inputs": {
+        "series": "DGS5",
+        "treasury_par_curve_column": "5 Yr",
+        "start_date": "2022-07-28",
+        "start_close_pct": 2.69,
+        "end_date": "2022-09-20",
+        "end_close_pct": 3.75,
+        "task_start_yield_pct": 2.69,
+        "task_start_matches_source": true,
+        "fred_current_start_pct": 2.69,
+        "fred_current_end_pct": 3.75,
+        "alfred_first_release_start_pct": 2.69,
+        "alfred_first_release_start_vintage": "DGS5_20220729",
+        "alfred_first_release_end_pct": 3.75,
+        "alfred_first_release_end_vintage": "DGS5_20220921"
+      },
+      "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2022/all?type=daily_treasury_yield_curve&field_tdr_date_value=2022&page&_format=csv",
+      "notes": "Change = (end_close - start_close) x 100 bps on CMT par yields. U.S. Treasury Daily Par Yield Curve CSV, FRED DGS5 (current) and ALFRED first-release vintages (https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=DGS5&vintage_date=<next-day>) all agree; first-published value equals current value. Task start_yield_pct matches source."
+    },
+    "UST7Y": {
+      "value": 100.0,
+      "inputs": {
+        "series": "DGS7",
+        "treasury_par_curve_column": "7 Yr",
+        "start_date": "2022-07-28",
+        "start_close_pct": 2.69,
+        "end_date": "2022-09-20",
+        "end_close_pct": 3.69,
+        "task_start_yield_pct": 2.69,
+        "task_start_matches_source": true,
+        "fred_current_start_pct": 2.69,
+        "fred_current_end_pct": 3.69,
+        "alfred_first_release_start_pct": 2.69,
+        "alfred_first_release_start_vintage": "DGS7_20220729",
+        "alfred_first_release_end_pct": 3.69,
+        "alfred_first_release_end_vintage": "DGS7_20220921"
+      },
+      "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2022/all?type=daily_treasury_yield_curve&field_tdr_date_value=2022&page&_format=csv",
+      "notes": "Change = (end_close - start_close) x 100 bps on CMT par yields. U.S. Treasury Daily Par Yield Curve CSV, FRED DGS7 (current) and ALFRED first-release vintages (https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=DGS7&vintage_date=<next-day>) all agree; first-published value equals current value. Task start_yield_pct matches source."
+    }
+  }
+}

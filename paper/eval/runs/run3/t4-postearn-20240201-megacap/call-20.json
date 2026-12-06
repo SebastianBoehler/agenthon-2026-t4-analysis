@@ -1,0 +1,8 @@
+{
+ "i": 20,
+ "secs": 2.4,
+ "prompt_chars": 55454,
+ "temperature": 0.7,
+ "error": null,
+ "reply": "{\n  \"entity_id\": \"AAPL\",\n  \"analysis\": \"Abnormal return = (company total return from 2024-02-01 close to 2024-02-02 close) minus SPY return. Baseline: 0% (no change). Evidence shows flat/declining net sales (-3% YoY), margin pressures from FX, and heightened regulatory risks (EU DMA compliance by March 2024). No explicit earnings guidance in corpus. Typical one-day earnings reaction for large-cap tech is ~2-3% (sigma). Signals mixed but slightly negative due to sales weakness and regulatory overhang.\",\n  \"baseline\": 0,\n  \"point_forecast\": -0.5,\n  \"level_forecast\": null,\n  \"base_value\": null,\n  \"sigma\": 2.5,\n  \"lo\": -4.6,\n  \"hi\": 3.6,\n  \"label\": \"flat\",\n  \"probability\": 0.6,\n  \"evidence\": [{\"doc_id\": \"E9\", \"quote\": \"The Company\u2019s total net sales decreased 3% or $11.0 billion during 2023 compared to 2022.\"}]\n}"
+}

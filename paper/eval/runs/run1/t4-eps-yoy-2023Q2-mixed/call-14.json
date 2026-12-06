@@ -1,0 +1,8 @@
+{
+ "i": 14,
+ "secs": 5.0,
+ "prompt_chars": 93026,
+ "temperature": 0.7,
+ "error": null,
+ "reply": "{\"predictions\": [{\"entity_id\": \"DOW\", \"analysis\": \"GAAP diluted EPS for Q2 2023; baseline from prior year quarter EPS $2.26; Q1 2023 diluted EPS was $(0.13) vs $2.11 in Q1 2022, reflecting lower prices and volumes; signals indicate continued weakness in Q2 2023 vs strong prior year; expect lower EPS; typical quarterly EPS change ~$1.00.\", \"baseline\": 2.26, \"point_forecast\": 0.90, \"level_forecast\": 0.90, \"base_value\": 2.26, \"sigma\": 0.60, \"lo\": 0.26, \"hi\": 1.54, \"label\": \"down\", \"probability\": 0.80, \"evidence\": [{\"doc_id\": \"EDGAR_0001751788_10Q_20230426\", \"quote\": \"Earnings (loss) per common share - diluted $ (0.13) $ 2.11\"}]}]}, {\"entity_id\": \"HON\", \"analysis\": \"GAAP diluted EPS for Q2 2023; baseline from prior year quarter EPS $1.84; Q1 2023 diluted EPS $2.07 vs $1.64 prior year; signals show margin expansion and lower repositioning charges; expect continued growth; typical quarterly EPS change ~$0.20.\", \"baseline\": 1.84, \"point_forecast\": 2.20, \"level_forecast\": 2.20, \"base_value\": 1.84, \"sigma\": 0.25, \"lo\": 1.79, \"hi\": 2.61, \"label\": \"up\", \"probability\": 0.75, \"evidence\": [{\"doc_id\": \"EDGAR_0000773840_10Q_20230427\", \"quote\": \"Earnings per share of common stock\u2014assuming dilution $ 2.07 $ 1.64\"}]}]}"
+}

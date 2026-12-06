@@ -1,0 +1,127 @@
+{
+  "unit_id": "t4-eps-yoy-2023Q2-mixed",
+  "target": "eps_yoy_direction",
+  "retrieved": "2026-10-07",
+  "entities": {
+    "AMD": {
+      "value": 0.02,
+      "label": "down",
+      "inputs": {
+        "eps_june2023_q_diluted_gaap": 0.02,
+        "quarter_start": "2023-04-02",
+        "quarter_end": "2023-07-01",
+        "prior_year_q_eps_task": 0.27,
+        "prior_year_q_eps_source": 0.27,
+        "prior_matches_task": true,
+        "first_published_doc": "earnings 8-K exhibit 99.1",
+        "earnings_8k_accession": "0000002488-23-000135",
+        "earnings_8k_filed": "2023-08-01",
+        "q2_2023_10q_accession": "0000002488-23-000139",
+        "q2_2023_10q_filed": "2023-08-02",
+        "q2_2023_10q_xbrl_value": 0.02
+      },
+      "source": "https://www.sec.gov/Archives/edgar/data/2488/000000248823000135/q22023991.htm",
+      "notes": "value = June-2023-quarter GAAP diluted EPS as first published (earnings 8-K Ex.99.1, 2023-08-01); identical in original 10-Q XBRL (0000002488-23-000139, https://data.sec.gov/api/xbrl/companyconcept/CIK0000002488/us-gaap/EarningsPerShareDiluted.json). label = up/down vs task prior_year_q_eps 0.27. Fiscal quarter ended 2023-07-01 (AMD 52/53-week calendar; the June-2023 quarter). Prior-year fiscal quarter ended 2022-06-25, EPS 0.27 per XBRL and release."
+    },
+    "AMGN": {
+      "value": 2.57,
+      "label": "up",
+      "inputs": {
+        "eps_june2023_q_diluted_gaap": 2.57,
+        "quarter_start": "2023-04-01",
+        "quarter_end": "2023-06-30",
+        "prior_year_q_eps_task": 2.45,
+        "prior_year_q_eps_source": 2.45,
+        "prior_matches_task": true,
+        "first_published_doc": "earnings 8-K exhibit 99.1",
+        "earnings_8k_accession": "0000318154-23-000049",
+        "earnings_8k_filed": "2023-08-03",
+        "q2_2023_10q_accession": "0000318154-23-000053",
+        "q2_2023_10q_filed": "2023-08-04",
+        "q2_2023_10q_xbrl_value": 2.57
+      },
+      "source": "https://www.sec.gov/Archives/edgar/data/318154/000031815423000049/amgn-2023630earningsrelease.htm",
+      "notes": "value = June-2023-quarter GAAP diluted EPS as first published (earnings 8-K Ex.99.1, 2023-08-03); identical in original 10-Q XBRL (0000318154-23-000053, https://data.sec.gov/api/xbrl/companyconcept/CIK0000318154/us-gaap/EarningsPerShareDiluted.json). label = up/down vs task prior_year_q_eps 2.45. Release: 'GAAP earnings per share (EPS) increased 5% from $2.45 to $2.57'."
+    },
+    "DOW": {
+      "value": 0.68,
+      "label": "down",
+      "inputs": {
+        "eps_june2023_q_diluted_gaap": 0.68,
+        "quarter_start": "2023-04-01",
+        "quarter_end": "2023-06-30",
+        "prior_year_q_eps_task": 2.26,
+        "prior_year_q_eps_source": 2.26,
+        "prior_matches_task": true,
+        "first_published_doc": "earnings 8-K exhibit 99.1",
+        "earnings_8k_accession": "0001751788-23-000125",
+        "earnings_8k_filed": "2023-07-25",
+        "q2_2023_10q_accession": "0001751788-23-000128",
+        "q2_2023_10q_filed": "2023-07-26",
+        "q2_2023_10q_xbrl_value": 0.68
+      },
+      "source": "https://www.sec.gov/Archives/edgar/data/1751788/000175178823000125/exhibit991enrschedules2q23.htm",
+      "notes": "value = June-2023-quarter GAAP diluted EPS as first published (earnings 8-K Ex.99.1, 2023-07-25); identical in original 10-Q XBRL (0001751788-23-000128, https://data.sec.gov/api/xbrl/companyconcept/CIK0001751788/us-gaap/EarningsPerShareDiluted.json). label = up/down vs task prior_year_q_eps 2.26. Release: 'GAAP earnings per share was $0.68' vs $2.26 in 2Q22."
+    },
+    "HON": {
+      "value": 2.22,
+      "label": "up",
+      "inputs": {
+        "eps_june2023_q_diluted_gaap": 2.22,
+        "quarter_start": "2023-04-01",
+        "quarter_end": "2023-06-30",
+        "prior_year_q_eps_task": 1.84,
+        "prior_year_q_eps_source": 1.84,
+        "prior_matches_task": true,
+        "first_published_doc": "earnings 8-K exhibit 99.1",
+        "earnings_8k_accession": "0000773840-23-000070",
+        "earnings_8k_filed": "2023-07-27",
+        "q2_2023_10q_accession": "0000773840-23-000073",
+        "q2_2023_10q_filed": "2023-07-27",
+        "q2_2023_10q_xbrl_value": 2.22
+      },
+      "source": "https://www.sec.gov/Archives/edgar/data/773840/000077384023000070/exhibit99-q22023earningsre.htm",
+      "notes": "value = June-2023-quarter GAAP diluted EPS as first published (earnings 8-K Ex.99.1, 2023-07-27); identical in original 10-Q XBRL (0000773840-23-000073, https://data.sec.gov/api/xbrl/companyconcept/CIK0000773840/us-gaap/EarningsPerShareDiluted.json). label = up/down vs task prior_year_q_eps 1.84. 8-K and 10-Q both filed 2023-07-27. Release: EPS $2.22, up 21% year over year."
+    },
+    "IBM": {
+      "value": 1.72,
+      "label": "up",
+      "inputs": {
+        "eps_june2023_q_diluted_gaap": 1.72,
+        "quarter_start": "2023-04-01",
+        "quarter_end": "2023-06-30",
+        "prior_year_q_eps_task": 1.53,
+        "prior_year_q_eps_source": 1.53,
+        "prior_matches_task": true,
+        "first_published_doc": "earnings 8-K exhibit 99.1",
+        "earnings_8k_accession": "0000051143-23-000010",
+        "earnings_8k_filed": "2023-07-19",
+        "q2_2023_10q_accession": "0000051143-23-000021",
+        "q2_2023_10q_filed": "2023-07-25",
+        "q2_2023_10q_xbrl_value": 1.72
+      },
+      "source": "https://www.sec.gov/Archives/edgar/data/51143/000005114323000010/ibm-20230719xex991.htm",
+      "notes": "value = June-2023-quarter GAAP diluted EPS as first published (earnings 8-K Ex.99.1, 2023-07-19); identical in original 10-Q XBRL (0000051143-23-000021, https://data.sec.gov/api/xbrl/companyconcept/CIK0000051143/us-gaap/EarningsPerShareDiluted.json). label = up/down vs task prior_year_q_eps 1.53. Total diluted EPS (incl. discontinued ops) 2Q23 $1.72 (continuing $1.72, discontinued $0.00); 2Q22 total $1.53 (continuing $1.61, discontinued -$0.08). Task prior 1.53 is the TOTAL figure, so total-vs-total comparison used; continuing-ops basis also gives 'up' (1.72 vs 1.61)."
+    },
+    "TMO": {
+      "value": 3.51,
+      "label": "down",
+      "inputs": {
+        "eps_june2023_q_diluted_gaap": 3.51,
+        "quarter_start": "2023-04-02",
+        "quarter_end": "2023-07-01",
+        "prior_year_q_eps_task": 4.22,
+        "prior_year_q_eps_source": 4.22,
+        "prior_matches_task": true,
+        "first_published_doc": "earnings 8-K exhibit 99.1",
+        "earnings_8k_accession": "0000097745-23-000054",
+        "earnings_8k_filed": "2023-07-26",
+        "q2_2023_10q_accession": "0000097745-23-000059",
+        "q2_2023_10q_filed": "2023-08-04",
+        "q2_2023_10q_xbrl_value": 3.51
+      },
+      "source": "https://www.sec.gov/Archives/edgar/data/97745/000009774523000054/q22023earnings8kex99_1.htm",
+      "notes": "value = June-2023-quarter GAAP diluted EPS as first published (earnings 8-K Ex.99.1, 2023-07-26); identical in original 10-Q XBRL (0000097745-23-000059, https://data.sec.gov/api/xbrl/companyconcept/CIK0000097745/us-gaap/EarningsPerShareDiluted.json). label = up/down vs task prior_year_q_eps 4.22. Fiscal quarter ended 2023-07-01. Release: 'GAAP diluted EPS in the second quarter of 2023 was $3.51, versus $4.22 in the same quarter last year'."
+    }
+  }
+}

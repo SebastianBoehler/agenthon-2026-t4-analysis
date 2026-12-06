@@ -1,0 +1,276 @@
+{
+ "task_id": "t4-auction-btc-202411-us7",
+ "schema_version": "3",
+ "target_type": "regression",
+ "entity_predictions": [
+  {
+   "entity_id": "AUC_10Y_20241105",
+   "point_forecast": 2.51,
+   "interval": {
+    "level": 0.9,
+    "lo": 2.11889,
+    "hi": 2.89415
+   },
+   "claims": [
+    {
+     "doc_id": "TDIRECT_AUCTIONS_10Y_20241031",
+     "span_start": 1323,
+     "span_end": 1389,
+     "claim": "2024-10-09 | 9-Year 10-Month | reopen | 39.0 | 2.48 | 4.066 | 77.6"
+    },
+    {
+     "doc_id": "TDIRECT_AUCTIONS_10Y_20241031",
+     "span_start": 1391,
+     "span_end": 1629,
+     "claim": "NOTES (derived from the table above): across the 13 auctions shown, the bid-to-cover ratio ranged from 2.32 to 2.67; the average over the six most recent auctions is 2.530. The most recent auction (2024-10-09) drew a bid-to-cover of 2.48."
+    }
+   ]
+  },
+  {
+   "entity_id": "AUC_20Y_20241120",
+   "point_forecast": 2.59,
+   "interval": {
+    "level": 0.9,
+    "lo": 2.07135,
+    "hi": 3.02304
+   },
+   "claims": [
+    {
+     "doc_id": "TDIRECT_AUCTIONS_20Y_20241031",
+     "span_start": 1332,
+     "span_end": 1398,
+     "claim": "2024-10-23 | 19-Year 10-Month | reopen | 13.0 | 2.59 | 4.59 | 67.9"
+    },
+    {
+     "doc_id": "TDIRECT_AUCTIONS_20Y_20241031",
+     "span_start": 1400,
+     "span_end": 1638,
+     "claim": "NOTES (derived from the table above): across the 13 auctions shown, the bid-to-cover ratio ranged from 2.39 to 2.82; the average over the six most recent auctions is 2.595. The most recent auction (2024-10-23) drew a bid-to-cover of 2.59."
+    }
+   ]
+  },
+  {
+   "entity_id": "AUC_2Y_20241125",
+   "point_forecast": 2.58,
+   "interval": {
+    "level": 0.9,
+    "lo": 2.13658,
+    "hi": 3.00472
+   },
+   "claims": [
+    {
+     "doc_id": "TDIRECT_AUCTIONS_2Y_20241031",
+     "span_start": 1196,
+     "span_end": 1249,
+     "claim": "2024-10-28 | 2-Year | new | 69.0 | 2.50 | 4.13 | 58.2"
+    },
+    {
+     "doc_id": "TDIRECT_AUCTIONS_2Y_20241031",
+     "span_start": 1251,
+     "span_end": 1489,
+     "claim": "NOTES (derived from the table above): across the 13 auctions shown, the bid-to-cover ratio ranged from 2.41 to 2.81; the average over the six most recent auctions is 2.623. The most recent auction (2024-10-28) drew a bid-to-cover of 2.50."
+    }
+   ]
+  },
+  {
+   "entity_id": "AUC_30Y_20241106",
+   "point_forecast": 2.43,
+   "interval": {
+    "level": 0.9,
+    "lo": 2.09921,
+    "hi": 2.7465
+   },
+   "claims": [
+    {
+     "doc_id": "TDIRECT_AUCTIONS_30Y_20241031",
+     "span_start": 1333,
+     "span_end": 1400,
+     "claim": "2024-10-10 | 29-Year 10-Month | reopen | 22.0 | 2.50 | 4.389 | 80.5"
+    },
+    {
+     "doc_id": "TDIRECT_AUCTIONS_30Y_20241031",
+     "span_start": 1402,
+     "span_end": 1640,
+     "claim": "NOTES (derived from the table above): across the 13 auctions shown, the bid-to-cover ratio ranged from 2.24 to 2.50; the average over the six most recent auctions is 2.398. The most recent auction (2024-10-10) drew a bid-to-cover of 2.50."
+    }
+   ]
+  },
+  {
+   "entity_id": "AUC_3Y_20241104",
+   "point_forecast": 2.525,
+   "interval": {
+    "level": 0.9,
+    "lo": 2.1651,
+    "hi": 2.90425
+   },
+   "claims": [
+    {
+     "doc_id": "TDIRECT_AUCTIONS_3Y_20241031",
+     "span_start": 1193,
+     "span_end": 1247,
+     "claim": "2024-10-08 | 3-Year | new | 58.0 | 2.45 | 3.878 | 56.9"
+    },
+    {
+     "doc_id": "TDIRECT_AUCTIONS_3Y_20241031",
+     "span_start": 1249,
+     "span_end": 1487,
+     "claim": "NOTES (derived from the table above): across the 13 auctions shown, the bid-to-cover ratio ranged from 2.42 to 2.67; the average over the six most recent auctions is 2.565. The most recent auction (2024-10-08) drew a bid-to-cover of 2.45."
+    }
+   ]
+  },
+  {
+   "entity_id": "AUC_5Y_20241126",
+   "point_forecast": 2.385,
+   "interval": {
+    "level": 0.9,
+    "lo": 2.19357,
+    "hi": 2.5796
+   },
+   "claims": [
+    {
+     "doc_id": "TDIRECT_AUCTIONS_5Y_20241031",
+     "span_start": 1195,
+     "span_end": 1249,
+     "claim": "2024-10-28 | 5-Year | new | 70.0 | 2.39 | 4.138 | 76.4"
+    },
+    {
+     "doc_id": "TDIRECT_AUCTIONS_5Y_20241031",
+     "span_start": 1251,
+     "span_end": 1489,
+     "claim": "NOTES (derived from the table above): across the 13 auctions shown, the bid-to-cover ratio ranged from 2.30 to 2.50; the average over the six most recent auctions is 2.372. The most recent auction (2024-10-28) drew a bid-to-cover of 2.39."
+    }
+   ]
+  },
+  {
+   "entity_id": "AUC_7Y_20241127",
+   "point_forecast": 2.62,
+   "interval": {
+    "level": 0.9,
+    "lo": 2.21706,
+    "hi": 3.01364
+   },
+   "claims": [
+    {
+     "doc_id": "TDIRECT_AUCTIONS_7Y_20241031",
+     "span_start": 1195,
+     "span_end": 1249,
+     "claim": "2024-10-29 | 7-Year | new | 44.0 | 2.74 | 4.215 | 72.0"
+    },
+    {
+     "doc_id": "TDIRECT_AUCTIONS_7Y_20241031",
+     "span_start": 1251,
+     "span_end": 1489,
+     "claim": "NOTES (derived from the table above): across the 13 auctions shown, the bid-to-cover ratio ranged from 2.43 to 2.74; the average over the six most recent auctions is 2.587. The most recent auction (2024-10-29) drew a bid-to-cover of 2.74."
+    }
+   ]
+  }
+ ],
+ "evidence_trace": "full-context: 8 admitted documents dated on or before 2024-10-31; 24 House requests; forecasts are medians of sampled House replies; claims quote admitted documents verbatim; reasons 3 reasons.",
+ "notes": {
+  "samples_per_entity": {
+   "AUC_10Y_20241105": 21,
+   "AUC_20Y_20241120": 20,
+   "AUC_2Y_20241125": 20,
+   "AUC_30Y_20241106": 20,
+   "AUC_3Y_20241104": 20,
+   "AUC_5Y_20241126": 20,
+   "AUC_7Y_20241127": 20
+  }
+ },
+ "submitted_reasons": [
+  {
+   "reason_id": "r1",
+   "premise": "2024-10-28 | 2-Year | new | 69.0 | 2.50 | 4.13 | 58.2",
+   "mechanism": "For 2-Year, the most recent new issue auction on 2024-10-28 had a bid-to-cover of 2.50 at $69B offering, and recent practice keeps sizes unchanged cycle over cycle with October 2024 at $69B for new issues. The six-month average bid-to-cover is 2.623, indicating mean reversion tendency from the recent 2.50 level toward the higher average. The announced schedule includes future auctions with sizes to be announced later, but the current new issue size matches recent norms, supporting stability near the six-month average.",
+   "answer_implication": "AUC_2Y_20241125 point forecast 2.58 reflects mean reversion from the recent 2.50 toward the six-month average of 2.623, with the $69B size consistent with recent new issues, leading to a forecast slightly above the most recent auction but below the long-term average due to offsetting influences.",
+   "citations": [
+    {
+     "doc_id": "TDIRECT_AUCTIONS_2Y_20241031",
+     "span_start": 441,
+     "span_end": 1249
+    },
+    {
+     "doc_id": "TDIRECT_UPCOMING_20241030",
+     "span_start": 725,
+     "span_end": 1220
+    },
+    {
+     "doc_id": "TDIRECT_AUCTIONS_2Y_20241031",
+     "span_start": 1251,
+     "span_end": 1490
+    },
+    {
+     "doc_id": "TDIRECT_UPCOMING_20241030",
+     "span_start": 253,
+     "span_end": 723
+    }
+   ],
+   "scope": {
+    "entities": [
+     "AUC_2Y_20241125"
+    ]
+   }
+  },
+  {
+   "reason_id": "r2",
+   "premise": "NOTES (derived from the table above): across the 13 auctions shown, the bid-to-cover ratio ranged from 2.32 to 2.67; the average over the six most recent auctions is 2.530. The most recent auction (2024-10-09) drew a bid-to-cover of 2.48.",
+   "mechanism": "For 10-Year, the six-month average bid-to-cover is 2.530, and the most recent auction (2024-10-09) was a reopening at $39B with a bid-to-cover of 2.48. Indirect bidder participation data is tracked, though not quantified in the premise. The announced schedule includes the 10-Year new issue at $42B on 2024-11-05, matching recent new issue norms. The current offering size of $42B is larger than the recent reopening size of $39B, which typically pressures bid-to-cover downward, but the six-month average suggests stability around 2.53.",
+   "answer_implication": "AUC_10Y_20241105 point forecast 2.51 reflects the six-month average of 2.530, adjusted slightly downward from the most recent reopening bid-to-cover of 2.48 due to the larger new issue size of $42B vs. $39B reopening, with indirect participation providing stabilizing influence, resulting in a forecast near the recent reopening level but above it due to mean reversion toward the six-month average.",
+   "citations": [
+    {
+     "doc_id": "TDIRECT_AUCTIONS_10Y_20241031",
+     "span_start": 1391,
+     "span_end": 1630
+    },
+    {
+     "doc_id": "TDIRECT_AUCTIONS_10Y_20241031",
+     "span_start": 470,
+     "span_end": 1389
+    },
+    {
+     "doc_id": "TDIRECT_UPCOMING_20241030",
+     "span_start": 253,
+     "span_end": 723
+    }
+   ],
+   "scope": {
+    "entities": [
+     "AUC_10Y_20241105"
+    ]
+   }
+  },
+  {
+   "reason_id": "r3",
+   "premise": "NOTES (derived from the table above): across the 13 auctions shown, the bid-to-cover ratio ranged from 2.24 to 2.50; the average over the six most recent auctions is 2.398. The most recent auction (2024-10-10) drew a bid-to-cover of 2.50.",
+   "mechanism": "For 30-Year, the six-month average bid-to-cover is 2.398, and the most recent auction (2024-10-10) was a reopening at $22B with a bid-to-cover of 2.50. Recent practice keeps sizes unchanged cycle over cycle, with October 2024 norms informing expectations. The announced schedule includes the 30-Year new issue at $25B on 2024-11-06, which is larger than the recent reopening size of $22B. The increase in offering size typically lowers bid-to-cover, and the current level of 2.50 is above the six-month average of 2.398, indicating downward mean reversion pressure.",
+   "answer_implication": "AUC_30Y_20241106 point forecast 2.43 reflects downward mean reversion from the most recent reopening bid-to-cover of 2.50 toward the six-month average of 2.398, driven by the larger new issue size of $25B vs. $22B reopening and consistent with recent size patterns, resulting in a forecast below the most recent auction but above the six-month average due to balancing factors.",
+   "citations": [
+    {
+     "doc_id": "TDIRECT_AUCTIONS_30Y_20241031",
+     "span_start": 1402,
+     "span_end": 1641
+    },
+    {
+     "doc_id": "TDIRECT_AUCTIONS_30Y_20241031",
+     "span_start": 470,
+     "span_end": 1400
+    },
+    {
+     "doc_id": "TDIRECT_UPCOMING_20241030",
+     "span_start": 725,
+     "span_end": 1220
+    },
+    {
+     "doc_id": "TDIRECT_UPCOMING_20241030",
+     "span_start": 253,
+     "span_end": 723
+    }
+   ],
+   "scope": {
+    "entities": [
+     "AUC_30Y_20241106"
+    ]
+   }
+  }
+ ]
+}

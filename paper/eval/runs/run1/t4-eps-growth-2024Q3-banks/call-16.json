@@ -1,0 +1,8 @@
+{
+ "i": 16,
+ "secs": 3.1,
+ "prompt_chars": 92875,
+ "temperature": 0.7,
+ "error": null,
+ "reply": "{\"predictions\": [{\"entity_id\": \"USB\", \"analysis\": \"EPS growth: baseline 0 (no change), prior-year EPS 0.91. Q2 2024 EPS $0.97 up 15.5% YoY. Signals: NII down 8.9% (higher rates on deposits), noninterest income up 3.3% (fee growth), credit quality stable, notable items minimal. Expect modest EPS growth continuation. Level forecast $1.00 vs prior $0.91.\", \"baseline\": 0, \"point_forecast\": 9.9, \"level_forecast\": 1.00, \"base_value\": 0.91, \"latest_level\": 0.97, \"sigma\": 15.0, \"lo\": -14.8, \"hi\": 34.6, \"evidence\": [{\"doc_id\": \"EDGAR_0000036104_10Q_20240806\", \"quote\": \"Per Common Share Earnings per share $ .97 $ .84 15.5 $ 1.75 $ 1.87 (6.4)\"}]}, {\"entity_id\": \"WFC\", \"analysis\": \"EPS growth: baseline 0 (no change), prior-year EPS 1.48. Q2 2024 EPS $1.33 up 6.4% YoY. Signals: NII down 9% (deposit costs), noninterest income up 19% (trading, IB fees), provision down 28% (credit improvement), expenses up 2%. Expect similar trends to continue into Q3.\", \"baseline\": 0, \"point_forecast\": 6.4, \"level_forecast\": 1.57, \"base_value\": 1.48, \"latest_level\": 1.33, \"sigma\": 10.0, \"lo\": -10.0, \"hi\": 22.8, \"evidence\": [{\"doc_id\": \"EDGAR_0000072971_10Q_20240801\", \"quote\": \"Diluted earnings per common share 1.33 1.20 1.25 11 6 2.53 2.48 2\"}]}]}"
+}

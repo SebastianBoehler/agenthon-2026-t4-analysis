@@ -1,0 +1,8 @@
+{
+ "i": 7,
+ "secs": 3.3,
+ "prompt_chars": 55781,
+ "temperature": 0.7,
+ "error": null,
+ "reply": "{\"entity_id\": \"META\", \"analysis\": \"Abnormal return = (company total return from 2024-02-01 close to 2024-02-02 close) minus SPY return. Baseline: 0% (no change). Earnings growth signals: Q3 2023 revenue up 23% YoY, income from operations up 143%, net income up 163%. Strong ad revenue growth (24% for FoA) and cost control (total costs down 7%). Typical one-day abnormal return magnitude for earnings surprises: 3-10%. Expect positive abnormal return driven by beat on revenue and profit. Forecast: +3.0%. Sigma: 5.0% (based on typical earnings move). LO: -5.2%, HI: +11.2%. Label: positive_reaction.\", \"baseline\": 0, \"point_forecast\": 3.0, \"level_forecast\": null, \"base_value\": null, \"sigma\": 5.0, \"lo\": -5.2, \"hi\": 11.2, \"label\": \"positive_reaction\", \"probability\": 0.7, \"evidence\": [{\"doc_id\": \"E15\", \"quote\": \"Income from operations for the third quarter of 2023 was $13.75 billion, an increase of $8.08 billion, or 143%, compared to the third quarter of 2022\"}]}"
+}

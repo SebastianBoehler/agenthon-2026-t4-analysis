@@ -1,0 +1,8 @@
+{
+ "i": 15,
+ "secs": 1.7,
+ "prompt_chars": 52032,
+ "temperature": 0.7,
+ "error": null,
+ "reply": "{\n  \"expected_count\": 1,\n  \"ranking\": [\"BBBY\", \"RAD\", \"WE\", \"YELL\", \"M\", \"WBA\", \"BBY\", \"ODFL\"],\n  \"why\": \"BBBY shows explicit going concern disclosure, default triggers, and negative operating cash flows. RAD has high leverage and refinancing risks. WE has liquidity but ongoing losses. YELL faces industry headwinds. Others show stronger solvency and liquidity.\"\n}"
+}

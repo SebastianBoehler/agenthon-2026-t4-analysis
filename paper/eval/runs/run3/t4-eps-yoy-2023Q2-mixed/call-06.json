@@ -1,0 +1,8 @@
+{
+ "i": 6,
+ "secs": 3.9,
+ "prompt_chars": 93219,
+ "temperature": 0.7,
+ "error": null,
+ "reply": "{\"predictions\": [{\"entity_id\": \"IBM\", \"analysis\": \"Target: GAAP diluted EPS for June-2023 quarter vs prior-year quarter's $0.81. Baseline: $0.81 (prior-year quarter EPS). Signals: Q1 2023 diluted EPS from continuing operations was $1.02, up 39.7% YoY; revenue growth 0.4% as reported, 4.4% constant currency; income from continuing operations up 41.1%; operating trends indicate continued strength. Expected level: ~$1.05. Expected change: +$0.24 vs baseline.\", \"baseline\": 0.81, \"point_forecast\": 1.05, \"level_forecast\": null, \"base_value\": 0.81, \"sigma\": 0.15, \"lo\": 0.80, \"hi\": 1.30, \"label\": \"up\", \"probability\": 0.75, \"evidence\": [{\"doc_id\": \"EDGAR_0000051143_10Q_20230425\", \"quote\": \"Consolidated earnings per share - assuming dilution $ 1.01 $ 0.81 24.7 %\"}]}]}"
+}

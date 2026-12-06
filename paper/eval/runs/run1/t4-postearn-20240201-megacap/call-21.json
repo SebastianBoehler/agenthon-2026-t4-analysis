@@ -1,0 +1,8 @@
+{
+ "i": 21,
+ "secs": 2.0,
+ "prompt_chars": 55409,
+ "temperature": 0.7,
+ "error": null,
+ "reply": "{\n  \"entity_id\": \"AMZN\",\n  \"analysis\": \"Abnormal return = company total return minus SPY return over 2024-02-01 close to 2024-02-02 close. No pre-earnings guidance or material updates in evidence; baseline assumes zero abnormal return. Recent volatility suggests typical one-day earnings move ~3-5%. No directional signals in filings.\",\n  \"baseline\": 0,\n  \"point_forecast\": 0,\n  \"level_forecast\": null,\n  \"base_value\": null,\n  \"sigma\": 3.5,\n  \"lo\": -5.8,\n  \"hi\": 5.8,\n  \"label\": \"flat\",\n  \"probability\": 0.6,\n  \"evidence\": [{\"doc_id\": \"E21\", \"quote\": \"sales are expected to be between $160.0 billion and $167.0 billion, or to grow between 7% and 12% compared with fourth quarter 2022.\"}]\n}"
+}

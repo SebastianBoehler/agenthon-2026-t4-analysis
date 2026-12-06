@@ -1,0 +1,4 @@
+mode=retrieval launched={'entity': 20, 'unit': 1} succeeded={'entity': 20, 'unit': 1} requests=21 elapsed=13.1s
+  threshold labels: most probable range chosen, 1 label(s) changed
+wrote paper/eval/runs/run1/t4-postearn-20240201-megacap/answer.json: 3 entities, 6 claims, reasons 3 reasons, 17.7s
+ok

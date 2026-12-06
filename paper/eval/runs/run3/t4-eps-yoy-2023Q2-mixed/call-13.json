@@ -1,0 +1,8 @@
+{
+ "i": 13,
+ "secs": 4.1,
+ "prompt_chars": 93501,
+ "temperature": 0.7,
+ "error": null,
+ "reply": "{\"predictions\": [{\"entity_id\": \"AMD\", \"analysis\": \"Target: GAAP diluted EPS for June-2023 quarter; baseline: prior year EPS $0.27. AMD reported diluted EPS $(0.09) for quarter ended April 1, 2023 (Q1 2023), down from $0.56 in prior year quarter. Net revenue down 9% YoY, operating loss $145M vs income $951M prior year, net loss $139M vs income $786M prior year. Weak PC market and inventory correction hurting Client segment (down 65% YoY). Expect continued decline in Q2 2023 EPS vs prior year.\", \"baseline\": 0.27, \"point_forecast\": -0.09, \"level_forecast\": null, \"base_value\": 0.27, \"sigma\": 0.18, \"lo\": -0.37, \"hi\": 0.19, \"label\": \"down\", \"probability\": 0.85, \"evidence\": [{\"doc_id\": \"EDGAR_0000002488_10Q_20230503\", \"quote\": \"Diluted $ ( 0.09 ) $ 0.56\"}]}], \"predictions\": [{\"entity_id\": \"AMGN\", \"analysis\": \"Target: GAAP diluted EPS for June-2023 quarter; baseline: prior year EPS $2.45. AMGN reported diluted EPS $5.28 for quarter ended March 31, 2023 (Q1 2023), up from $2.68 prior year quarter. Net income up 92% YoY to $2.84B from $1.476B, driven by ChemoCentryx acquisition and BeiGene fair value gain. Operating income down 23% but non-operating income boosted EPS. Expect continued strength in Q2 2023 EPS vs prior year.\", \"baseline\": 2.45, \"point_forecast\": 5.28, \"level_forecast\": null, \"base_value\": 2.45, \"sigma\": 0.5, \"lo\": 4.45, \"hi\": 6.11, \"label\": \"up\", \"probability\": 0.9, \"evidence\": [{\"doc_id\": \"EDGAR_0000318154_10Q_20230428\", \"quote\": \"Diluted $ 5.28 \u00a0 $ 2.68\"}]}]}"
+}

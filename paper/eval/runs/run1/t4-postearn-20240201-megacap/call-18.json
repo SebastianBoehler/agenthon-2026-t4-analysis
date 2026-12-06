@@ -1,0 +1,8 @@
+{
+ "i": 18,
+ "secs": 3.1,
+ "prompt_chars": 55409,
+ "temperature": 0.7,
+ "error": null,
+ "reply": "{\n  \"entity_id\": \"AMZN\",\n  \"analysis\": \"Abnormal return is company total return minus SPY return over 2024-02-01 close to 2024-02-02 close. Baseline is 0% (no change). No explicit forward-looking earnings guidance or material events in evidence (cutoff 2024-01-31) predict abnormal return magnitude. Typical one-day earnings reaction for large caps is 2-4%, suggesting sigma ~2.5%. Forecast abnormal return near 0% with 90% interval [-4.1%, 4.1%], implying flat label.\",\n  \"baseline\": 0,\n  \"point_forecast\": 0,\n  \"level_forecast\": null,\n  \"base_value\": null,\n  \"sigma\": 2.5,\n  \"lo\": -4.1,\n  \"hi\": 4.1,\n  \"label\": \"flat\",\n  \"probability\": 0.6,\n  \"evidence\": [{\"doc_id\": \"E21\", \"quote\": \"sales are expected to be between $160.0 billion and $167.0 billion, or to grow between 7% and 12% compared with fourth quarter 2022.\"}]\n}"
+}

@@ -1,0 +1,8 @@
+{
+ "i": 20,
+ "secs": 2.1,
+ "prompt_chars": 55454,
+ "temperature": 0.7,
+ "error": null,
+ "reply": "{\n  \"entity_id\": \"AAPL\",\n  \"analysis\": \"Target: abnormal return (%). Baseline: 0 (no change). No explicit forward guidance or earnings estimates in filings; historical volatility suggests typical daily moves around 2-3%. Recent quarterly results show resilience in Services offsetting product weakness, but macro risks (FX, regulation) persist. Expect modest reaction within \u00b11% range.\",\n  \"baseline\": 0,\n  \"point_forecast\": 0.0,\n  \"level_forecast\": null,\n  \"base_value\": null,\n  \"sigma\": 1.5,\n  \"lo\": -2.5,\n  \"hi\": 2.5,\n  \"label\": \"flat\",\n  \"probability\": 0.6,\n  \"evidence\": [{\"doc_id\": \"E10\", \"quote\": \"The weakness in foreign currencies relative to the U.S. dollar accounted for more than the entire year-over-year decrease in total net sales\"}]\n}"
+}

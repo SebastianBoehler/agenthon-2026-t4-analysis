@@ -1,0 +1,8 @@
+{
+ "i": 8,
+ "secs": 26.6,
+ "prompt_chars": 92875,
+ "temperature": 0.7,
+ "error": null,
+ "reply": "{\n  \"predictions\": [\n    {\n      \"entity_id\": \"USB\",\n      \"analysis\": \"YoY EPS growth pct; base 0.91; baseline 0; Q2 EPS $0.97 up 15.5% YoY; net interest income down 8.9%, noninterest income up 3.3%; notable items reduced EPS by $0.01 vs $0.28 prior year; trend suggests moderate growth continuation.\",\n      \"baseline\": 0,\n      \"point_forecast\": 15.5,\n      \"level_forecast\": 1.05,\n      \"base_value\": 0.91,\n      \"latest_level\": 0.97,\n      \"sigma\": 5.0,\n      \"lo\": 7.3,\n      \"hi\": 23.7,\n      \"evidence\": [{\"doc_id\": \"EDGAR_0000036104_10Q_20240806\", \"quote\": \"Per Common Share Earnings per share $ .97 $ .84 15.5 $ 1.75 $ 1.87 (6.4)\"}]\n    },\n    {\n      \"entity_id\": \"WFC\",\n      \"analysis\": \"YoY EPS growth pct; base 1.48; baseline 0; Q2 EPS $1.33 up 6% YoY; net interest income down 9%, noninterest income up 19%, provision down 28%; stable trend supports similar growth.\",\n      \"baseline\": 0,\n      \"point_forecast\": 6,\n      \"level_forecast\": 1.57,\n      \"base_value\": 1.48,\n      \"latest_level\": 1.33,\n      \"sigma\": 4.0,\n      \"lo\": 0.4,\n      \"hi\": 11.6,\n      \"evidence\": [{\"doc_id\": \"EDGAR_0000072971_10Q_20240801\", \"quote\": \"in the same period a year ago. Diluted earnings per common share 1.33  1.20  1.25  11  6\"}]\n    }\n  ]\n}"
+}

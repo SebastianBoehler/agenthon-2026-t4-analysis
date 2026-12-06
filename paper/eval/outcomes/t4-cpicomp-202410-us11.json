@@ -1,0 +1,217 @@
+{
+ "unit_id": "t4-cpicomp-202410-us11",
+ "target": "cpi_component_mom_first_print",
+ "retrieved": "2026-10-07",
+ "value_definition": "SA MoM percent change Oct 2024, 2 decimals, from first-print (2024-11-13 vintage) index levels; matches the task's 2-dp latest_published_mom_pct convention",
+ "entities": {
+  "CPI_ALLITEMS": {
+   "value": 0.24,
+   "label": null,
+   "inputs": {
+    "series_fred": "CPIAUCSL",
+    "alfred_vintage": "2024-11-13",
+    "sa_index_2024_09_first_print_vintage": 314.686,
+    "sa_index_2024_10_first_print": 315.454,
+    "mom_pct_unrounded": 0.244053,
+    "bls_published_mom_pct_1dp": 0.2,
+    "bls_1dp_matches_rounded_index_calc": true,
+    "method_check_sep_2024_mom_from_vintage_2024_10_10": 0.18,
+    "method_check_matches_task_latest_published_mom_pct": true,
+    "alfred_csv_sha256": "3ee76c9c9cbb94c9681bee3780f7834418f373b7fa4f9b17456255ba313b14e5"
+   },
+   "source": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=CPIAUCSL&vintage_date=2024-11-13",
+   "secondary_source": "https://www.bls.gov/news.release/archives/cpi_11132024.htm",
+   "notes": "Value = 100*(Oct/Sep - 1) from SA index levels in the ALFRED vintage dated 2024-11-13 (the first print; October 2024 is absent from the 2024-10-10 vintage and the September index is unchanged between the two vintages), rounded to 2 dp. This 2-dp index-level definition matches the task: the same computation on the 2024-10-10 vintage reproduces the task's latest_published_mom_pct for September (+0.18) exactly. BLS's published 1-dp change in the 2024-11-13 release (Table A/Table 1) is +0.2, consistent with the rounded calculation. BLS page read via WebFetch (direct download returned HTTP 403)."
+  },
+  "CPI_APPAREL": {
+   "value": -1.46,
+   "label": null,
+   "inputs": {
+    "series_fred": "CPIAPPSL",
+    "alfred_vintage": "2024-11-13",
+    "sa_index_2024_09_first_print_vintage": 133.35,
+    "sa_index_2024_10_first_print": 131.407,
+    "mom_pct_unrounded": -1.457068,
+    "bls_published_mom_pct_1dp": -1.5,
+    "bls_1dp_matches_rounded_index_calc": true,
+    "method_check_sep_2024_mom_from_vintage_2024_10_10": 1.14,
+    "method_check_matches_task_latest_published_mom_pct": true,
+    "alfred_csv_sha256": "c0abf70f15e7001e7891a487edd4f485d8e2bd143f4a55f7b4d0bbaf7b6a5103"
+   },
+   "source": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=CPIAPPSL&vintage_date=2024-11-13",
+   "secondary_source": "https://www.bls.gov/news.release/archives/cpi_11132024.htm",
+   "notes": "Value = 100*(Oct/Sep - 1) from SA index levels in the ALFRED vintage dated 2024-11-13 (the first print; October 2024 is absent from the 2024-10-10 vintage and the September index is unchanged between the two vintages), rounded to 2 dp. This 2-dp index-level definition matches the task: the same computation on the 2024-10-10 vintage reproduces the task's latest_published_mom_pct for September (+1.14) exactly. BLS's published 1-dp change in the 2024-11-13 release (Table A/Table 1) is -1.5, consistent with the rounded calculation. BLS page read via WebFetch (direct download returned HTTP 403)."
+  },
+  "CPI_CORE": {
+   "value": 0.28,
+   "label": null,
+   "inputs": {
+    "series_fred": "CPILFESL",
+    "alfred_vintage": "2024-11-13",
+    "sa_index_2024_09_first_print_vintage": 320.767,
+    "sa_index_2024_10_first_print": 321.666,
+    "mom_pct_unrounded": 0.280266,
+    "bls_published_mom_pct_1dp": 0.3,
+    "bls_1dp_matches_rounded_index_calc": true,
+    "method_check_sep_2024_mom_from_vintage_2024_10_10": 0.31,
+    "method_check_matches_task_latest_published_mom_pct": true,
+    "alfred_csv_sha256": "5ba04c9b001a46a3e8d13593e74d41fc5f6aee03d72c85efe3ba0e9116f46731"
+   },
+   "source": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=CPILFESL&vintage_date=2024-11-13",
+   "secondary_source": "https://www.bls.gov/news.release/archives/cpi_11132024.htm",
+   "notes": "Value = 100*(Oct/Sep - 1) from SA index levels in the ALFRED vintage dated 2024-11-13 (the first print; October 2024 is absent from the 2024-10-10 vintage and the September index is unchanged between the two vintages), rounded to 2 dp. This 2-dp index-level definition matches the task: the same computation on the 2024-10-10 vintage reproduces the task's latest_published_mom_pct for September (+0.31) exactly. BLS's published 1-dp change in the 2024-11-13 release (Table A/Table 1) is +0.3, consistent with the rounded calculation. BLS page read via WebFetch (direct download returned HTTP 403)."
+  },
+  "CPI_ENERGY": {
+   "value": -0.02,
+   "label": null,
+   "inputs": {
+    "series_fred": "CPIENGSL",
+    "alfred_vintage": "2024-11-13",
+    "sa_index_2024_09_first_print_vintage": 271.703,
+    "sa_index_2024_10_first_print": 271.646,
+    "mom_pct_unrounded": -0.020979,
+    "bls_published_mom_pct_1dp": 0.0,
+    "bls_1dp_matches_rounded_index_calc": true,
+    "method_check_sep_2024_mom_from_vintage_2024_10_10": -1.85,
+    "method_check_matches_task_latest_published_mom_pct": true,
+    "alfred_csv_sha256": "e6c3c777ae5210ec24d699a15b0dd7efd36e0aaaccdb256972849590e11090fb"
+   },
+   "source": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=CPIENGSL&vintage_date=2024-11-13",
+   "secondary_source": "https://www.bls.gov/news.release/archives/cpi_11132024.htm",
+   "notes": "Value = 100*(Oct/Sep - 1) from SA index levels in the ALFRED vintage dated 2024-11-13 (the first print; October 2024 is absent from the 2024-10-10 vintage and the September index is unchanged between the two vintages), rounded to 2 dp. This 2-dp index-level definition matches the task: the same computation on the 2024-10-10 vintage reproduces the task's latest_published_mom_pct for September (-1.85) exactly. BLS's published 1-dp change in the 2024-11-13 release (Table A/Table 1) is +0.0, consistent with the rounded calculation. BLS page read via WebFetch (direct download returned HTTP 403). Unrounded -0.021 rounds to -0.02 at 2 dp; BLS prints 0.0 at 1 dp."
+  },
+  "CPI_FOOD": {
+   "value": 0.16,
+   "label": null,
+   "inputs": {
+    "series_fred": "CPIUFDSL",
+    "alfred_vintage": "2024-11-13",
+    "sa_index_2024_09_first_print_vintage": 331.752,
+    "sa_index_2024_10_first_print": 332.278,
+    "mom_pct_unrounded": 0.158552,
+    "bls_published_mom_pct_1dp": 0.2,
+    "bls_1dp_matches_rounded_index_calc": true,
+    "method_check_sep_2024_mom_from_vintage_2024_10_10": 0.4,
+    "method_check_matches_task_latest_published_mom_pct": true,
+    "alfred_csv_sha256": "11f6271aec0c7a98627840361b4000413b5af3e4274bffa2cb4788a43c0cc94c"
+   },
+   "source": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=CPIUFDSL&vintage_date=2024-11-13",
+   "secondary_source": "https://www.bls.gov/news.release/archives/cpi_11132024.htm",
+   "notes": "Value = 100*(Oct/Sep - 1) from SA index levels in the ALFRED vintage dated 2024-11-13 (the first print; October 2024 is absent from the 2024-10-10 vintage and the September index is unchanged between the two vintages), rounded to 2 dp. This 2-dp index-level definition matches the task: the same computation on the 2024-10-10 vintage reproduces the task's latest_published_mom_pct for September (+0.40) exactly. BLS's published 1-dp change in the 2024-11-13 release (Table A/Table 1) is +0.2, consistent with the rounded calculation. BLS page read via WebFetch (direct download returned HTTP 403)."
+  },
+  "CPI_GASOLINE": {
+   "value": -0.87,
+   "label": null,
+   "inputs": {
+    "series_fred": "CUSR0000SETB01",
+    "alfred_vintage": "2024-11-13",
+    "sa_index_2024_09_first_print_vintage": 281.279,
+    "sa_index_2024_10_first_print": 278.824,
+    "mom_pct_unrounded": -0.872799,
+    "bls_published_mom_pct_1dp": -0.9,
+    "bls_1dp_matches_rounded_index_calc": true,
+    "method_check_sep_2024_mom_from_vintage_2024_10_10": -4.1,
+    "method_check_matches_task_latest_published_mom_pct": true,
+    "alfred_csv_sha256": "6375e99fb483d499a22ef21ac9da2ba546c72eead52697ad7fe5711f5bd6615c"
+   },
+   "source": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=CUSR0000SETB01&vintage_date=2024-11-13",
+   "secondary_source": "https://www.bls.gov/news.release/archives/cpi_11132024.htm",
+   "notes": "Value = 100*(Oct/Sep - 1) from SA index levels in the ALFRED vintage dated 2024-11-13 (the first print; October 2024 is absent from the 2024-10-10 vintage and the September index is unchanged between the two vintages), rounded to 2 dp. This 2-dp index-level definition matches the task: the same computation on the 2024-10-10 vintage reproduces the task's latest_published_mom_pct for September (-4.10) exactly. BLS's published 1-dp change in the 2024-11-13 release (Table A/Table 1) is -0.9, consistent with the rounded calculation. BLS page read via WebFetch (direct download returned HTTP 403)."
+  },
+  "CPI_MEDICAL": {
+   "value": 0.28,
+   "label": null,
+   "inputs": {
+    "series_fred": "CPIMEDSL",
+    "alfred_vintage": "2024-11-13",
+    "sa_index_2024_09_first_print_vintage": 565.984,
+    "sa_index_2024_10_first_print": 567.587,
+    "mom_pct_unrounded": 0.283224,
+    "bls_published_mom_pct_1dp": 0.3,
+    "bls_1dp_matches_rounded_index_calc": true,
+    "method_check_sep_2024_mom_from_vintage_2024_10_10": 0.41,
+    "method_check_matches_task_latest_published_mom_pct": true,
+    "alfred_csv_sha256": "5df20861dc9dc7ab0a417f86bb9b8d7a61fc951045c2c987ddb6dbfeb92c4aff"
+   },
+   "source": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=CPIMEDSL&vintage_date=2024-11-13",
+   "secondary_source": "https://www.bls.gov/news.release/archives/cpi_11132024.htm",
+   "notes": "Value = 100*(Oct/Sep - 1) from SA index levels in the ALFRED vintage dated 2024-11-13 (the first print; October 2024 is absent from the 2024-10-10 vintage and the September index is unchanged between the two vintages), rounded to 2 dp. This 2-dp index-level definition matches the task: the same computation on the 2024-10-10 vintage reproduces the task's latest_published_mom_pct for September (+0.41) exactly. BLS's published 1-dp change in the 2024-11-13 release (Table A/Table 1) is +0.3, consistent with the rounded calculation. BLS page read via WebFetch (direct download returned HTTP 403). Release text: medical care index \"increased 0.3 percent over the month\"; Table 1 Medical care Sep-Oct SA = 0.3."
+  },
+  "CPI_NEWVEH": {
+   "value": -0.05,
+   "label": null,
+   "inputs": {
+    "series_fred": "CUSR0000SETA01",
+    "alfred_vintage": "2024-11-13",
+    "sa_index_2024_09_first_print_vintage": 177.051,
+    "sa_index_2024_10_first_print": 176.966,
+    "mom_pct_unrounded": -0.048009,
+    "bls_published_mom_pct_1dp": 0.0,
+    "bls_1dp_matches_rounded_index_calc": true,
+    "method_check_sep_2024_mom_from_vintage_2024_10_10": 0.15,
+    "method_check_matches_task_latest_published_mom_pct": true,
+    "alfred_csv_sha256": "802e98ba3e13f7ae0aa9dacbc3b4c45160092d0206b303e946e4bb5df5542959"
+   },
+   "source": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=CUSR0000SETA01&vintage_date=2024-11-13",
+   "secondary_source": "https://www.bls.gov/news.release/archives/cpi_11132024.htm",
+   "notes": "Value = 100*(Oct/Sep - 1) from SA index levels in the ALFRED vintage dated 2024-11-13 (the first print; October 2024 is absent from the 2024-10-10 vintage and the September index is unchanged between the two vintages), rounded to 2 dp. This 2-dp index-level definition matches the task: the same computation on the 2024-10-10 vintage reproduces the task's latest_published_mom_pct for September (+0.15) exactly. BLS's published 1-dp change in the 2024-11-13 release (Table A/Table 1) is +0.0, consistent with the rounded calculation. BLS page read via WebFetch (direct download returned HTTP 403). Unrounded -0.048 rounds to -0.05 at 2 dp; BLS prints 0.0 at 1 dp."
+  },
+  "CPI_SHELTER": {
+   "value": 0.38,
+   "label": null,
+   "inputs": {
+    "series_fred": "CUSR0000SAH1",
+    "alfred_vintage": "2024-11-13",
+    "sa_index_2024_09_first_print_vintage": 404.045,
+    "sa_index_2024_10_first_print": 405.59,
+    "mom_pct_unrounded": 0.382383,
+    "bls_published_mom_pct_1dp": 0.4,
+    "bls_1dp_matches_rounded_index_calc": true,
+    "method_check_sep_2024_mom_from_vintage_2024_10_10": 0.22,
+    "method_check_matches_task_latest_published_mom_pct": true,
+    "alfred_csv_sha256": "a18c56ad6298ca207c754fd0e83b89d9a51890b9b116b22c2af8846a25b44fd0"
+   },
+   "source": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=CUSR0000SAH1&vintage_date=2024-11-13",
+   "secondary_source": "https://www.bls.gov/news.release/archives/cpi_11132024.htm",
+   "notes": "Value = 100*(Oct/Sep - 1) from SA index levels in the ALFRED vintage dated 2024-11-13 (the first print; October 2024 is absent from the 2024-10-10 vintage and the September index is unchanged between the two vintages), rounded to 2 dp. This 2-dp index-level definition matches the task: the same computation on the 2024-10-10 vintage reproduces the task's latest_published_mom_pct for September (+0.22) exactly. BLS's published 1-dp change in the 2024-11-13 release (Table A/Table 1) is +0.4, consistent with the rounded calculation. BLS page read via WebFetch (direct download returned HTTP 403)."
+  },
+  "CPI_TRANSPSVC": {
+   "value": 0.44,
+   "label": null,
+   "inputs": {
+    "series_fred": "CUSR0000SAS4",
+    "alfred_vintage": "2024-11-13",
+    "sa_index_2024_09_first_print_vintage": 439.364,
+    "sa_index_2024_10_first_print": 441.301,
+    "mom_pct_unrounded": 0.440865,
+    "bls_published_mom_pct_1dp": 0.4,
+    "bls_1dp_matches_rounded_index_calc": true,
+    "method_check_sep_2024_mom_from_vintage_2024_10_10": 1.35,
+    "method_check_matches_task_latest_published_mom_pct": true,
+    "alfred_csv_sha256": "417c4f974ad059cc52e2968961795f6947349d036cf91b86589719dcddb10aa2"
+   },
+   "source": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=CUSR0000SAS4&vintage_date=2024-11-13",
+   "secondary_source": "https://www.bls.gov/news.release/archives/cpi_11132024.htm",
+   "notes": "Value = 100*(Oct/Sep - 1) from SA index levels in the ALFRED vintage dated 2024-11-13 (the first print; October 2024 is absent from the 2024-10-10 vintage and the September index is unchanged between the two vintages), rounded to 2 dp. This 2-dp index-level definition matches the task: the same computation on the 2024-10-10 vintage reproduces the task's latest_published_mom_pct for September (+1.35) exactly. BLS's published 1-dp change in the 2024-11-13 release (Table A/Table 1) is +0.4, consistent with the rounded calculation. BLS page read via WebFetch (direct download returned HTTP 403)."
+  },
+  "CPI_USEDCARS": {
+   "value": 2.72,
+   "label": null,
+   "inputs": {
+    "series_fred": "CUSR0000SETA02",
+    "alfred_vintage": "2024-11-13",
+    "sa_index_2024_09_first_print_vintage": 173.566,
+    "sa_index_2024_10_first_print": 178.29,
+    "mom_pct_unrounded": 2.721731,
+    "bls_published_mom_pct_1dp": 2.7,
+    "bls_1dp_matches_rounded_index_calc": true,
+    "method_check_sep_2024_mom_from_vintage_2024_10_10": 0.31,
+    "method_check_matches_task_latest_published_mom_pct": true,
+    "alfred_csv_sha256": "aaa0284f758eb5c71b04b0b3818c529075ce5e61ee94634162c31a6ab5376d67"
+   },
+   "source": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=CUSR0000SETA02&vintage_date=2024-11-13",
+   "secondary_source": "https://www.bls.gov/news.release/archives/cpi_11132024.htm",
+   "notes": "Value = 100*(Oct/Sep - 1) from SA index levels in the ALFRED vintage dated 2024-11-13 (the first print; October 2024 is absent from the 2024-10-10 vintage and the September index is unchanged between the two vintages), rounded to 2 dp. This 2-dp index-level definition matches the task: the same computation on the 2024-10-10 vintage reproduces the task's latest_published_mom_pct for September (+0.31) exactly. BLS's published 1-dp change in the 2024-11-13 release (Table A/Table 1) is +2.7, consistent with the rounded calculation. BLS page read via WebFetch (direct download returned HTTP 403)."
+  }
+ }
+}

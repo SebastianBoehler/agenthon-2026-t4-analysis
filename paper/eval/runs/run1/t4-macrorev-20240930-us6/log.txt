@@ -1,0 +1,4 @@
+mode=full-context launched={'unit': 21} succeeded={'unit': 21} requests=21 elapsed=82.3s
+  revision labels: same-stage vintage majority for 12 entities, 4 label(s) changed
+wrote paper/eval/runs/run1/t4-macrorev-20240930-us6/answer.json: 12 entities, 24 claims, reasons 3 reasons, 94.5s
+ok

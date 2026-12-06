@@ -1,0 +1,3 @@
+mode=retrieval launched={'group': 21} succeeded={'group': 21} requests=21 elapsed=19.5s
+wrote paper/eval/runs/run2/t4-eps-yoy-2023Q2-mixed/answer.json: 6 entities, 12 claims, reasons 3 reasons, 27.5s
+ok

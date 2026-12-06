@@ -1,0 +1,4 @@
+mode=full-context launched={'unit': 21} succeeded={'unit': 21} requests=21 elapsed=44.4s
+  horizon random-walk band floor: 6 of 6 bands widened
+wrote paper/eval/runs/run3/t4-fomc-curve-20240918/answer.json: 6 entities, 12 claims, reasons 3 reasons, 50.4s
+ok

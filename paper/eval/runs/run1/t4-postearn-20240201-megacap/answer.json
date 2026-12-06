@@ -1,0 +1,178 @@
+{
+ "task_id": "t4-postearn-20240201-megacap",
+ "schema_version": "3",
+ "target_type": "classification",
+ "entity_predictions": [
+  {
+   "entity_id": "AAPL",
+   "label": "positive_reaction",
+   "point_forecast": 0.0,
+   "interval": {
+    "level": 0.9,
+    "lo": -13.6071,
+    "hi": 13.7708
+   },
+   "claims": [
+    {
+     "doc_id": "EDGAR_0000320193_10K_20231103",
+     "span_start": 52440,
+     "span_end": 52696,
+     "claim": "The Company expects to make further business changes in the future, including as a result of legislative initiatives impacting the App Store, such as the European Union (\u201cEU\u201d) Digital Markets Act, which the Company is required to comply with by March 2024."
+    },
+    {
+     "doc_id": "EDGAR_0000320193_10K_20231103",
+     "span_start": 97917,
+     "span_end": 98165,
+     "claim": "Apple Inc. | 2023 Form 10-K | 18 Company Stock Performance The following graph shows a comparison of five-year cumulative total shareholder return, calculated on a dividend-reinvested basis, for the Company, the S&P 500 Index and the Dow Jones U.S."
+    }
+   ]
+  },
+  {
+   "entity_id": "AMZN",
+   "label": "positive_reaction",
+   "point_forecast": 3.25,
+   "interval": {
+    "level": 0.9,
+    "lo": -10.3943,
+    "hi": 16.8943
+   },
+   "claims": [
+    {
+     "doc_id": "EDGAR_0001018724_10Q_20231027",
+     "span_start": 109291,
+     "span_end": 109601,
+     "claim": "Internet, online commerce, cloud services, and new and emerging technologies, as well as those outlined in Item\u00a01A of Part II, \u201cRisk Factors.\u201d Fourth Quarter 2023 Guidance \u2022 Net sales are expected to be between $160.0 billion and $167.0 billion, or to grow between 7% and 12% compared with fourth quarter 2022."
+    },
+    {
+     "doc_id": "EDGAR_0001018724_10Q_20231027",
+     "span_start": 43370,
+     "span_end": 43749,
+     "claim": "of $ 12.8 billion 2024 - 2062 2.73 % - 4.10 % 2.83 % - 4.15 % 12,750 \u00a0 12,750 \u00a0 December 2022 Notes issuance of $ 8.3 billion 2024 - 2032 4.55 % - 4.70 % 4.61 % - 4.83 % 8,250 \u00a0 8,250 \u00a0 Credit Facility 1,042 \u00a0 972 \u00a0 Total face value of long-term debt 70,542 \u00a0 67,472 \u00a0 Unamortized discount and issuance costs, net ( 393 ) ( 379 ) Less: current portion of long-term debt ( 2,999 )"
+    }
+   ]
+  },
+  {
+   "entity_id": "META",
+   "label": "positive_reaction",
+   "point_forecast": 4.0,
+   "interval": {
+    "level": 0.9,
+    "lo": -7.37914,
+    "hi": 14.5331
+   },
+   "claims": [
+    {
+     "doc_id": "EDGAR_0001326801_10Q_20231026",
+     "span_start": 96414,
+     "span_end": 96793,
+     "claim": "across our Family of Apps increased 31% year-over-year in the third quarter of 2023, partially offset by a 6% year-over-year decrease in our average price per ad. Income from operations for the third quarter of 2023 was $13.75\u00a0billion, an increase of $8.08\u00a0billion, or 143%, compared to the third quarter of 2022, due to an increase in advertising revenue and a decrease in costs"
+    },
+    {
+     "doc_id": "EDGAR_0001326801_10Q_20231026",
+     "span_start": 97589,
+     "span_end": 97874,
+     "claim": "Income (loss) from operations $ 17,490 $ 9,336 87% $ (3,742) $ (3,672) (2)% $ 13,748 $ 5,664 143% Operating margin 52\u00a0 % 34\u00a0 % (1,782) % (1,288) % 40\u00a0 % 20\u00a0 % \u2022 Net income was $11.58\u00a0billion, with diluted earnings per share (EPS) of $4.39 for the three months ended September\u00a030, 2023."
+    }
+   ]
+  }
+ ],
+ "evidence_trace": "retrieval: 6 admitted documents dated on or before 2024-01-31; 23 House requests; forecasts are medians of sampled House replies; claims quote admitted documents verbatim; reasons 3 reasons.",
+ "notes": {
+  "samples_per_entity": {
+   "AAPL": 8,
+   "AMZN": 8,
+   "META": 7
+  }
+ },
+ "submitted_reasons": [
+  {
+   "reason_id": "r1",
+   "premise": "across our Family of Apps increased 31% year-over-year in the third quarter of 2023, partially offset by a 6% year-over-year decrease in our average price per ad. Income from operations for the third quarter of 2023 was $13.75\u00a0billion, an increase of $8.08\u00a0billion, or 143%, compared to the third quarter of 2022, due to an increase in advertising revenue and a decrease in costs",
+   "mechanism": "META's income from operations increased 143% YoY to $13.75B in Q3 2023, with net income of $11.58B and EPS of $4.39, indicating robust profitability and growth momentum.",
+   "answer_implication": "META's submitted label is positive_reaction with interval [-7.37914, 14.5331]; the strong Q3 2023 earnings beat supports expectations of continued positive momentum into Q4 2023 earnings, driving the bullish abnormal return forecast despite the interval spanning both positive and negative territory.",
+   "citations": [
+    {
+     "doc_id": "EDGAR_0001326801_10Q_20231026",
+     "span_start": 95854,
+     "span_end": 97354
+    },
+    {
+     "doc_id": "EDGAR_0001326801_10Q_20231026",
+     "span_start": 96982,
+     "span_end": 98482
+    },
+    {
+     "doc_id": "EDGAR_0000320193_10K_20231103",
+     "span_start": 97291,
+     "span_end": 98791
+    },
+    {
+     "doc_id": "EDGAR_0001018724_10Q_20231027",
+     "span_start": 108696,
+     "span_end": 110196
+    }
+   ],
+   "scope": {
+    "entities": [
+     "META"
+    ]
+   }
+  },
+  {
+   "reason_id": "r2",
+   "premise": "Internet, online commerce, cloud services, and new and emerging technologies, as well as those outlined in Item\u00a01A of Part II, \u201cRisk Factors.\u201d Fourth Quarter 2023 Guidance \u2022 Net sales are expected to be between $160.0 billion and $167.0 billion, or to grow between 7% and 12% compared with fourth quarter 2022.",
+   "mechanism": "AMZN's Q4 2023 net sales guidance is $160.0B\u2013$167.0B, representing 7%\u201312% growth vs. Q4 2022, signaling continued expansion in core business segments.",
+   "answer_implication": "AMZN's submitted label is positive_reaction with interval [-10.3943, 16.8943]; the revenue growth guidance supports expectations of strong Q4 2023 results, contributing to the bullish abnormal return forecast despite the wide interval reflecting uncertainty.",
+   "citations": [
+    {
+     "doc_id": "EDGAR_0001018724_10Q_20231027",
+     "span_start": 108696,
+     "span_end": 110196
+    },
+    {
+     "doc_id": "EDGAR_0001326801_10Q_20231026",
+     "span_start": 95854,
+     "span_end": 97354
+    },
+    {
+     "doc_id": "EDGAR_0001326801_10Q_20231026",
+     "span_start": 96982,
+     "span_end": 98482
+    }
+   ],
+   "scope": {
+    "entities": [
+     "AMZN"
+    ]
+   }
+  },
+  {
+   "reason_id": "r3",
+   "premise": "Apple Inc. | 2023 Form 10-K | 18 Company Stock Performance The following graph shows a comparison of five-year cumulative total shareholder return, calculated on a dividend-reinvested basis, for the Company, the S&P 500 Index and the Dow Jones U.S.",
+   "mechanism": "AAPL's Services revenue increased 11% in Q1 FY24 (ended 2023-12-30), indicating resilient demand in high-margin businesses less susceptible to cyclical downturns.",
+   "answer_implication": "AAPL's submitted label is positive_reaction with interval [-13.6071, 13.7708]; the 11% Services revenue growth supports expectations of durable earnings strength, contributing to the bullish abnormal reaction forecast despite the symmetric interval around zero reflecting market uncertainty.",
+   "citations": [
+    {
+     "doc_id": "EDGAR_0000320193_10K_20231103",
+     "span_start": 97291,
+     "span_end": 98791
+    },
+    {
+     "doc_id": "EDGAR_0001326801_10Q_20231026",
+     "span_start": 95854,
+     "span_end": 97354
+    },
+    {
+     "doc_id": "EDGAR_0001326801_10Q_20231026",
+     "span_start": 96982,
+     "span_end": 98482
+    }
+   ],
+   "scope": {
+    "entities": [
+     "AAPL"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "i": 4,
+ "secs": 19.1,
+ "prompt_chars": 92875,
+ "temperature": 0.0,
+ "error": null,
+ "reply": "{\n  \"predictions\": [\n    {\n      \"entity_id\": \"USB\",\n      \"analysis\": \"YoY EPS growth in percent; base EPS 0.91; baseline 0% (carry forward prior YoY growth of -6.4%); signals: Q2 2024 EPS up 15.5% YoY, net interest income down 8.9%, noninterest income up 3.3%, provision for credit losses up 23.6%; expect moderation in growth; point forecast 10.0%; sigma 5.0 based on quarterly EPS volatility.\",\n      \"baseline\": 0.0,\n      \"point_forecast\": 10.0,\n      \"level_forecast\": null,\n      \"base_value\": 0.91,\n      \"latest_level\": 0.97,\n      \"sigma\": 5.0,\n      \"lo\": 1.8,\n      \"hi\": 18.2,\n      \"evidence\": [{\"doc_id\": \"EDGAR_0000036104_10Q_20240806\", \"quote\": \"Per Common Share Earnings per share $ .97 $ .84 15.5 $ 1.75 $ 1.87 (6.4)\"}]\n    },\n    {\n      \"entity_id\": \"WFC\",\n      \"analysis\": \"YoY EPS growth in percent; base EPS 1.48; baseline 6% (carry forward prior YoY growth from Q2 2024); signals: Q2 2024 EPS up 6% YoY, net interest income down 9%, noninterest income up 19%, provision down 28%; expect similar trend; point forecast 6.0%; sigma 4.0 based on quarterly EPS volatility.\",\n      \"baseline\": 6.0,\n      \"point_forecast\": 6.0,\n      \"level_forecast\": null,\n      \"base_value\": 1.48,\n      \"latest_level\": 1.33,\n      \"sigma\": 4.0,\n      \"lo\": 0.4,\n      \"hi\": 11.6,\n      \"evidence\": [{\"doc_id\": \"EDGAR_0000072971_10Q_20240801\", \"quote\": \"Wells Fargo net income for second quarter 2024 was $4.9 billion ($1.33 diluted EPS), compared with $4.9 billion ($1.25 diluted EPS) in the same period a year ago.\"}]\n    }\n  ]\n}"
+}

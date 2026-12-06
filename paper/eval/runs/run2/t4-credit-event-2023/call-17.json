@@ -1,0 +1,8 @@
+{
+ "i": 17,
+ "secs": 4.1,
+ "prompt_chars": 93072,
+ "temperature": 0.7,
+ "error": null,
+ "reply": "{\"predictions\": [{\"entity_id\": \"M\", \"analysis\": \"Target: credit_event_12m (probability). Baseline: 0.05 (historical distress rate for retailers). Signals: Macy's shows stable liquidity ($1.6B ABL availability), investment-grade credit ratings (BBB-/Ba1), positive operating cash flow ($1.6B), and manageable debt maturities. No near-term solvency stress. Expected change: -0.03. Forecast probability: 0.02.\", \"baseline\": 0.05, \"point_forecast\": 0.02, \"level_forecast\": null, \"base_value\": null, \"sigma\": 0.03, \"lo\": 0.00, \"hi\": 0.04, \"label\": \"no_event\", \"probability\": 0.98, \"evidence\": [{\"doc_id\": \"EDGAR_0000794367_10K_20230324\", \"quote\": \"As of January 28, 2023, borrowing capacity of the ABL Credit Facility was $2,935 million\"}]}]}, {\"entity_id\": \"ODFL\", \"analysis\": \"Target: credit_event_12m (probability). Baseline: 0.01 (low historical distress for asset-based truckers). Signals: ODFL has strong liquidity ($186M cash, $211M ABL availability), zero long-term debt maturities near-term, consistent profitability, and no covenant concerns. Balance sheet shows net debt near zero. Expected change: -0.005. Forecast probability: 0.005.\", \"baseline\": 0.01, \"point_forecast\": 0.005, \"level_forecast\": null, \"base_value\": null, \"sigma\": 0.01, \"lo\": 0.00, \"hi\": 0.02, \"label\": \"no_event\", \"probability\": 0.995, \"evidence\": [{\"doc_id\": \"EDGAR_0000878927_10K_20230222\", \"quote\": \"As of December 31, 2022, we had $679.1 million remaining authorized under the 2021 Repurchase Program.\"}]}]}]"
+}

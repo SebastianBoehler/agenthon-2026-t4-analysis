@@ -1,0 +1,141 @@
+{
+  "unit_id": "t4-credit-event-2023",
+  "target": "credit_event_12m",
+  "retrieved": "2026-10-07",
+  "entities": {
+    "BBBY": {
+      "value": null,
+      "label": "credit_event",
+      "inputs": {
+        "event_type": "chapter_11_filing",
+        "event_date": "2023-04-23",
+        "court": "U.S. Bankruptcy Court, District of New Jersey",
+        "8k_accession": "0001193125-23-111754",
+        "8k_filed": "2023-04-24",
+        "8k_items": "1.01,1.03,2.03,2.04,5.02,7.01,8.01,9.01"
+      },
+      "source": "https://www.sec.gov/Archives/edgar/data/886158/000119312523111754/d465247d8k.htm",
+      "notes": "Item 1.03: 'On April 23, 2023 (the Petition Date), Bed Bath and Beyond, Inc. ... filed a voluntary petition ... under Chapter 11'. Item 2.04: filing accelerated the credit agreement and 2024/2034/2044 senior notes. Inside window 2023-03-31..2024-03-31 inclusive. Pre-window context only: an 8-K filed 2023-03-30 (0001193125-23-084725) already carried Item 2.04; it predates the window and is not used. EDGAR registrant later renamed '20230930-DK-Butterfly-1, Inc.'"
+    },
+    "BBY": {
+      "value": null,
+      "label": "no_event",
+      "inputs": {
+        "event_type": null,
+        "event_date": null,
+        "8k_items_in_window": [
+          "1.01,1.02,9.01 (2023-04-13 new credit facility)",
+          "2.02 x4",
+          "5.02/5.07 governance"
+        ]
+      },
+      "source": "https://data.sec.gov/submissions/CIK0000764478.json",
+      "notes": "No-event determination: EDGAR submissions index scanned for every 8-K/8-K/A filed 2023-03-25..2024-04-10; none carries Item 1.03 (Bankruptcy or Receivership) or Item 2.04 (Triggering Events that Accelerate a Direct Financial Obligation), no NT 10-K/NT 10-Q or deregistration filings, and no exchange-offer/debt-restructuring 8-K. Limitation: rating-agency press releases (S&P/Moody's) could not be retrieved directly (S&P site blocked automated access), so absence of a rating-agency-recognized distressed exchange rests on the issuer's own filings showing no exchange offer. The 2023-04-13 Item 1.01/1.02 8-K is a routine replacement revolving credit agreement, not a distressed exchange."
+    },
+    "M": {
+      "value": null,
+      "label": "no_event",
+      "inputs": {
+        "event_type": null,
+        "event_date": null,
+        "8k_items_in_window": [
+          "2.02 x4",
+          "2.05,2.06 (2024-02-27 restructuring/impairment)",
+          "5.02/5.07",
+          "7.01",
+          "8.01"
+        ]
+      },
+      "source": "https://data.sec.gov/submissions/CIK0000794367.json",
+      "notes": "No-event determination: EDGAR submissions index scanned for every 8-K/8-K/A filed 2023-03-25..2024-04-10; none carries Item 1.03 (Bankruptcy or Receivership) or Item 2.04 (Triggering Events that Accelerate a Direct Financial Obligation), no NT 10-K/NT 10-Q or deregistration filings, and no exchange-offer/debt-restructuring 8-K. Limitation: rating-agency press releases (S&P/Moody's) could not be retrieved directly (S&P site blocked automated access), so absence of a rating-agency-recognized distressed exchange rests on the issuer's own filings showing no exchange offer. The 2024-02-27 Items 2.05/2.06 are store-closure costs and impairments, not a credit event. The 2024-04-10 Item 1.01 8-K is outside the window."
+    },
+    "ODFL": {
+      "value": null,
+      "label": "no_event",
+      "inputs": {
+        "event_type": null,
+        "event_date": null,
+        "8k_items_in_window": [
+          "2.02 x4",
+          "5.02/5.07",
+          "7.01",
+          "8.01"
+        ]
+      },
+      "source": "https://data.sec.gov/submissions/CIK0000878927.json",
+      "notes": "No-event determination: EDGAR submissions index scanned for every 8-K/8-K/A filed 2023-03-25..2024-04-10; none carries Item 1.03 (Bankruptcy or Receivership) or Item 2.04 (Triggering Events that Accelerate a Direct Financial Obligation), no NT 10-K/NT 10-Q or deregistration filings, and no exchange-offer/debt-restructuring 8-K. Limitation: rating-agency press releases (S&P/Moody's) could not be retrieved directly (S&P site blocked automated access), so absence of a rating-agency-recognized distressed exchange rests on the issuer's own filings showing no exchange offer."
+    },
+    "RAD": {
+      "value": null,
+      "label": "credit_event",
+      "inputs": {
+        "event_type": "chapter_11_filing",
+        "event_date": "2023-10-15",
+        "court": "U.S. Bankruptcy Court, District of New Jersey",
+        "8k_accession": "0001104659-23-109236",
+        "8k_filed": "2023-10-16",
+        "8k_items": "1.01,1.03,2.04,7.01,8.01,9.01"
+      },
+      "source": "https://www.sec.gov/Archives/edgar/data/84129/000110465923109236/tm2328505d1_8k.htm",
+      "notes": "Item 1.03: 'On October 15, 2023 (the Petition Date), Rite Aid Corporation ... filed voluntary petitions ... under chapter 11'. Item 2.04: filing was an event of default accelerating the 2018 credit agreement and indentures. Inside window 2023-03-31..2024-03-31 inclusive. No earlier in-window payment default or exchange was verified (none sought beyond the 8-K item scan). EDGAR registrant later renamed 'NEW RITE AID, LLC'."
+    },
+    "WBA": {
+      "value": null,
+      "label": "no_event",
+      "inputs": {
+        "event_type": null,
+        "event_date": null,
+        "8k_items_in_window": [
+          "1.01,2.03 (2023-08-10 new credit agreement)",
+          "2.02",
+          "5.02/5.07",
+          "7.01",
+          "8.01"
+        ]
+      },
+      "source": "https://data.sec.gov/submissions/CIK0001618921.json",
+      "notes": "No-event determination: EDGAR submissions index scanned for every 8-K/8-K/A filed 2023-03-25..2024-04-10; none carries Item 1.03 (Bankruptcy or Receivership) or Item 2.04 (Triggering Events that Accelerate a Direct Financial Obligation), no NT 10-K/NT 10-Q or deregistration filings, and no exchange-offer/debt-restructuring 8-K. Limitation: rating-agency press releases (S&P/Moody's) could not be retrieved directly (S&P site blocked automated access), so absence of a rating-agency-recognized distressed exchange rests on the issuer's own filings showing no exchange offer. The 2023-08-10 Item 1.01/2.03 8-K is a new credit agreement (new borrowing), not a distressed exchange."
+    },
+    "WE": {
+      "value": null,
+      "label": "credit_event",
+      "inputs": {
+        "event_type": "chapter_11_filing",
+        "event_date": "2023-11-06",
+        "8k_accession": "0001193125-23-271902",
+        "8k_filed": "2023-11-07",
+        "8k_items": "1.01,1.03,2.04,7.01,8.01,9.01",
+        "earlier_in_window_events": [
+          {
+            "type": "distressed_debt_exchange_consummated",
+            "date": "2023-05-05",
+            "source": "https://www.sec.gov/Archives/edgar/data/1813756/000119312523137700/d371663d8k.htm",
+            "verification": "exchange of 7.875% and 5.00% senior notes due 2025 into new 1L/2L/3L PIK notes due 2027, consummated 2023-05-05 per WeWork 8-K (primary). Rating-agency recognition (S&P 'SD', 7.875% notes to 'D') is reported only by secondary press (Commercial Observer, 2023-05-03: https://commercialobserver.com/2023/05/weworks-credit-rating-tantamount-to-a-default-sp-says/); the S&P release itself was not retrievable -> not counted as the verified event."
+          },
+          {
+            "type": "missed_interest_payment_grace_period",
+            "date": "2023-10-02",
+            "source": "https://www.sec.gov/Archives/edgar/data/1813756/000119312523249122/d555211d8k.htm",
+            "verification": "WeWork 8-K: elected to withhold ~$37.3m cash and $57.9m PIK interest due 2023-10-02 on secured notes; 30-day grace period before an event of default. Forbearance agreement entered 2023-10-30 (8-K 0001193125-23-266674)."
+          }
+        ]
+      },
+      "source": "https://www.sec.gov/Archives/edgar/data/1813756/000119312523271902/d522028d8k.htm",
+      "notes": "Item 1.03: 'On November 6, 2023 (the Petition Date), WeWork Inc. ... filed voluntary petitions ... under Chapter 11', D.N.J. Inside window 2023-03-31..2024-03-31 inclusive. Earliest primary-verified event used for event_date is the Chapter 11 filing; a missed coupon (grace period) on 2023-10-02 and a May-2023 distressed exchange (S&P 'SD' per secondary press only) also fall in the window. Label is credit_event under any of these readings."
+    },
+    "YELL": {
+      "value": null,
+      "label": "credit_event",
+      "inputs": {
+        "event_type": "chapter_11_filing",
+        "event_date": "2023-08-06",
+        "court": "U.S. Bankruptcy Court, District of Delaware",
+        "8k_accession": "0001193125-23-204370",
+        "8k_filed": "2023-08-07",
+        "8k_items": "1.03,2.03,2.04,5.02,7.01,8.01,9.01"
+      },
+      "source": "https://www.sec.gov/Archives/edgar/data/716006/000119312523204370/d483482d8k.htm",
+      "notes": "Item 1.03: 'On August 6, 2023 (the Petition Date), Yellow Corporation ... filed a voluntary petition ... under Chapter 11'. Item 2.04: filing accelerated the 2019 credit agreement, ABL and UST tranche loans. Inside window 2023-03-31..2024-03-31 inclusive. No earlier in-window payment default verified (none sought beyond the 8-K item scan)."
+    }
+  }
+}

@@ -1,0 +1,420 @@
+{
+ "task_id": "t4-macrorev-20240930-us6",
+ "schema_version": "3",
+ "target_type": "classification",
+ "entity_predictions": [
+  {
+   "entity_id": "DGORDER_2024-07_20241025",
+   "label": "down",
+   "point_forecast": 289687.0,
+   "interval": {
+    "level": 0.9,
+    "lo": 288500.0,
+    "hi": 290851.0
+   },
+   "claims": [
+    {
+     "doc_id": "ALFRED_DGORDER_VINTAGES_20240930",
+     "span_start": 2291,
+     "span_end": 2395,
+     "claim": "- The 2024-07 estimate was revised DOWN from 289645.0 (as of 2024-08-26) to 289454.0 (as of 2024-09-04)."
+    },
+    {
+     "doc_id": "ALFRED_DGORDER_VINTAGES_20240930",
+     "span_start": 2396,
+     "span_end": 2498,
+     "claim": "- The 2024-07 estimate was revised UP from 289454.0 (as of 2024-09-04) to 289587.0 (as of 2024-09-26)."
+    }
+   ]
+  },
+  {
+   "entity_id": "DGORDER_2024-08_20241025",
+   "label": "down",
+   "point_forecast": 289632.0,
+   "interval": {
+    "level": 0.9,
+    "lo": 288388.0,
+    "hi": 290713.0
+   },
+   "claims": [
+    {
+     "doc_id": "ALFRED_DGORDER_VINTAGES_20240930",
+     "span_start": 1343,
+     "span_end": 1396,
+     "claim": "2024-08 | -- | -- | -- | -- | -- | -- | -- | 289720.0"
+    },
+    {
+     "doc_id": "ALFRED_DGORDER_VINTAGES_20240930",
+     "span_start": 557,
+     "span_end": 724,
+     "claim": "reference_month | as_of_2024-06-04 | as_of_2024-06-27 | as_of_2024-07-03 | as_of_2024-07-25 | as_of_2024-08-02 | as_of_2024-08-26 | as_of_2024-09-04 | as_of_2024-09-26"
+    }
+   ]
+  },
+  {
+   "entity_id": "HOUST_2024-07_20241018",
+   "label": "up",
+   "point_forecast": 1236.0,
+   "interval": {
+    "level": 0.9,
+    "lo": 1229.24,
+    "hi": 1241.5
+   },
+   "claims": [
+    {
+     "doc_id": "ALFRED_HOUST_VINTAGES_20240930",
+     "span_start": 1385,
+     "span_end": 1485,
+     "claim": "- The 2024-07 estimate was revised DOWN from 1238.0 (as of 2024-08-16) to 1237.0 (as of 2024-09-18)."
+    },
+    {
+     "doc_id": "ALFRED_HOUST_VINTAGES_20240930",
+     "span_start": 0,
+     "span_end": 49,
+     "claim": "HOUST \u2014 New Privately-Owned Housing Units Started"
+    }
+   ]
+  },
+  {
+   "entity_id": "INDPRO_2024-07_20241017",
+   "label": "down",
+   "point_forecast": 102.15,
+   "interval": {
+    "level": 0.9,
+    "lo": 101.448,
+    "hi": 102.815
+   },
+   "claims": [
+    {
+     "doc_id": "ALFRED_INDPRO_VINTAGES_20240930",
+     "span_start": 3108,
+     "span_end": 3212,
+     "claim": "- The 2024-07 estimate was revised DOWN from 102.8887 (as of 2024-08-15) to 102.3058 (as of 2024-09-17)."
+    },
+    {
+     "doc_id": "ALFRED_INDPRO_VINTAGES_20240930",
+     "span_start": 44,
+     "span_end": 215,
+     "claim": "Source: ALFRED (Federal Reserve Bank of St. Louis archival FRED), series INDPRO. Underlying data: Federal Reserve Board (G.17). Units: index 2017=100, seasonally adjusted."
+    }
+   ]
+  },
+  {
+   "entity_id": "INDPRO_2024-08_20241017",
+   "label": "down",
+   "point_forecast": 103.0,
+   "interval": {
+    "level": 0.9,
+    "lo": 102.294,
+    "hi": 103.695
+   },
+   "claims": [
+    {
+     "doc_id": "ALFRED_INDPRO_VINTAGES_20240930",
+     "span_start": 3108,
+     "span_end": 3212,
+     "claim": "- The 2024-07 estimate was revised DOWN from 102.8887 (as of 2024-08-15) to 102.3058 (as of 2024-09-17)."
+    },
+    {
+     "doc_id": "ALFRED_INDPRO_VINTAGES_20240930",
+     "span_start": 1963,
+     "span_end": 2065,
+     "claim": "- The 2024-03 estimate was revised UP from 102.5001 (as of 2024-08-15) to 102.5186 (as of 2024-09-17)."
+    }
+   ]
+  },
+  {
+   "entity_id": "PAYEMS_2024-07_20241004",
+   "label": "down",
+   "point_forecast": 158564.0,
+   "interval": {
+    "level": 0.9,
+    "lo": 158316.0,
+    "hi": 158819.0
+   },
+   "claims": [
+    {
+     "doc_id": "ALFRED_PAYEMS_VINTAGES_20240930",
+     "span_start": 1563,
+     "span_end": 1667,
+     "claim": "- The 2024-07 estimate was revised DOWN from 158723.0 (as of 2024-08-02) to 158637.0 (as of 2024-09-06)."
+    },
+    {
+     "doc_id": "ALFRED_PAYEMS_VINTAGES_20240930",
+     "span_start": 1038,
+     "span_end": 1142,
+     "claim": "- The 2024-04 estimate was revised DOWN from 158271.0 (as of 2024-06-07) to 158214.0 (as of 2024-07-05)."
+    }
+   ]
+  },
+  {
+   "entity_id": "PAYEMS_2024-08_20241004",
+   "label": "down",
+   "point_forecast": 158706.0,
+   "interval": {
+    "level": 0.9,
+    "lo": 158460.0,
+    "hi": 159023.0
+   },
+   "claims": [
+    {
+     "doc_id": "BLS_CES_PRELIM_BENCHMARK_20240821",
+     "span_start": 7249,
+     "span_end": 7390,
+     "claim": "The preliminary estimate of the benchmark revision\nindicates an adjustment to March 2024 total nonfarm employment of -818,000 (-0.5 percent)."
+    },
+    {
+     "doc_id": "ALFRED_PAYEMS_VINTAGES_20240930",
+     "span_start": 1458,
+     "span_end": 1562,
+     "claim": "- The 2024-06 estimate was revised DOWN from 158609.0 (as of 2024-08-02) to 158548.0 (as of 2024-09-06)."
+    }
+   ]
+  },
+  {
+   "entity_id": "PAYEMS_2024-08_20241101",
+   "label": "down",
+   "point_forecast": 158000.0,
+   "interval": {
+    "level": 0.9,
+    "lo": 157285.0,
+    "hi": 159852.0
+   },
+   "claims": [
+    {
+     "doc_id": "BLS_CES_PRELIM_BENCHMARK_20240821",
+     "span_start": 7249,
+     "span_end": 7390,
+     "claim": "The preliminary estimate of the benchmark revision\nindicates an adjustment to March 2024 total nonfarm employment of -818,000 (-0.5 percent)."
+    },
+    {
+     "doc_id": "ALFRED_PAYEMS_VINTAGES_20240930",
+     "span_start": 1458,
+     "span_end": 1562,
+     "claim": "- The 2024-06 estimate was revised DOWN from 158609.0 (as of 2024-08-02) to 158548.0 (as of 2024-09-06)."
+    }
+   ]
+  },
+  {
+   "entity_id": "PI_2024-07_20241031",
+   "label": "up",
+   "point_forecast": 24887.0,
+   "interval": {
+    "level": 0.9,
+    "lo": 24459.2,
+    "hi": 25250.6
+   },
+   "claims": [
+    {
+     "doc_id": "ALFRED_PI_VINTAGES_20240930",
+     "span_start": 2121,
+     "span_end": 2221,
+     "claim": "- The 2024-07 estimate was revised UP from 24015.4 (as of 2024-08-30) to 24803.2 (as of 2024-09-27)."
+    },
+    {
+     "doc_id": "ALFRED_PI_VINTAGES_20240930",
+     "span_start": 1002,
+     "span_end": 1102,
+     "claim": "- The 2024-01 estimate was revised UP from 23560.0 (as of 2024-08-30) to 24226.7 (as of 2024-09-27)."
+    }
+   ]
+  },
+  {
+   "entity_id": "PI_2024-08_20241127",
+   "label": "down",
+   "point_forecast": 24944.0,
+   "interval": {
+    "level": 0.9,
+    "lo": 24665.9,
+    "hi": 25937.8
+   },
+   "claims": [
+    {
+     "doc_id": "ALFRED_PI_VINTAGES_20240930",
+     "span_start": 2121,
+     "span_end": 2221,
+     "claim": "- The 2024-07 estimate was revised UP from 24015.4 (as of 2024-08-30) to 24803.2 (as of 2024-09-27)."
+    },
+    {
+     "doc_id": "ALFRED_PI_VINTAGES_20240930",
+     "span_start": 1002,
+     "span_end": 1102,
+     "claim": "- The 2024-01 estimate was revised UP from 23560.0 (as of 2024-08-30) to 24226.7 (as of 2024-09-27)."
+    }
+   ]
+  },
+  {
+   "entity_id": "RSAFS_2024-07_20241017",
+   "label": "down",
+   "point_forecast": 710900.0,
+   "interval": {
+    "level": 0.9,
+    "lo": 708106.0,
+    "hi": 713400.0
+   },
+   "claims": [
+    {
+     "doc_id": "ALFRED_RSAFS_VINTAGES_20240930",
+     "span_start": 1597,
+     "span_end": 1699,
+     "claim": "- The 2024-07 estimate was revised UP from 709668.0 (as of 2024-08-15) to 710409.0 (as of 2024-09-17)."
+    },
+    {
+     "doc_id": "ALFRED_RSAFS_VINTAGES_20240930",
+     "span_start": 0,
+     "span_end": 60,
+     "claim": "RSAFS \u2014 Advance Retail Sales: Retail Trade and Food Services"
+    }
+   ]
+  },
+  {
+   "entity_id": "RSAFS_2024-08_20241115",
+   "label": "up",
+   "point_forecast": 711286.0,
+   "interval": {
+    "level": 0.9,
+    "lo": 708156.0,
+    "hi": 714097.0
+   },
+   "claims": [
+    {
+     "doc_id": "ALFRED_RSAFS_VINTAGES_20240930",
+     "span_start": 1597,
+     "span_end": 1699,
+     "claim": "- The 2024-07 estimate was revised UP from 709668.0 (as of 2024-08-15) to 710409.0 (as of 2024-09-17)."
+    },
+    {
+     "doc_id": "ALFRED_RSAFS_VINTAGES_20240930",
+     "span_start": 0,
+     "span_end": 60,
+     "claim": "RSAFS \u2014 Advance Retail Sales: Retail Trade and Food Services"
+    }
+   ]
+  }
+ ],
+ "evidence_trace": "full-context: 7 admitted documents dated on or before 2024-09-30; 24 House requests; forecasts are medians of sampled House replies; claims quote admitted documents verbatim; reasons 3 reasons.",
+ "notes": {
+  "samples_per_entity": {
+   "DGORDER_2024-07_20241025": 21,
+   "DGORDER_2024-08_20241025": 16,
+   "HOUST_2024-07_20241018": 16,
+   "INDPRO_2024-07_20241017": 12,
+   "INDPRO_2024-08_20241017": 11,
+   "PAYEMS_2024-07_20241004": 15,
+   "PAYEMS_2024-08_20241004": 15,
+   "PAYEMS_2024-08_20241101": 15,
+   "PI_2024-07_20241031": 15,
+   "PI_2024-08_20241127": 15,
+   "RSAFS_2024-07_20241017": 15,
+   "RSAFS_2024-08_20241115": 15
+  }
+ },
+ "submitted_reasons": [
+  {
+   "reason_id": "r1",
+   "premise": "- The 2024-07 estimate was revised DOWN from 158723.0 (as of 2024-08-02) to 158637.0 (as of 2024-09-06).",
+   "mechanism": "PAYEMS July revised down 86k; INDPRO July revised down 0.5829 index points; HOUST July revised down 1.0 thousand units; PI July revised up 787.8 billion. These show PAYEMS, INDPRO, HOUST have recent downward revisions while PI has upward revision, indicating persistent revision direction for each series.",
+   "answer_implication": "PAYEMS_2024-07_20241004 down (158637.0), PAYEMS_2024-08_20241004 down (158779.0), PAYEMS_2024-08_20241101 down (158779.0); INDPRO_2024-07_20241017 down (102.3058), INDPRO_2024-08_20241017 down (103.1389); HOUST_2024-07_20241018 up (1237.0) despite prior down revision due to offsetting drivers; PI_2024-07_20241031 up (24803.2), PI_2024-08_20241127 down (24853.7) as first estimate with no prior revision.",
+   "citations": [
+    {
+     "doc_id": "ALFRED_PAYEMS_VINTAGES_20240930",
+     "span_start": 983,
+     "span_end": 1668
+    },
+    {
+     "doc_id": "ALFRED_INDPRO_VINTAGES_20240930",
+     "span_start": 2410,
+     "span_end": 3213
+    },
+    {
+     "doc_id": "ALFRED_HOUST_VINTAGES_20240930",
+     "span_start": 932,
+     "span_end": 1486
+    },
+    {
+     "doc_id": "ALFRED_PI_VINTAGES_20240930",
+     "span_start": 947,
+     "span_end": 2222
+    }
+   ],
+   "scope": {
+    "entities": [
+     "PAYEMS_2024-07_20241004",
+     "PAYEMS_2024-08_20241004",
+     "PAYEMS_2024-08_20241101",
+     "INDPRO_2024-07_20241017",
+     "INDPRO_2024-08_20241017",
+     "HOUST_2024-07_20241018",
+     "PI_2024-07_20241031",
+     "PI_2024-08_20241127"
+    ]
+   }
+  },
+  {
+   "reason_id": "r2",
+   "premise": "The preliminary estimate of the benchmark revision\nindicates an adjustment to March 2024 total nonfarm employment of -818,000 (-0.5 percent).",
+   "mechanism": "Preliminary benchmark indicates March 2024 total nonfarm employment revised down -818,000. This signals downward bias for nearby months in CES series, with final revision to update all CES series.",
+   "answer_implication": "PAYEMS_2024-07_20241004 down (158637.0), PAYEMS_2024-08_20241004 down (158779.0), PAYEMS_2024-08_20241101 down (158779.0) due to benchmark-driven downward expectation for August and July 2024 estimates.",
+   "citations": [
+    {
+     "doc_id": "BLS_CES_PRELIM_BENCHMARK_20240821",
+     "span_start": 6795,
+     "span_end": 7391
+    },
+    {
+     "doc_id": "BLS_CES_PRELIM_BENCHMARK_20240821",
+     "span_start": 6410,
+     "span_end": 6793
+    },
+    {
+     "doc_id": "BLS_CES_PRELIM_BENCHMARK_20240821",
+     "span_start": 7393,
+     "span_end": 7709
+    }
+   ],
+   "scope": {
+    "entities": [
+     "PAYEMS_2024-07_20241004",
+     "PAYEMS_2024-08_20241004",
+     "PAYEMS_2024-08_20241101"
+    ]
+   }
+  },
+  {
+   "reason_id": "r3",
+   "premise": "Revision schedule: first estimate ~4 weeks after month end; revised monthly and in NIPA annual updates.",
+   "mechanism": "PI first estimate ~4 weeks after month end, revised monthly and in NIPA annual updates. DGORDER advance estimate ~4 weeks after month end, revised in full M3 release. INDPRO first estimate mid-month, revised each following release. HOUST first estimate mid-month, revised in next two monthly releases. Vintage tables show revision patterns: DGORDER July revised down then up; INDPRO March revised up; PAYEMS April and June revised down. Typical revision sizes inform interval width.",
+   "answer_implication": "DGORDER_2024-07_20241025 down (289587.0) despite prior up revision due to small net change and typical size; DGORDER_2024-08_20241025 down (289720.0) as first estimate with historical down tendency; RSAFS_2024-07_20241017 down (710409.0) after prior up revision expecting slight down; RSAFS_2024-08_20241115 up (710773.0) as first estimate expecting up based on alternating pattern.",
+   "citations": [
+    {
+     "doc_id": "ALFRED_PI_VINTAGES_20240930",
+     "span_start": 0,
+     "span_end": 286
+    },
+    {
+     "doc_id": "ALFRED_DGORDER_VINTAGES_20240930",
+     "span_start": 0,
+     "span_end": 338
+    },
+    {
+     "doc_id": "ALFRED_INDPRO_VINTAGES_20240930",
+     "span_start": 0,
+     "span_end": 303
+    },
+    {
+     "doc_id": "ALFRED_HOUST_VINTAGES_20240930",
+     "span_start": 0,
+     "span_end": 294
+    }
+   ],
+   "scope": {
+    "entities": [
+     "DGORDER_2024-07_20241025",
+     "DGORDER_2024-08_20241025",
+     "RSAFS_2024-07_20241017",
+     "RSAFS_2024-08_20241115"
+    ]
+   }
+  }
+ ]
+}

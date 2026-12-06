@@ -1,0 +1,8 @@
+{
+ "i": 16,
+ "secs": 5.7,
+ "prompt_chars": 93888,
+ "temperature": 0.7,
+ "error": null,
+ "reply": "{\"predictions\": [{\"entity_id\": \"BBBY\", \"analysis\": \"Target: credit_event_12m (probability). Baseline: 0 (no prior event in table). Signals: Going concern warning (substantial doubt for 12 months), covenant breach Jan 2023, $925M Credit Facilities debt classified current, negative operating cash flow -$890M 9mo, recurring losses, liquidity stress. High default risk.\", \"baseline\": 0, \"point_forecast\": 0.85, \"level_forecast\": null, \"base_value\": null, \"sigma\": 0.2, \"lo\": 0.527, \"hi\": 1.0, \"label\": \"credit_event\", \"probability\": 0.85, \"evidence\": [{\"doc_id\": \"EDGAR_0000886158_10Q_20230126\", \"quote\": \"Based on recurring losses from operations and negative cash flows from operations for the nine months ended November 26, 2022 as well as current cash and liquidity projections, the Company has concluded that there is substantial doubt about the Company\u2019s ability to continue as a going concern for the next 12 months.\"}]}, {\"entity_id\": \"BBY\", \"analysis\": \"Target: credit_event_12m (probability). Baseline: 0 (no prior event). Signals: Strong liquidity ($2.25B cash), investment-grade credit (BBB+/A3), covenant compliance, profitable ($1.419B net earnings), low leverage. No solvency stress.\", \"baseline\": 0, \"point_forecast\": 0.01, \"level_forecast\": null, \"base_value\": null, \"sigma\": 0.005, \"lo\": 0.002, \"hi\": 0.018, \"label\": \"no_event\", \"probability\": 0.99, \"evidence\": [{\"doc_id\": \"EDGAR_0000764478_10K_20230317\", \"quote\": \"As of January 28, 2023, we were in compliance with all financial covenants.\"}]}]}"
+}

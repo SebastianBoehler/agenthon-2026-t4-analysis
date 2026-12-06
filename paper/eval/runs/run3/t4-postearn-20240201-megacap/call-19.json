@@ -1,0 +1,8 @@
+{
+ "i": 19,
+ "secs": 2.8,
+ "prompt_chars": 55781,
+ "temperature": 0.7,
+ "error": null,
+ "reply": "{\n  \"entity_id\": \"META\",\n  \"analysis\": \"Target: one-day abnormal return (%) after 2024-02-01 earnings release. Baseline: 0% (carry forward latest pre-cutoff value). Signals: Q3 2023 results show strong growth\u2014revenue up 23%, income from operations up 143%, net income up 164%, EPS up 156% YoY. Advertising revenue up 24%, ad impressions up 31%, partially offset by 6% lower avg price per ad. Family metrics: DAP up 7%, MAP up 7% YoY. RL segment down 26% QoQ but improving cost structure. No negative signals in filings. Typical one-day stock reaction to earnings: 3-10% move. Strong fundamentals suggest positive reaction.\",\n  \"baseline\": 0,\n  \"point_forecast\": 4.5,\n  \"level_forecast\": null,\n  \"base_value\": null,\n  \"sigma\": 3.5,\n  \"lo\": -1.2,\n  \"hi\": 10.2,\n  \"label\": \"positive_reaction\",\n  \"probability\": 0.7,\n  \"evidence\": [{\"doc_id\": \"E15\", \"quote\": \"Income from operations for the third quarter of 2023 was $13.75billion, an increase of $8.08billion, or 143%, compared to the third quarter of 2022\"}]\n}"
+}

@@ -1,0 +1,370 @@
+{
+ "task_id": "t4-cotpos-202411-us10",
+ "schema_version": "3",
+ "target_type": "ranking",
+ "entity_predictions": [
+  {
+   "entity_id": "CORN_CBT",
+   "point_forecast": 0.8,
+   "interval": {
+    "level": 0.9,
+    "lo": -12.2489,
+    "hi": 19.0113
+   },
+   "claims": [
+    {
+     "doc_id": "MKT_SNAPSHOT_20241031",
+     "span_start": 968,
+     "span_end": 1160,
+     "claim": "- Between 2024-09-30 and 2024-10-30, the 2-year Treasury yield rose from 3.66% to 4.15% and the 10-year from 3.81% to 4.29% \u2014 a sharp October backup in yields after the September Fed rate cut."
+    },
+    {
+     "doc_id": "COT_CORN_CBT_20241025",
+     "span_start": 2767,
+     "span_end": 2900,
+     "claim": "- As of the 2024-10-22 report, the noncommercial net position was +17,840 contracts (+1.09% of the 1,643,455-contract open interest)."
+    }
+   ]
+  },
+  {
+   "entity_id": "ES_SP500",
+   "point_forecast": -0.5,
+   "interval": {
+    "level": 0.9,
+    "lo": -9.64328,
+    "hi": 11.1884
+   },
+   "claims": [
+    {
+     "doc_id": "MKT_SNAPSHOT_20241031",
+     "span_start": 1282,
+     "span_end": 1441,
+     "claim": "- The VIX rose from 16.73 on 2024-09-30 to 20.35 on 2024-10-30, an elevated level consistent with hedging demand ahead of the 2024-11-05 U.S. general election."
+    },
+    {
+     "doc_id": "COT_ES_SP500_20241025",
+     "span_start": 0,
+     "span_end": 112,
+     "claim": "CFTC Commitments of Traders (legacy report, futures only): E-mini S&P 500 futures \u2014 Chicago Mercantile Exchange."
+    }
+   ]
+  },
+  {
+   "entity_id": "EURO_FX",
+   "point_forecast": 1.0,
+   "interval": {
+    "level": 0.9,
+    "lo": -23.4407,
+    "hi": 23.1633
+   },
+   "claims": [
+    {
+     "doc_id": "MKT_SNAPSHOT_20241031",
+     "span_start": 1161,
+     "span_end": 1281,
+     "claim": "- The broad dollar index rose from 121.29 to 124.82 over October, and the yen weakened from 143.25 to 153.15 per dollar."
+    },
+    {
+     "doc_id": "COT_EURO_FX_20241025",
+     "span_start": 0,
+     "span_end": 105,
+     "claim": "CFTC Commitments of Traders (legacy report, futures only): Euro FX futures \u2014 Chicago Mercantile Exchange."
+    }
+   ]
+  },
+  {
+   "entity_id": "GOLD_CMX",
+   "point_forecast": -2.0,
+   "interval": {
+    "level": 0.9,
+    "lo": -23.0167,
+    "hi": 10.4534
+   },
+   "claims": [
+    {
+     "doc_id": "COT_GOLD_CMX_20241025",
+     "span_start": 2850,
+     "span_end": 2977,
+     "claim": "- Over the four reports from 2024-09-24 to 2024-10-22, the net position moved by -19,186 contracts (from +315,390 to +296,204)."
+    },
+    {
+     "doc_id": "COT_GOLD_CMX_20241025",
+     "span_start": 2716,
+     "span_end": 2849,
+     "claim": "- As of the 2024-10-22 report, the noncommercial net position was +296,204 contracts (+51.63% of the 573,760-contract open interest)."
+    }
+   ]
+  },
+  {
+   "entity_id": "JPY_CME",
+   "point_forecast": -10.0,
+   "interval": {
+    "level": 0.9,
+    "lo": -38.6925,
+    "hi": 20.821
+   },
+   "claims": [
+    {
+     "doc_id": "MKT_SNAPSHOT_20241031",
+     "span_start": 1161,
+     "span_end": 1281,
+     "claim": "- The broad dollar index rose from 121.29 to 124.82 over October, and the yen weakened from 143.25 to 153.15 per dollar."
+    },
+    {
+     "doc_id": "COT_JPY_CME_20241025",
+     "span_start": 0,
+     "span_end": 110,
+     "claim": "CFTC Commitments of Traders (legacy report, futures only): Japanese yen futures \u2014 Chicago Mercantile Exchange."
+    }
+   ]
+  },
+  {
+   "entity_id": "NATGAS_NYMEX",
+   "point_forecast": 1.2,
+   "interval": {
+    "level": 0.9,
+    "lo": -10.0429,
+    "hi": 9.42195
+   },
+   "claims": [
+    {
+     "doc_id": "MKT_SNAPSHOT_20241031",
+     "span_start": 692,
+     "span_end": 758,
+     "claim": "Henry Hub natural gas spot (DHHNGSP, $/MMBtu) | 1.94 | 2.65 | 2.03"
+    },
+    {
+     "doc_id": "COT_NATGAS_NYMEX_20241025",
+     "span_start": 0,
+     "span_end": 120,
+     "claim": "CFTC Commitments of Traders (legacy report, futures only): Henry Hub natural gas futures \u2014 New York Mercantile Exchange."
+    }
+   ]
+  },
+  {
+   "entity_id": "SILVER_CMX",
+   "point_forecast": 0.8,
+   "interval": {
+    "level": 0.9,
+    "lo": -18.0662,
+    "hi": 8.06283
+   },
+   "claims": [
+    {
+     "doc_id": "COT_SILVER_CMX_20241025",
+     "span_start": 2776,
+     "span_end": 2900,
+     "claim": "- Over the four reports from 2024-09-24 to 2024-10-22, the net position moved by +4,157 contracts (from +62,198 to +66,355)."
+    },
+    {
+     "doc_id": "COT_SILVER_CMX_20241025",
+     "span_start": 2643,
+     "span_end": 2775,
+     "claim": "- As of the 2024-10-22 report, the noncommercial net position was +66,355 contracts (+42.19% of the 157,264-contract open interest)."
+    }
+   ]
+  },
+  {
+   "entity_id": "UST_10Y",
+   "point_forecast": 2.0,
+   "interval": {
+    "level": 0.9,
+    "lo": -9.09985,
+    "hi": 17.1852
+   },
+   "claims": [
+    {
+     "doc_id": "MKT_SNAPSHOT_20241031",
+     "span_start": 968,
+     "span_end": 1160,
+     "claim": "- Between 2024-09-30 and 2024-10-30, the 2-year Treasury yield rose from 3.66% to 4.15% and the 10-year from 3.81% to 4.29% \u2014 a sharp October backup in yields after the September Fed rate cut."
+    },
+    {
+     "doc_id": "COT_UST_10Y_20241025",
+     "span_start": 0,
+     "span_end": 119,
+     "claim": "CFTC Commitments of Traders (legacy report, futures only): U.S. Treasury 10-Year Note futures \u2014 Chicago Board of Trade."
+    }
+   ]
+  },
+  {
+   "entity_id": "UST_2Y",
+   "point_forecast": -3.0,
+   "interval": {
+    "level": 0.9,
+    "lo": -14.7918,
+    "hi": 21.7648
+   },
+   "claims": [
+    {
+     "doc_id": "MKT_SNAPSHOT_20241031",
+     "span_start": 968,
+     "span_end": 1160,
+     "claim": "- Between 2024-09-30 and 2024-10-30, the 2-year Treasury yield rose from 3.66% to 4.15% and the 10-year from 3.81% to 4.29% \u2014 a sharp October backup in yields after the September Fed rate cut."
+    },
+    {
+     "doc_id": "COT_UST_2Y_20241025",
+     "span_start": 0,
+     "span_end": 118,
+     "claim": "CFTC Commitments of Traders (legacy report, futures only): U.S. Treasury 2-Year Note futures \u2014 Chicago Board of Trade."
+    }
+   ]
+  },
+  {
+   "entity_id": "WTI_NYMEX",
+   "point_forecast": -0.5,
+   "interval": {
+    "level": 0.9,
+    "lo": -7.60323,
+    "hi": 6.2677
+   },
+   "claims": [
+    {
+     "doc_id": "MKT_SNAPSHOT_20241031",
+     "span_start": 629,
+     "span_end": 691,
+     "claim": "WTI crude oil spot (DCOILWTICO, $/bbl) | 79.36 | 68.75 | 68.91"
+    },
+    {
+     "doc_id": "COT_WTI_NYMEX_20241025",
+     "span_start": 0,
+     "span_end": 132,
+     "claim": "CFTC Commitments of Traders (legacy report, futures only): WTI crude oil futures (physical delivery) \u2014 New York Mercantile Exchange."
+    }
+   ]
+  }
+ ],
+ "evidence_trace": "full-context: 12 admitted documents dated on or before 2024-10-31; 23 House requests; forecasts are medians of sampled House replies; claims quote admitted documents verbatim; reasons 3 reasons.",
+ "notes": {
+  "samples_per_entity": {
+   "CORN_CBT": 21,
+   "ES_SP500": 17,
+   "EURO_FX": 17,
+   "GOLD_CMX": 17,
+   "JPY_CME": 17,
+   "NATGAS_NYMEX": 17,
+   "SILVER_CMX": 17,
+   "UST_10Y": 17,
+   "UST_2Y": 17,
+   "WTI_NYMEX": 17
+  }
+ },
+ "submitted_reasons": [
+  {
+   "reason_id": "r1",
+   "premise": "- Between 2024-09-30 and 2024-10-30, the 2-year Treasury yield rose from 3.66% to 4.15% and the 10-year from 3.81% to 4.29% \u2014 a sharp October backup in yields after the September Fed rate cut.",
+   "mechanism": "Sharp October yield rises (2y: 3.66%\u21924.15%, 10y: 3.81%\u21924.29%) and dollar strength (121.29\u2192124.82) pressured longs in rates and metals, while crowded shorts in euro and yen (net -4.38%, -10.1%, -30.38% OI) and extreme longs in gold/silver (51.63%, 42.19% OI) created reversal pressure; modest longs in corn, equities, oil (1.09%, 1.05%, 10.54% OI) had room to grow.",
+   "answer_implication": "CORN_CBT 0.8 (modest rise from low crowding), ES_SP500 -0.5 (profit-taking after record highs), EURO_FX 1.0 (short-covering from crowded -4.38%), GOLD_CMX -2.0 (long liquidation from elevated 51.63%), JPY_CME -10.0 (reversal from crowded long 6.16% amid dollar strength), NATGAS_NYMEX 1.2 (short-covering from -10.1% OI), SILVER_CMX 0.8 (modest rise from 42.19% OI), UST_10Y 2.0 (short-covering from -18.2% OI), UST_2Y -3.0 (short extension despite -30.38% crowding), WTI_NYMEX -0.5 (mild long liquidation from 10.54% OI).",
+   "citations": [
+    {
+     "doc_id": "MKT_SNAPSHOT_20241031",
+     "span_start": 930,
+     "span_end": 1743
+    },
+    {
+     "doc_id": "COT_CORN_CBT_20241025",
+     "span_start": 2569,
+     "span_end": 3129
+    },
+    {
+     "doc_id": "COT_GOLD_CMX_20241025",
+     "span_start": 2517,
+     "span_end": 3031
+    },
+    {
+     "doc_id": "COT_SILVER_CMX_20241025",
+     "span_start": 2444,
+     "span_end": 2954
+    }
+   ],
+   "scope": {
+    "entities": [
+     "CORN_CBT",
+     "ES_SP500",
+     "EURO_FX",
+     "GOLD_CMX",
+     "JPY_CME",
+     "NATGAS_NYMEX",
+     "SILVER_CMX",
+     "UST_10Y",
+     "UST_2Y",
+     "WTI_NYMEX"
+    ]
+   }
+  },
+  {
+   "reason_id": "r2",
+   "premise": "- The VIX rose from 16.73 on 2024-09-30 to 20.35 on 2024-10-30, an elevated level consistent with hedging demand ahead of the 2024-11-05 U.S. general election.",
+   "mechanism": "Elevated VIX (16.73\u219220.35) signals election hedging; historically, macro events trigger repositioning: rate and currency specs reduce extremes pre-event (covering crowded shorts/longs), while equity/commodity specs may pause new bets, leading to short-covering in rates/yen/euro and mild long liquidation in equities/oil.",
+   "answer_implication": "CORN_CBT 0.8 (indecisive, mild inflow), ES_SP500 -0.5 (equity pause/profit-taking), EURO_FX 1.0 (euro short-covering), GOLD_CMX -2.0 (gold long pause), JPY_CME -10.0 (yen long unwind), NATGAS_NYMEX 1.2 (gas short-covering), SILVER_CMX 0.8 (silver mild inflow), UST_10Y 2.0 (rate short-covering), UST_2Y -3.0 (2y shorts extend on hawkish fears), WTI_NYMEX -0.5 (oil long pause).",
+   "citations": [
+    {
+     "doc_id": "MKT_SNAPSHOT_20241031",
+     "span_start": 930,
+     "span_end": 1743
+    },
+    {
+     "doc_id": "MKT_SNAPSHOT_20241031",
+     "span_start": 370,
+     "span_end": 928
+    },
+    {
+     "doc_id": "COT_METHODOLOGY_20241025",
+     "span_start": 1522,
+     "span_end": 1996
+    },
+    {
+     "doc_id": "COT_GOLD_CMX_20241025",
+     "span_start": 2517,
+     "span_end": 3031
+    }
+   ],
+   "scope": {
+    "entities": [
+     "CORN_CBT",
+     "ES_SP500",
+     "EURO_FX",
+     "GOLD_CMX",
+     "JPY_CME",
+     "NATGAS_NYMEX",
+     "SILVER_CMX",
+     "UST_10Y",
+     "UST_2Y",
+     "WTI_NYMEX"
+    ]
+   }
+  },
+  {
+   "reason_id": "r3",
+   "premise": "- The broad dollar index rose from 121.29 to 124.82 over October, and the yen weakened from 143.25 to 153.15 per dollar.",
+   "mechanism": "Dollar strength (121.29\u2192124.82) and yen weakness (143.25\u2192153.15) pressured euro and yen longs, encouraged dollar longs indirectly via short-covering in euro/yen, weighed on commodities (gold, silver, oil, gas, corn) via cheaper USD pricing, while supporting short-dated rate shorts on inflation fears.",
+   "answer_implication": "CORN_CBT 0.8 (dollar headwind offset by inflows), ES_SP500 -0.5 (dollar strength mild equity headwind), EURO_FX 1.0 (euro short-covering on dollar strength), GOLD_CMX -2.0 (dollar pressure on gold), JPY_CME -10.0 (yen weakness triggers long unwind), NATGAS_NYMEX 1.2 (gas shorts cover on dollar/inflation), SILVER_CMX 0.8 (dollar headwind), UST_10Y 2.0 (dollar/inflation supports short-covering), UST_2Y -3.0 (dollar strength extends 2y shorts), WTI_NYMEX -0.5 (dollar pressure on oil).",
+   "citations": [
+    {
+     "doc_id": "MKT_SNAPSHOT_20241031",
+     "span_start": 930,
+     "span_end": 1743
+    },
+    {
+     "doc_id": "MKT_SNAPSHOT_20241031",
+     "span_start": 370,
+     "span_end": 928
+    }
+   ],
+   "scope": {
+    "entities": [
+     "CORN_CBT",
+     "ES_SP500",
+     "EURO_FX",
+     "GOLD_CMX",
+     "JPY_CME",
+     "NATGAS_NYMEX",
+     "SILVER_CMX",
+     "UST_10Y",
+     "UST_2Y",
+     "WTI_NYMEX"
+    ]
+   }
+  }
+ ]
+}

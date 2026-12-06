@@ -1,0 +1,8 @@
+{
+ "i": 14,
+ "secs": 2.7,
+ "prompt_chars": 55454,
+ "temperature": 0.7,
+ "error": null,
+ "reply": "{\n  \"entity_id\": \"AAPL\",\n  \"analysis\": \"Abnormal return = (company return from 2024-02-01 close to 2024-02-02 close) minus SPY return. Baseline is 0% (no change). Evidence shows Apple's fiscal year 2023 total net sales decreased 3% year-over-year, Services net sales increased 9%, and gross margin percentage increased to 44.1%. Share repurchase program continued with $76.6 billion spent in 2023. No clear near-term catalysts in filings; historical one-day earnings reactions for large caps often exceed 1% in magnitude. Expected abnormal return near 0% with moderate uncertainty.\",\n  \"baseline\": 0,\n  \"point_forecast\": 0.0,\n  \"level_forecast\": null,\n  \"base_value\": null,\n  \"sigma\": 1.5,\n  \"lo\": -2.5,\n  \"hi\": 2.5,\n  \"label\": \"flat\",\n  \"probability\": 0.6,\n  \"evidence\": [{\"doc_id\": \"E10\", \"quote\": \"The Company\u2019s total net sales were $383.3 billion and net income was $97.0 billion during 2023. The Company\u2019s total net sales decreased 3% or $11.0 billion during 2023 compared to 2022.\"}]}\n}"
+}

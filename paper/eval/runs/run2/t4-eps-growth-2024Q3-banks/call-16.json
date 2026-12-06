@@ -1,0 +1,8 @@
+{
+ "i": 16,
+ "secs": 5.8,
+ "prompt_chars": 92875,
+ "temperature": 0.7,
+ "error": null,
+ "reply": "{\n  \"predictions\": [\n    {\n      \"entity_id\": \"USB\",\n      \"analysis\": \"YoY EPS growth in percent; base EPS 0.91; baseline 0% (no change); Q2 2024 diluted EPS $0.97 vs $0.84 YoY (+15.5%); signals: net interest income down 8.9% QoQ, noninterest income up 3.3%; notable item FDIC assessment -$0.01 EPS; expect modest EPS growth; sigma 5 pts from historical quarterly EPS volatility.\",\n      \"baseline\": 0,\n      \"point_forecast\": 10,\n      \"level_forecast\": 1.001,\n      \"base_value\": 0.91,\n      \"latest_level\": 0.97,\n      \"sigma\": 5,\n      \"lo\": 2,\n      \"hi\": 18,\n      \"evidence\": [{\"doc_id\": \"EDGAR_0000036104_10Q_20240806\", \"quote\": \"Per Common Share Earnings per share $ .97\u00a0 $ .84\u00a0 15.5\u00a0 $ 1.75\u00a0 $ 1.87\u00a0 (6.4)\"}]\n    },\n    {\n      \"entity_id\": \"WFC\",\n      \"analysis\": \"YoY EPS growth in percent; base EPS 1.48; baseline 0%; Q2 2024 diluted EPS $1.33 vs $1.25 YoY (+6.4%); signals: net interest income down 9%, noninterest income up 19%, provision down 28%, expenses up 2%; expect slight EPS growth; sigma 4 pts from quarterly EPS stability.\",\n      \"baseline\": 0,\n      \"point_forecast\": 6,\n      \"level_forecast\": 1.5688,\n      \"base_value\": 1.48,\n      \"latest_level\": 1.33,\n      \"sigma\": 4,\n      \"lo\": 0,\n      \"hi\": 12,\n      \"evidence\": [{\"doc_id\": \"EDGAR_0000072971_10Q_20240801\", \"quote\": \"Wells Fargo net income for second quarter 2024 was $4.9\u00a0billion ($1.33 diluted EPS), compared with $4.9\u00a0billion ($1.25\u00a0diluted EPS) in the same period a year ago.\"}]\n    }\n  ]\n}"
+}

@@ -1,0 +1,160 @@
+{
+ "task_id": "t4-postearn-20240201-megacap",
+ "schema_version": "3",
+ "target_type": "classification",
+ "entity_predictions": [
+  {
+   "entity_id": "AAPL",
+   "label": "positive_reaction",
+   "point_forecast": 0.0,
+   "interval": {
+    "level": 0.9,
+    "lo": -13.252,
+    "hi": 13.252
+   },
+   "claims": [
+    {
+     "doc_id": "EDGAR_0000320193_10K_20231103",
+     "span_start": 52440,
+     "span_end": 52696,
+     "claim": "The Company expects to make further business changes in the future, including as a result of legislative initiatives impacting the App Store, such as the European Union (\u201cEU\u201d) Digital Markets Act, which the Company is required to comply with by March 2024."
+    },
+    {
+     "doc_id": "EDGAR_0000320193_10K_20231103",
+     "span_start": 111588,
+     "span_end": 111749,
+     "claim": "Apple Inc. | 2023 Form 10-K | 24 Capital Return Program In addition to its contractual cash requirements, the Company has an authorized share repurchase program."
+    }
+   ]
+  },
+  {
+   "entity_id": "AMZN",
+   "label": "positive_reaction",
+   "point_forecast": 2.5,
+   "interval": {
+    "level": 0.9,
+    "lo": -10.9689,
+    "hi": 16.8615
+   },
+   "claims": [
+    {
+     "doc_id": "EDGAR_0001018724_10Q_20231027",
+     "span_start": 8255,
+     "span_end": 8634,
+     "claim": "Benefit (provision) for income taxes ( 69 ) ( 2,306 ) 1,990 \u00a0 ( 4,058 ) Equity-method investment activity, net of tax ( 3 ) ( 4 ) ( 16 ) ( 12 ) Net income (loss) $ 2,872 \u00a0 $ 9,879 \u00a0 $ ( 3,000 ) $ 19,801 \u00a0 Basic earnings per share $ 0.28 \u00a0 $ 0.96 \u00a0 $ ( 0.29 ) $ 1.93 \u00a0 Diluted earnings per share $ 0.28 \u00a0 $ 0.94 \u00a0 $ ( 0.29 ) $ 1.89 \u00a0 Weighted-average shares used in computation of"
+    },
+    {
+     "doc_id": "EDGAR_0001018724_10Q_20231027",
+     "span_start": 17645,
+     "span_end": 18019,
+     "claim": "Three Months Ended September 30, Nine Months Ended September 30, 2022 2023 2022 2023 Shares used in computation of basic earnings per share 10,191 \u00a0 10,322 \u00a0 10,178 \u00a0 10,286 \u00a0 Total dilutive effect of outstanding stock awards 140 \u00a0 236 \u00a0 \u2014 \u00a0 166 \u00a0 Shares used in computation of diluted earnings per share 10,331 \u00a0 10,558 \u00a0 10,178 \u00a0 10,452 \u00a0 Other Income (Expense), Net Other"
+    }
+   ]
+  },
+  {
+   "entity_id": "META",
+   "label": "positive_reaction",
+   "point_forecast": 3.75,
+   "interval": {
+    "level": 0.9,
+    "lo": -10.6618,
+    "hi": 16.996
+   },
+   "claims": [
+    {
+     "doc_id": "EDGAR_0001326801_10Q_20231026",
+     "span_start": 96414,
+     "span_end": 96793,
+     "claim": "across our Family of Apps increased 31% year-over-year in the third quarter of 2023, partially offset by a 6% year-over-year decrease in our average price per ad. Income from operations for the third quarter of 2023 was $13.75\u00a0billion, an increase of $8.08\u00a0billion, or 143%, compared to the third quarter of 2022, due to an increase in advertising revenue and a decrease in costs"
+    },
+    {
+     "doc_id": "EDGAR_0001326801_10Q_20231026",
+     "span_start": 97589,
+     "span_end": 97874,
+     "claim": "Income (loss) from operations $ 17,490 $ 9,336 87% $ (3,742) $ (3,672) (2)% $ 13,748 $ 5,664 143% Operating margin 52\u00a0 % 34\u00a0 % (1,782) % (1,288) % 40\u00a0 % 20\u00a0 % \u2022 Net income was $11.58\u00a0billion, with diluted earnings per share (EPS) of $4.39 for the three months ended September\u00a030, 2023."
+    }
+   ]
+  }
+ ],
+ "evidence_trace": "retrieval: 6 admitted documents dated on or before 2024-01-31; 23 House requests; forecasts are medians of sampled House replies; claims quote admitted documents verbatim; reasons 3 reasons.",
+ "notes": {
+  "samples_per_entity": {
+   "AAPL": 8,
+   "AMZN": 8,
+   "META": 7
+  }
+ },
+ "submitted_reasons": [
+  {
+   "reason_id": "r1",
+   "premise": "Benefit (provision) for income taxes ( 69 ) ( 2,306 ) 1,990 \u00a0 ( 4,058 ) Equity-method investment activity, net of tax ( 3 ) ( 4 ) ( 16 ) ( 12 ) Net income (loss) $ 2,872 \u00a0 $ 9,879 \u00a0 $ ( 3,000 ) $ 19,801 \u00a0 Basic earnings per share $ 0.28 \u00a0 $ 0.96 \u00a0 $ ( 0.29 ) $ 1.93 \u00a0 Diluted earnings per share $ 0.28 \u00a0 $ 0.94 \u00a0 $ ( 0.29 ) $ 1.89 \u00a0 Weighted-average shares used in computation of",
+   "mechanism": "For AMZN, Q3 2023 net income was $9.879B and EPS $0.96. For META, Q3 2023 income from operations increased 143% YoY to $13.75B and net income was $11.58B with EPS $4.39.",
+   "answer_implication": "AMZN and META both have submitted label 'positive_reaction'. The strong earnings growth signals in R3, R5, and R6 support expectations of positive market reaction to earnings, consistent with their submitted forecasts.",
+   "citations": [
+    {
+     "doc_id": "EDGAR_0001018724_10Q_20231027",
+     "span_start": 7695,
+     "span_end": 9195
+    },
+    {
+     "doc_id": "EDGAR_0001326801_10Q_20231026",
+     "span_start": 95854,
+     "span_end": 97354
+    },
+    {
+     "doc_id": "EDGAR_0001326801_10Q_20231026",
+     "span_start": 96982,
+     "span_end": 98482
+    }
+   ],
+   "scope": {
+    "entities": [
+     "AMZN",
+     "META"
+    ]
+   }
+  },
+  {
+   "reason_id": "r2",
+   "premise": "Apple Inc. | 2023 Form 10-K | 24 Capital Return Program In addition to its contractual cash requirements, the Company has an authorized share repurchase program.",
+   "mechanism": "AAPL has an authorized share repurchase program in addition to contractual cash requirements.",
+   "answer_implication": "AAPL has submitted label 'positive_reaction'. The capital return program supports expectations of positive sentiment, contributing to the submitted forecast.",
+   "citations": [
+    {
+     "doc_id": "EDGAR_0000320193_10K_20231103",
+     "span_start": 110919,
+     "span_end": 112419
+    }
+   ],
+   "scope": {
+    "entities": [
+     "AAPL"
+    ]
+   }
+  },
+  {
+   "reason_id": "r3",
+   "premise": "The Company expects to make further business changes in the future, including as a result of legislative initiatives impacting the App Store, such as the European Union (\u201cEU\u201d) Digital Markets Act, which the Company is required to comply with by March 2024.",
+   "mechanism": "AAPL faces compliance with EU Digital Markets Act by March 2024. META has a board member deciding not to stand for re-election at the 2024 Annual Meeting.",
+   "answer_implication": "AAPL and META both have submitted label 'positive_reaction'. Despite these risks, the submitted forecasts reflect positive reactions, indicating that other factors like earnings growth and capital returns outweigh these concerns.",
+   "citations": [
+    {
+     "doc_id": "EDGAR_0000320193_10K_20231103",
+     "span_start": 51818,
+     "span_end": 53318
+    },
+    {
+     "doc_id": "EDGAR_0001326801_8K_20240118",
+     "span_start": 1564,
+     "span_end": 2828
+    }
+   ],
+   "scope": {
+    "entities": [
+     "AAPL",
+     "META"
+    ]
+   }
+  }
+ ]
+}

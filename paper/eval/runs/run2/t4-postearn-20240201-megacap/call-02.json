@@ -1,0 +1,8 @@
+{
+ "i": 2,
+ "secs": 3.9,
+ "prompt_chars": 55409,
+ "temperature": 0.0,
+ "error": null,
+ "reply": "{\n  \"entity_id\": \"AMZN\",\n  \"analysis\": \"Abnormal return = (AMZN total return from 2024-02-01 close to 2024-02-02 close) minus SPY return over same window. Baseline: 0% (no change). Signals: Q3 2023 net income $2.87B (down from $9.879B YoY), guidance for Q4 2023 sales $160.0B-$167.0B (7%-12% growth), operating income $7.0B-$11.0B (up from $2.7B). Mixed signals: weak earnings vs strong guidance. Typical one-day earnings reaction sigma ~3-5%. Forecast: slight positive reaction due to guidance optimism outweighing earnings miss.\",\n  \"baseline\": 0,\n  \"point_forecast\": 1.5,\n  \"level_forecast\": null,\n  \"base_value\": null,\n  \"sigma\": 3.0,\n  \"lo\": -3.4,\n  \"hi\": 6.4,\n  \"label\": \"positive_reaction\",\n  \"probability\": 0.55,\n  \"evidence\": [{\"doc_id\": \"E21\", \"quote\": \"sales are expected to be between $160.0 billion and $167.0 billion, or to grow between 7% and 12% compared with fourth quarter 2022.\"}]\n}"
+}

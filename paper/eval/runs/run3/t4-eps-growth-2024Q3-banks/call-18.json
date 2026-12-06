@@ -1,0 +1,8 @@
+{
+ "i": 18,
+ "secs": 4.4,
+ "prompt_chars": 92927,
+ "temperature": 0.7,
+ "error": null,
+ "reply": "{\n  \"predictions\": [\n    {\n      \"entity_id\": \"GS\",\n      \"analysis\": \"EPS growth percent; base value 5.47; baseline 179.4; net interest income up 33%, investment banking fees up 21%, other principal transactions up 429%, provision for credit losses down 54%; EPS expected to rise sharply from prior year's low base; typical quarterly EPS change ~150%; sigma 50.\",\n      \"baseline\": 179.4,\n      \"point_forecast\": 179.4,\n      \"level_forecast\": 15.24,\n      \"base_value\": 5.47,\n      \"latest_level\": 3.08,\n      \"sigma\": 50,\n      \"lo\": 113.4,\n      \"hi\": 245.4,\n      \"evidence\": [{\"doc_id\": \"EDGAR_0000886982_10Q_20240802\", \"quote\": \"Diluted earnings per common share (EPS) was $8.62 for the second quarter of 2024, compared with $3.08 for the second quarter of 2023.\"}]\n    },\n    {\n      \"entity_id\": \"JPM\",\n      \"analysis\": \"EPS growth percent; base value 4.33; baseline 41.3; net interest income up 4%, noninterest revenue up 41%, Visa shares gain $7.9B, provision for credit losses up 5%; EPS expected to rise from prior year; typical quarterly EPS change ~15%; sigma 10.\",\n      \"baseline\": 41.3,\n      \"point_forecast\": 41.3,\n      \"level_forecast\": 6.12,\n      \"base_value\": 4.33,\n      \"latest_level\": 4.75,\n      \"sigma\": 10,\n      \"lo\": 27.9,\n      \"hi\": 54.7,\n      \"evidence\": [{\"doc_id\": \"EDGAR_0000019617_10Q_20240802\", \"quote\": \"Diluted earnings per share 6.12 \u00a0 4.75\u00a0 29\u00a0 10.56 \u00a0 8.85\u00a0 19\"}]\n    }\n  ]\n}"
+}

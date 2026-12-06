@@ -1,0 +1,8 @@
+{
+ "i": 2,
+ "secs": 7.1,
+ "prompt_chars": 92927,
+ "temperature": 0.0,
+ "error": null,
+ "reply": "{\n  \"predictions\": [\n    {\n      \"entity_id\": \"GS\",\n      \"analysis\": \"YoY EPS growth in percent; base value 5.47; baseline 0; Q2 2024 diluted EPS $8.62 vs $3.08 prior year (+180%); strong net revenues (+17%), investment banking (+21%), net interest income (+33%), lower provisions; expect continued strength in Q3 with moderation from peak levels.\",\n      \"baseline\": 0,\n      \"point_forecast\": 120,\n      \"level_forecast\": 12.03,\n      \"base_value\": 5.47,\n      \"latest_level\": 8.62,\n      \"sigma\": 40,\n      \"lo\": 53,\n      \"hi\": 187,\n      \"evidence\": [\n        {\n          \"doc_id\": \"EDGAR_0000886982_10Q_20240802\",\n          \"quote\": \"Diluted earnings per common share (EPS) was $8.62 for the second quarter of 2024, compared with $3.08 for the second quarter of 2023.\"\n        }\n      ]\n    },\n    {\n      \"entity_id\": \"JPM\",\n      \"analysis\": \"YoY EPS growth in percent; base value 4.33; baseline 0; Q2 2024 diluted EPS $6.12 vs $4.75 prior year (+29%); net interest income up 4%, noninterest revenue up 41%, Visa gain $7.9B; expect moderation in Q3 as non-recurring items lapse.\",\n      \"baseline\": 0,\n      \"point_forecast\": 20,\n      \"level_forecast\": 5.20,\n      \"base_value\": 4.33,\n      \"latest_level\": 6.12,\n      \"sigma\": 15,\n      \"lo\": 1,\n      \"hi\": 39,\n      \"evidence\": [\n        {\n          \"doc_id\": \"EDGAR_0000019617_10Q_20240802\",\n          \"quote\": \"Diluted earnings per share 6.12 \u00a0 4.75\u00a0 29\u00a0 10.56 \u00a0 8.85\u00a0 19\"\n        }\n      ]\n    }\n  ]\n}"
+}

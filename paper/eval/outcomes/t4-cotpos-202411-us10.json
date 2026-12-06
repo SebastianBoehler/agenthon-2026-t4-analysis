@@ -1,0 +1,239 @@
+{
+  "unit_id": "t4-cotpos-202411-us10",
+  "target": "net_positioning_change_pct_oi_rank",
+  "retrieved": "2026-10-07",
+  "derived_ranking_desc": [
+    "CORN_CBT",
+    "UST_2Y",
+    "WTI_NYMEX",
+    "NATGAS_NYMEX",
+    "UST_10Y",
+    "EURO_FX",
+    "ES_SP500",
+    "GOLD_CMX",
+    "SILVER_CMX",
+    "JPY_CME"
+  ],
+  "entities": {
+    "CORN_CBT": {
+      "value": 7.242608,
+      "inputs": {
+        "cftc_market_name": "CORN - CHICAGO BOARD OF TRADE",
+        "cftc_contract_code": "002602",
+        "report": "Commitments of Traders - Futures Only, November 26, 2024",
+        "nc_long_20241126": 399710,
+        "nc_short_20241126": 262841,
+        "nc_spreading_20241126": 293519,
+        "net_noncommercial_20241126": 136869,
+        "open_interest_20241126": 1545896,
+        "net_noncommercial_20241022_task": 17840,
+        "open_interest_20241022_task": 1643455,
+        "nc_long_20241022_source": 377721,
+        "nc_short_20241022_source": 359881,
+        "open_interest_20241022_source": 1643455,
+        "net_change_contracts": 119029,
+        "annual_file_20241126_matches_weekly": true
+      },
+      "source": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2024/futures/deacbtlf112624.htm",
+      "notes": "Legacy, futures-only, All-crop/All row. net = noncommercial long - noncommercial short (spreading excluded). value = (net_20241126 - net_20241022) / open_interest_20241022 * 100 using task-row 2024-10-22 values, which match the archived 2024-10-22 weekly report (deacbtlf102224.htm) exactly. 2024-11-26 figures from the archived weekly report match the annual file https://www.cftc.gov/files/dea/history/deacot2024.zip (annual.txt, built 2025-01-03), so no revision between release and year-end. Report release date (Mon 2024-12-02, Thanksgiving delay) taken from the unit corpus schedule note, not independently re-verified. Derived rank (1 = largest increase toward net long): 1."
+    },
+    "ES_SP500": {
+      "value": -4.658876,
+      "inputs": {
+        "cftc_market_name": "E-MINI S&P 500 - CHICAGO MERCANTILE EXCHANGE",
+        "cftc_contract_code": "13874A",
+        "report": "Commitments of Traders - Futures Only, November 26, 2024",
+        "nc_long_20241126": 266965,
+        "nc_short_20241126": 345859,
+        "nc_spreading_20241126": 79119,
+        "net_noncommercial_20241126": -78894,
+        "open_interest_20241126": 2272398,
+        "net_noncommercial_20241022_task": 22981,
+        "open_interest_20241022_task": 2186686,
+        "nc_long_20241022_source": 360779,
+        "nc_short_20241022_source": 337798,
+        "open_interest_20241022_source": 2186686,
+        "net_change_contracts": -101875,
+        "annual_file_20241126_matches_weekly": true
+      },
+      "source": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2024/futures/deacmelf112624.htm",
+      "notes": "Legacy, futures-only, All-crop/All row. net = noncommercial long - noncommercial short (spreading excluded). value = (net_20241126 - net_20241022) / open_interest_20241022 * 100 using task-row 2024-10-22 values, which match the archived 2024-10-22 weekly report (deacmelf102224.htm) exactly. 2024-11-26 figures from the archived weekly report match the annual file https://www.cftc.gov/files/dea/history/deacot2024.zip (annual.txt, built 2025-01-03), so no revision between release and year-end. Report release date (Mon 2024-12-02, Thanksgiving delay) taken from the unit corpus schedule note, not independently re-verified. Derived rank (1 = largest increase toward net long): 7."
+    },
+    "EURO_FX": {
+      "value": -4.22353,
+      "inputs": {
+        "cftc_market_name": "EURO FX - CHICAGO MERCANTILE EXCHANGE",
+        "cftc_contract_code": "099741",
+        "report": "Commitments of Traders - Futures Only, November 26, 2024",
+        "nc_long_20241126": 156334,
+        "nc_short_20241126": 212343,
+        "nc_spreading_20241126": 29140,
+        "net_noncommercial_20241126": -56009,
+        "open_interest_20241126": 665553,
+        "net_noncommercial_20241022_task": -28524,
+        "open_interest_20241022_task": 650759,
+        "nc_long_20241022_source": 153159,
+        "nc_short_20241022_source": 181683,
+        "open_interest_20241022_source": 650759,
+        "net_change_contracts": -27485,
+        "annual_file_20241126_matches_weekly": true
+      },
+      "source": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2024/futures/deacmelf112624.htm",
+      "notes": "Legacy, futures-only, All-crop/All row. net = noncommercial long - noncommercial short (spreading excluded). value = (net_20241126 - net_20241022) / open_interest_20241022 * 100 using task-row 2024-10-22 values, which match the archived 2024-10-22 weekly report (deacmelf102224.htm) exactly. 2024-11-26 figures from the archived weekly report match the annual file https://www.cftc.gov/files/dea/history/deacot2024.zip (annual.txt, built 2025-01-03), so no revision between release and year-end. Report release date (Mon 2024-12-02, Thanksgiving delay) taken from the unit corpus schedule note, not independently re-verified. Derived rank (1 = largest increase toward net long): 6."
+    },
+    "GOLD_CMX": {
+      "value": -7.993935,
+      "inputs": {
+        "cftc_market_name": "GOLD - COMMODITY EXCHANGE INC.",
+        "cftc_contract_code": "088691",
+        "report": "Commitments of Traders - Futures Only, November 26, 2024",
+        "nc_long_20241126": 303401,
+        "nc_short_20241126": 53063,
+        "nc_spreading_20241126": 50308,
+        "net_noncommercial_20241126": 250338,
+        "open_interest_20241126": 472660,
+        "net_noncommercial_20241022_task": 296204,
+        "open_interest_20241022_task": 573760,
+        "nc_long_20241022_source": 371813,
+        "nc_short_20241022_source": 75609,
+        "open_interest_20241022_source": 573760,
+        "net_change_contracts": -45866,
+        "annual_file_20241126_matches_weekly": true
+      },
+      "source": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2024/futures/deacmxlf112624.htm",
+      "notes": "Legacy, futures-only, All-crop/All row. net = noncommercial long - noncommercial short (spreading excluded). value = (net_20241126 - net_20241022) / open_interest_20241022 * 100 using task-row 2024-10-22 values, which match the archived 2024-10-22 weekly report (deacmxlf102224.htm) exactly. 2024-11-26 figures from the archived weekly report match the annual file https://www.cftc.gov/files/dea/history/deacot2024.zip (annual.txt, built 2025-01-03), so no revision between release and year-end. Report release date (Mon 2024-12-02, Thanksgiving delay) taken from the unit corpus schedule note, not independently re-verified. Derived rank (1 = largest increase toward net long): 8."
+    },
+    "JPY_CME": {
+      "value": -17.0755,
+      "inputs": {
+        "cftc_market_name": "JAPANESE YEN - CHICAGO MERCANTILE EXCHANGE",
+        "cftc_contract_code": "097741",
+        "report": "Commitments of Traders - Futures Only, November 26, 2024",
+        "nc_long_20241126": 87597,
+        "nc_short_20241126": 110230,
+        "nc_spreading_20241126": 3138,
+        "net_noncommercial_20241126": -22633,
+        "open_interest_20241126": 253566,
+        "net_noncommercial_20241022_task": 12771,
+        "open_interest_20241022_task": 207338,
+        "nc_long_20241022_source": 79364,
+        "nc_short_20241022_source": 66593,
+        "open_interest_20241022_source": 207338,
+        "net_change_contracts": -35404,
+        "annual_file_20241126_matches_weekly": true
+      },
+      "source": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2024/futures/deacmelf112624.htm",
+      "notes": "Legacy, futures-only, All-crop/All row. net = noncommercial long - noncommercial short (spreading excluded). value = (net_20241126 - net_20241022) / open_interest_20241022 * 100 using task-row 2024-10-22 values, which match the archived 2024-10-22 weekly report (deacmelf102224.htm) exactly. 2024-11-26 figures from the archived weekly report match the annual file https://www.cftc.gov/files/dea/history/deacot2024.zip (annual.txt, built 2025-01-03), so no revision between release and year-end. Report release date (Mon 2024-12-02, Thanksgiving delay) taken from the unit corpus schedule note, not independently re-verified. Derived rank (1 = largest increase toward net long): 10."
+    },
+    "NATGAS_NYMEX": {
+      "value": 0.777747,
+      "inputs": {
+        "cftc_market_name": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE",
+        "cftc_contract_code": "023651",
+        "report": "Commitments of Traders - Futures Only, November 26, 2024",
+        "nc_long_20241126": 215810,
+        "nc_short_20241126": 369202,
+        "nc_spreading_20241126": 709865,
+        "net_noncommercial_20241126": -153392,
+        "open_interest_20241126": 1640388,
+        "net_noncommercial_20241022_task": -166185,
+        "open_interest_20241022_task": 1644880,
+        "nc_long_20241022_source": 243249,
+        "nc_short_20241022_source": 409434,
+        "open_interest_20241022_source": 1644880,
+        "net_change_contracts": 12793,
+        "annual_file_20241126_matches_weekly": true
+      },
+      "source": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2024/futures/deanymelf112624.htm",
+      "notes": "Legacy, futures-only, All-crop/All row. net = noncommercial long - noncommercial short (spreading excluded). value = (net_20241126 - net_20241022) / open_interest_20241022 * 100 using task-row 2024-10-22 values, which match the archived 2024-10-22 weekly report (deanymelf102224.htm) exactly. 2024-11-26 figures from the archived weekly report match the annual file https://www.cftc.gov/files/dea/history/deacot2024.zip (annual.txt, built 2025-01-03), so no revision between release and year-end. Report release date (Mon 2024-12-02, Thanksgiving delay) taken from the unit corpus schedule note, not independently re-verified. Derived rank (1 = largest increase toward net long): 4."
+    },
+    "SILVER_CMX": {
+      "value": -14.988809,
+      "inputs": {
+        "cftc_market_name": "SILVER - COMMODITY EXCHANGE INC.",
+        "cftc_contract_code": "084691",
+        "report": "Commitments of Traders - Futures Only, November 26, 2024",
+        "nc_long_20241126": 63076,
+        "nc_short_20241126": 20293,
+        "nc_spreading_20241126": 8779,
+        "net_noncommercial_20241126": 42783,
+        "open_interest_20241126": 134590,
+        "net_noncommercial_20241022_task": 66355,
+        "open_interest_20241022_task": 157264,
+        "nc_long_20241022_source": 82139,
+        "nc_short_20241022_source": 15784,
+        "open_interest_20241022_source": 157264,
+        "net_change_contracts": -23572,
+        "annual_file_20241126_matches_weekly": true
+      },
+      "source": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2024/futures/deacmxlf112624.htm",
+      "notes": "Legacy, futures-only, All-crop/All row. net = noncommercial long - noncommercial short (spreading excluded). value = (net_20241126 - net_20241022) / open_interest_20241022 * 100 using task-row 2024-10-22 values, which match the archived 2024-10-22 weekly report (deacmxlf102224.htm) exactly. 2024-11-26 figures from the archived weekly report match the annual file https://www.cftc.gov/files/dea/history/deacot2024.zip (annual.txt, built 2025-01-03), so no revision between release and year-end. Report release date (Mon 2024-12-02, Thanksgiving delay) taken from the unit corpus schedule note, not independently re-verified. Derived rank (1 = largest increase toward net long): 9."
+    },
+    "UST_10Y": {
+      "value": -1.682324,
+      "inputs": {
+        "cftc_market_name": "UST 10Y NOTE - CHICAGO BOARD OF TRADE",
+        "cftc_contract_code": "043602",
+        "report": "Commitments of Traders - Futures Only, November 26, 2024",
+        "nc_long_20241126": 427617,
+        "nc_short_20241126": 1354220,
+        "nc_spreading_20241126": 132080,
+        "net_noncommercial_20241126": -926603,
+        "open_interest_20241126": 4875307,
+        "net_noncommercial_20241022_task": -848191,
+        "open_interest_20241022_task": 4660932,
+        "nc_long_20241022_source": 478831,
+        "nc_short_20241022_source": 1327022,
+        "open_interest_20241022_source": 4660932,
+        "net_change_contracts": -78412,
+        "annual_file_20241126_matches_weekly": true
+      },
+      "source": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2024/futures/deacbtlf112624.htm",
+      "notes": "Legacy, futures-only, All-crop/All row. net = noncommercial long - noncommercial short (spreading excluded). value = (net_20241126 - net_20241022) / open_interest_20241022 * 100 using task-row 2024-10-22 values, which match the archived 2024-10-22 weekly report (deacbtlf102224.htm) exactly. 2024-11-26 figures from the archived weekly report match the annual file https://www.cftc.gov/files/dea/history/deacot2024.zip (annual.txt, built 2025-01-03), so no revision between release and year-end. Report release date (Mon 2024-12-02, Thanksgiving delay) taken from the unit corpus schedule note, not independently re-verified. Derived rank (1 = largest increase toward net long): 5."
+    },
+    "UST_2Y": {
+      "value": 3.218171,
+      "inputs": {
+        "cftc_market_name": "UST 2Y NOTE - CHICAGO BOARD OF TRADE",
+        "cftc_contract_code": "042601",
+        "report": "Commitments of Traders - Futures Only, November 26, 2024",
+        "nc_long_20241126": 521890,
+        "nc_short_20241126": 1756536,
+        "nc_spreading_20241126": 177528,
+        "net_noncommercial_20241126": -1234646,
+        "open_interest_20241126": 4347076,
+        "net_noncommercial_20241022_task": -1380910,
+        "open_interest_20241022_task": 4544942,
+        "nc_long_20241022_source": 579281,
+        "nc_short_20241022_source": 1960191,
+        "open_interest_20241022_source": 4544942,
+        "net_change_contracts": 146264,
+        "annual_file_20241126_matches_weekly": true
+      },
+      "source": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2024/futures/deacbtlf112624.htm",
+      "notes": "Legacy, futures-only, All-crop/All row. net = noncommercial long - noncommercial short (spreading excluded). value = (net_20241126 - net_20241022) / open_interest_20241022 * 100 using task-row 2024-10-22 values, which match the archived 2024-10-22 weekly report (deacbtlf102224.htm) exactly. 2024-11-26 figures from the archived weekly report match the annual file https://www.cftc.gov/files/dea/history/deacot2024.zip (annual.txt, built 2025-01-03), so no revision between release and year-end. Report release date (Mon 2024-12-02, Thanksgiving delay) taken from the unit corpus schedule note, not independently re-verified. Derived rank (1 = largest increase toward net long): 2."
+    },
+    "WTI_NYMEX": {
+      "value": 1.617778,
+      "inputs": {
+        "cftc_market_name": "WTI-PHYSICAL - NEW YORK MERCANTILE EXCHANGE",
+        "cftc_contract_code": "067651",
+        "report": "Commitments of Traders - Futures Only, November 26, 2024",
+        "nc_long_20241126": 314518,
+        "nc_short_20241126": 114111,
+        "nc_spreading_20241126": 656126,
+        "net_noncommercial_20241126": 200407,
+        "open_interest_20241126": 1740661,
+        "net_noncommercial_20241022_task": 173731,
+        "open_interest_20241022_task": 1648928,
+        "nc_long_20241022_source": 276720,
+        "nc_short_20241022_source": 102989,
+        "open_interest_20241022_source": 1648928,
+        "net_change_contracts": 26676,
+        "annual_file_20241126_matches_weekly": true
+      },
+      "source": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2024/futures/deanymelf112624.htm",
+      "notes": "Legacy, futures-only, All-crop/All row. net = noncommercial long - noncommercial short (spreading excluded). value = (net_20241126 - net_20241022) / open_interest_20241022 * 100 using task-row 2024-10-22 values, which match the archived 2024-10-22 weekly report (deanymelf102224.htm) exactly. 2024-11-26 figures from the archived weekly report match the annual file https://www.cftc.gov/files/dea/history/deacot2024.zip (annual.txt, built 2025-01-03), so no revision between release and year-end. Report release date (Mon 2024-12-02, Thanksgiving delay) taken from the unit corpus schedule note, not independently re-verified. Derived rank (1 = largest increase toward net long): 3."
+    }
+  }
+}

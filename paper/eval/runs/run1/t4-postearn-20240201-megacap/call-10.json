@@ -1,0 +1,8 @@
+{
+ "i": 10,
+ "secs": 3.2,
+ "prompt_chars": 55781,
+ "temperature": 0.7,
+ "error": null,
+ "reply": "{\"entity_id\": \"META\", \"analysis\": \"Abnormal return = (stock return from 2024-02-01 close to 2024-02-02 close) minus SPY return over same window. Baseline abnormal return is 0% (no change). Q3 2023 results: revenue up 23% YoY, income from operations up 143% YoY, net income $11.58B, EPS $4.39. Strong earnings beat likely drives positive abnormal return. Typical one-day earnings reaction for large-cap tech is 3-10%, suggesting move >1%.\", \"baseline\": 0, \"point_forecast\": 4.0, \"level_forecast\": null, \"base_value\": null, \"sigma\": 3.0, \"lo\": -0.94, \"hi\": 8.94, \"label\": \"positive_reaction\", \"probability\": 0.7, \"evidence\": [{\"doc_id\": \"E15\", \"quote\": \"Income from operations for the third quarter of 2023 was $13.75 billion, an increase of $8.08 billion, or 143%, compared to the third quarter of 2022.\"}]}"
+}

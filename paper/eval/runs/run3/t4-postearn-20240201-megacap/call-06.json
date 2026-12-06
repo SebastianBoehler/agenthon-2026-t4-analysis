@@ -1,0 +1,8 @@
+{
+ "i": 6,
+ "secs": 2.8,
+ "prompt_chars": 55409,
+ "temperature": 0.7,
+ "error": null,
+ "reply": "{\n  \"entity_id\": \"AMZN\",\n  \"analysis\": \"Abnormal return = company total return minus SPY return over 2024-02-01 close to 2024-02-02 close. No forward guidance or earnings details in evidence; pre-cutoff data shows Q3 2023 EPS $0.28, net income $2.872B, operating cash flow $21.2B. No signals for abnormal return direction. Baseline is zero abnormal return (no change). Typical one-day earnings reaction magnitude ~3-10%, sigma estimated at 5%.\",\n  \"baseline\": 0,\n  \"point_forecast\": 0,\n  \"level_forecast\": null,\n  \"base_value\": null,\n  \"sigma\": 5,\n  \"lo\": -8.225,\n  \"hi\": 8.225,\n  \"label\": \"flat\",\n  \"probability\": 0.68,\n  \"evidence\": [{\"doc_id\": \"E3\", \"quote\": \"Basic earnings per share $ 0.28 \u00a0 $ 0.96 \u00a0 $ ( 0.29 ) $ 1.93\"}]\n}"
+}

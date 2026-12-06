@@ -1,0 +1,4 @@
+mode=retrieval launched={'group': 21} succeeded={'group': 21} requests=21 elapsed=52.3s
+  growth plausibility: 2 sample(s) dropped against the latest reported level
+wrote paper/eval/runs/run3/t4-eps-growth-2024Q3-banks/answer.json: 8 entities, 16 claims, reasons 3 reasons, 59.2s
+ok

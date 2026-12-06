@@ -1,0 +1,45 @@
+{
+ "unit": "t4-cpicomp-202410-us11",
+ "entity": "CPI_GASOLINE",
+ "naive": -4.1,
+ "outcome": -0.87,
+ "samples": [
+  -1.0,
+  -1.5,
+  -1.0,
+  -3.1,
+  -2.5,
+  -1.2,
+  -1.0,
+  -1.0,
+  1.6,
+  -1.0,
+  -1.5,
+  -1.0,
+  -1.5,
+  -1.0,
+  -1.0,
+  -2.1,
+  -2.0,
+  -1.4,
+  -1.5,
+  -1.0,
+  -1.0
+ ],
+ "pooled": {
+  "point": -1.0,
+  "lo": -5.05701,
+  "hi": 2.58722
+ },
+ "final": {
+  "point": -1.0,
+  "level": 0.9,
+  "lo": -10.3311,
+  "hi": 7.25061
+ },
+ "claims": [
+  "NOTE (derived): the average pump price over the October weeks shown (3.137) is -2.4% versus the September weekly average (3.214) - a much smaller decline than the September-vs-August drop that drove the -4.10% September gasoline CPI print.",
+  "U.S. CPI-U components \u2014 seasonally adjusted month-over-month percent changes, January through September 2024, exactly as published as of 2024-10-31 (ALFRED real-time vintage; the September figures are the first prints from the 2024-10-10 release)."
+ ],
+ "analysis": "Gasoline mom pct change; baseline -4.10; Oct weekly avg -2.4% vs Sep; pass-through lag; forecast -1.00 reflecting smaller Oct decline."
+}

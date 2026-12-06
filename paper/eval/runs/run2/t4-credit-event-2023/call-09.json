@@ -1,0 +1,8 @@
+{
+ "i": 9,
+ "secs": 6.5,
+ "prompt_chars": 52032,
+ "temperature": 0.7,
+ "error": null,
+ "reply": "{\n  \"expected_count\": 1,\n  \"ranking\": [\"BBBY\", \"YELL\", \"RAD\", \"WE\", \"M\", \"WBA\", \"BBY\", \"ODFL\"],\n  \"why\": \"BBBY has explicit going-concern disclosure and covenant defaults; others show stress but no pre-cutoff evidence of imminent distressed exchange, default, or bankruptcy filing risk sufficient to exceed 50% probability threshold.\"\n}"
+}

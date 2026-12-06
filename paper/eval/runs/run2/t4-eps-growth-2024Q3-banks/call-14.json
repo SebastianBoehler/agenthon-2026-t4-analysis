@@ -1,0 +1,8 @@
+{
+ "i": 14,
+ "secs": 4.4,
+ "prompt_chars": 92927,
+ "temperature": 0.7,
+ "error": null,
+ "reply": "{\"predictions\": [{\"entity_id\": \"GS\", \"analysis\": \"YoY EPS growth in percent; base 5.47. Baseline: 0% (carry forward prior year EPS). Q2 2024 diluted EPS was $8.62 vs $3.08 in Q2 2023, up 179%. Strong investment banking and markets revenue drove Q2 growth. Signals point to continued strength in Q3, though likely moderated from Q2 extreme. Expected Q3 2024 EPS ~$7.50, implying ~37% YoY growth.\", \"baseline\": 0, \"point_forecast\": 37, \"level_forecast\": 7.5, \"base_value\": 5.47, \"latest_level\": 8.62, \"sigma\": 15, \"lo\": 12, \"hi\": 62, \"evidence\": [{\"doc_id\": \"EDGAR_0000886982_10Q_20240802\", \"quote\": \"Diluted earnings per common share (EPS) was $8.62 for the second quarter of 2024, compared with $3.08 for the second quarter of 2023.\"}]}, {\"entity_id\": \"JPM\", \"analysis\": \"YoY EPS growth in percent; base 4.33. Baseline: 0% (carry forward prior year EPS). Q2 2024 diluted EPS was $6.12 vs $4.75 in Q2 2023, up 29%. Growth driven by net interest income, investment banking fees, and Visa gains. Q3 likely shows moderated but positive growth. Expected Q3 2024 EPS ~$5.00, implying ~15% YoY growth.\", \"baseline\": 0, \"point_forecast\": 15, \"level_forecast\": 5.0, \"base_value\": 4.33, \"latest_level\": 6.12, \"sigma\": 10, \"lo\": 4, \"hi\": 26, \"evidence\": [{\"doc_id\": \"EDGAR_0000019617_10Q_20240802\", \"quote\": \"Diluted earnings per share 6.12 \u00a0 4.75\u00a0 29\u00a0 10.56 \u00a0 8.85\u00a0 19\"}]}]}"
+}

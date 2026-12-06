@@ -1,0 +1,325 @@
+{
+ "task_id": "t4-credit-event-2023",
+ "schema_version": "3",
+ "target_type": "classification",
+ "entity_predictions": [
+  {
+   "entity_id": "BBBY",
+   "label": "credit_event",
+   "point_forecast": 0.85,
+   "interval": {
+    "level": 0.9,
+    "lo": 0.0,
+    "hi": 1.0
+   },
+   "claims": [
+    {
+     "doc_id": "EDGAR_0000886158_10Q_20230126",
+     "span_start": 21934,
+     "span_end": 22251,
+     "claim": "Based on recurring losses from operations and negative cash flows from operations for the nine months ended November 26, 2022 as well as current cash and liquidity projections, the Company has concluded that there is substantial doubt about the Company\u2019s ability to continue as a going concern for the next 12 months."
+    },
+    {
+     "doc_id": "EDGAR_0000886158_10Q_20230126",
+     "span_start": 134919,
+     "span_end": 135259,
+     "claim": "-33- Table of Contents Based on recurring losses from operations and negative cash flows from operations for the nine months ended November 26, 2022 as well as current cash and liquidity projections, the Company has concluded that there is substantial doubt about the Company\u2019s ability to continue as a going concern for the next 12 months."
+    }
+   ]
+  },
+  {
+   "entity_id": "BBY",
+   "label": "no_event",
+   "point_forecast": 0.035,
+   "interval": {
+    "level": 0.9,
+    "lo": 0.0,
+    "hi": 0.035
+   },
+   "claims": [
+    {
+     "doc_id": "EDGAR_0000764478_10K_20230317",
+     "span_start": 104835,
+     "span_end": 105212,
+     "claim": "stocks representing the retail sector of the S&P\u00a0500. The graph assumes an investment of $100 at the close of trading on February 2, 2018, the last trading day of fiscal 2018, in our common stock, the S&P\u00a0500 and the S&P Retailing Group. COMPARISON OF\u00a05 YEAR CUMULATIVE TOTAL RETURN* Among Best\u00a0Buy Co., Inc., the S&P\u00a0500 and the S&P Retailing Group Fiscal Years Ended February"
+    },
+    {
+     "doc_id": "EDGAR_0000764478_10K_20230317",
+     "span_start": 178656,
+     "span_end": 179033,
+     "claim": "13 \u00a0 Total current liabilities 8,979 \u00a0 10,674 \u00a0 Long-term operating lease liabilities 2,164 \u00a0 2,061 \u00a0 Long-term liabilities 705 \u00a0 533 \u00a0 Long-term debt 1,160 \u00a0 1,216 \u00a0 Contingencies and commitments (Note\u00a013) \u00a0 \u00a0 Equity Best\u00a0Buy Co., Inc. Shareholders' Equity Preferred stock, $ 1.00 par value: Authorized - 400,000 \u00a0shares; Issued and outstanding - none - - Common stock, $ 0.10"
+    }
+   ]
+  },
+  {
+   "entity_id": "M",
+   "label": "no_event",
+   "point_forecast": 0.05,
+   "interval": {
+    "level": 0.9,
+    "lo": 0.0,
+    "hi": 1.0
+   },
+   "claims": [
+    {
+     "doc_id": "EDGAR_0000794367_10K_20230324",
+     "span_start": 132283,
+     "span_end": 132658,
+     "claim": "Moody's Standard & Poor's Fitch Long-term debt Ba1 BB+ BBB- Outlook Stable Stable Stable Guarantor Summarized Financial Information The Company has senior unsecured notes and senior unsecured debentures (collectively the Unsecured Notes) outstanding with an aggregate principal amount of $3,007 million outstanding as of January\u00a028, 2023, with maturities ranging from 2025 to"
+    },
+    {
+     "doc_id": "EDGAR_0000794367_10K_20230324",
+     "span_start": 126004,
+     "span_end": 126380,
+     "claim": "As of January\u00a028, 2023, borrowing capacity of the ABL Credit Facility was $2,935 million, which considers a $65 million reduction due to standby letters of credit outstanding and borrowing availability was $2,531 million, which considers a further $404 million reduction due to inventory levels and its impact on the ABL borrowing base. 29 Table of Contents 2022 2021 2020 Net"
+    }
+   ]
+  },
+  {
+   "entity_id": "ODFL",
+   "label": "no_event",
+   "point_forecast": 0.005,
+   "interval": {
+    "level": 0.9,
+    "lo": 0.0,
+    "hi": 0.005
+   },
+   "claims": [
+    {
+     "doc_id": "EDGAR_0000878927_10K_20230222",
+     "span_start": 117352,
+     "span_end": 117454,
+     "claim": "As of December 31, 2022, we had $679.1 million remaining authorized under the 2021 Repurchase Program."
+    },
+    {
+     "doc_id": "EDGAR_0000878927_10K_20230222",
+     "span_start": 187747,
+     "span_end": 188122,
+     "claim": "We have audited the accompanying balance sheets of Old Dominion Freight Line, Inc. (the Company) as of December 31, 2022 and 2021, the related statements of operations, shareholders' equity and cash flows for each of the three years in the period ended December 31, 2022, and the related notes, as well as the financial statement schedule listed in the Index at Item 15(a)(2)"
+    }
+   ]
+  },
+  {
+   "entity_id": "RAD",
+   "label": "no_event",
+   "point_forecast": 0.25,
+   "interval": {
+    "level": 0.9,
+    "lo": 0.0,
+    "hi": 1.0
+   },
+   "claims": [
+    {
+     "doc_id": "EDGAR_0000084129_10Q_20230104",
+     "span_start": 146205,
+     "span_end": 146583,
+     "claim": "November 26, 2022 was $67.1 million or $1.23 per basic and diluted share compared to a net loss of $36.1 million or $0.67 per basic and diluted share for the thirteen week period ended November 27, 2021. Our net loss for the thirty-nine week period ended November 26, 2022 was $508.6 million or $9.32 per basic and diluted share compared to a net loss of $149.4 million or $2.77"
+    },
+    {
+     "doc_id": "EDGAR_0000084129_10Q_20230104",
+     "span_start": 87669,
+     "span_end": 88048,
+     "claim": "Table of Contents RITE AID CORPORATION AND SUBSIDIARIES \u200b NOTES TO CONDENSED CONSOLIDATED FINANCIAL STATEMENTS \u200b For the Thirteen and Thirty-Nine Week Periods Ended November 26, 2022 and November 27, 2021 \u200b (Dollars and share information in thousands, except per share amounts) \u200b (unaudited) \u200b On December 1, 2022, the Company entered into the Third Amendment to Credit Agreement"
+    }
+   ]
+  },
+  {
+   "entity_id": "WBA",
+   "label": "no_event",
+   "point_forecast": 0.1,
+   "interval": {
+    "level": 0.9,
+    "lo": 0.0,
+    "hi": 1.0
+   },
+   "claims": [
+    {
+     "doc_id": "EDGAR_0001618921_10Q_20230328",
+     "span_start": 200993,
+     "span_end": 201254,
+     "claim": "Cash, cash equivalents, marketable securities and restricted cash were $2.0 billion (including $197 million in non-U.S. jurisdictions) and $2.6 billion (including $188 million in non-U.S. jurisdictions) as of February 28, 2023 and August 31, 2022, respectively."
+    },
+    {
+     "doc_id": "EDGAR_0001618921_10Q_20230328",
+     "span_start": 186070,
+     "span_end": 186306,
+     "claim": "in AmerisourceBergen 94\u00a0 \u2014\u00a0 \u2014\u00a0 \u2014\u00a0 94\u00a0 LIFO provision 9\u00a0 \u2014\u00a0 \u2014\u00a0 \u2014\u00a0 9\u00a0 Adjusted operating income (loss) (Non-GAAP measure) $ 3,277 \u00a0 $ 389 \u00a0 $ (90) $ (143) $ 3,434 \u00a0 WBA Q2 2023 Form 10-Q 54 Table of Contents WALGREENS BOOTS ALLIANCE, INC."
+    }
+   ]
+  },
+  {
+   "entity_id": "WE",
+   "label": "no_event",
+   "point_forecast": 0.3,
+   "interval": {
+    "level": 0.9,
+    "lo": 0.0,
+    "hi": 1.0
+   },
+   "claims": [
+    {
+     "doc_id": "EDGAR_0001813756_10K_20230329",
+     "span_start": 456260,
+     "span_end": 456434,
+     "claim": "Our losses and projected cash needs, combined with our current liquidity level, initially raised substantial doubt about the Company\u2019s ability to continue as a going concern."
+    },
+    {
+     "doc_id": "EDGAR_0001813756_10K_20230329",
+     "span_start": 627021,
+     "span_end": 627397,
+     "claim": "In May 2022, WeWork Companies LLC entered into an amendment to the Credit Agreement (as discussed in Note 26) pursuant to which, among other things, the existing 2020 LC Facility was amended and subdivided into the $ 1.25 \u00a0billion Senior LC Tranche, which was then scheduled to automatically decrease to $ 1.05 \u00a0billion in February 2023 and terminate in February 2024, and a $"
+    }
+   ]
+  },
+  {
+   "entity_id": "YELL",
+   "label": "credit_event",
+   "point_forecast": 0.3,
+   "interval": {
+    "level": 0.9,
+    "lo": 0.0,
+    "hi": 1.0
+   },
+   "claims": [
+    {
+     "doc_id": "EDGAR_0000716006_10K_20230209",
+     "span_start": 121915,
+     "span_end": 122141,
+     "claim": "The following sections provide aggregated information regarding our financial condition, liquidity and capital resources. As of December 31, 2022 and 2021 our total debt was $1,538.0 million and $1,554.5 million, respectively."
+    },
+    {
+     "doc_id": "EDGAR_0000716006_10K_20230209",
+     "span_start": 125199,
+     "span_end": 125546,
+     "claim": "Under the UST Loans and Credit Agreement, the Company has a quarterly requirement to maintain a trailing-twelve-month (\"TTM\") Adjusted EBITDA of $200.0 million through the maturity of these agreements. Management expects, based on actual and forecasted operating results, the Company will meet this covenant requirement for the next twelve months."
+    }
+   ]
+  }
+ ],
+ "evidence_trace": "retrieval: 8 admitted documents dated on or before 2023-03-31; 24 House requests; forecasts are medians of sampled House replies; claims quote admitted documents verbatim; reasons 3 reasons.",
+ "notes": {
+  "samples_per_entity": {
+   "BBBY": 4,
+   "BBY": 4,
+   "M": 5,
+   "ODFL": 4,
+   "RAD": 4,
+   "WBA": 3,
+   "WE": 4,
+   "YELL": 4
+  }
+ },
+ "submitted_reasons": [
+  {
+   "reason_id": "r1",
+   "premise": "Based on recurring losses from operations and negative cash flows from operations for the nine months ended November 26, 2022 as well as current cash and liquidity projections, we have concluded that there is substantial doubt about our ability to continue as a going concern for the next twelve months.",
+   "mechanism": "BBBY explicitly states substantial doubt about ability to continue as a going concern for the next twelve months due to recurring losses, negative operating cash flows, and liquidity projections. WE also initially raised substantial doubt about going concern due to losses and projected cash needs. This directly increases credit event probability for affected entities.",
+   "answer_implication": "BBBY: submitted label credit_event aligns with going-concern warning. WE: submitted label no_event despite going-concern doubt because it issued $250M Secured Notes in Jan 2023 and amended Junior LC Tranche for $120M liquidity, offsetting the concern. Other entities (BBY, M, ODFL, RAD, WBA, YELL) show no going-concern language in evidence, supporting their no_event labels.",
+   "citations": [
+    {
+     "doc_id": "EDGAR_0000886158_10Q_20230126",
+     "span_start": 169170,
+     "span_end": 170670
+    },
+    {
+     "doc_id": "EDGAR_0000886158_10Q_20230126",
+     "span_start": 21343,
+     "span_end": 22843
+    },
+    {
+     "doc_id": "EDGAR_0000886158_10Q_20230126",
+     "span_start": 134339,
+     "span_end": 135839
+    },
+    {
+     "doc_id": "EDGAR_0001813756_10K_20230329",
+     "span_start": 455597,
+     "span_end": 457097
+    }
+   ],
+   "scope": {
+    "entities": [
+     "BBBY",
+     "WE"
+    ]
+   }
+  },
+  {
+   "reason_id": "r2",
+   "premise": "November 26, 2022 was $67.1 million or $1.23 per basic and diluted share compared to a net loss of $36.1 million or $0.67 per basic and diluted share for the thirteen week period ended November 27, 2021. Our net loss for the thirty-nine week period ended November 26, 2022 was $508.6 million or $9.32 per basic and diluted share compared to a net loss of $149.4 million or $2.77",
+   "mechanism": "RAD shows high net losses ($508.6M for 39 weeks ended Nov 26, 2022) and entered a credit agreement amendment, indicating liquidity pressure. BBY has strong liquidity ($1.874B cash, $2.253B total liquidity) and low long-term debt ($1.16B) with no near-term maturities, offsetting leverage concerns. M has $3.007B long-term debt but $2.531B ABL availability and stable ratings, indicating manageable leverage. WBA has $2.0B cash/feb 2023 and covenant compliance, offsetting net loss from non-cash charges.",
+   "answer_implication": "RAD: submitted label no_event despite high net losses because liquidity $1.32B and covenant headroom, though tight, were deemed sufficient. BBY: no_event due to strong liquidity and earnings ($1.419B net earnings) outweighing leverage. M: no_event due to stable ratings and ABL availability offsetting debt load. WBA: no_event due to strong liquidity and covenant compliance offsetting net loss from non-cash items. ODFL: no_event due to strong operating cash flow ($1.6B 2022) and liquidity ($186M cash, $49M ST investments, $211M credit line). YELL: credit_event due to weak EBITDA vs covenant and low ABL availability ($47.7M) despite cash $235.1M.",
+   "citations": [
+    {
+     "doc_id": "EDGAR_0000084129_10Q_20230104",
+     "span_start": 145644,
+     "span_end": 147144
+    },
+    {
+     "doc_id": "EDGAR_0000084129_10Q_20230104",
+     "span_start": 87109,
+     "span_end": 88609
+    },
+    {
+     "doc_id": "EDGAR_0001618921_10Q_20230328",
+     "span_start": 200374,
+     "span_end": 201874
+    },
+    {
+     "doc_id": "EDGAR_0000794367_10K_20230324",
+     "span_start": 131721,
+     "span_end": 133221
+    }
+   ],
+   "scope": {
+    "entities": [
+     "BBY",
+     "M",
+     "RAD",
+     "WBA",
+     "ODFL",
+     "YELL"
+    ]
+   }
+  },
+  {
+   "reason_id": "r3",
+   "premise": "The First Term Loan Amendment also provided for a waiver with respect to the Adjusted EBITDA financial covenant during each fiscal quarter during the fiscal year ending December 31, 2020.",
+   "mechanism": "YELL had a waiver for Adjusted EBITDA covenant during fiscal year ending Dec 31, 2020, indicating prior covenant stress, and low ABL availability ($47.7M Dec 2022) relative to needs. BBY has no long-term debt maturities within next five fiscal years as of Jan 28, 2023, reducing near-term refinancing risk. WE had $500M in secured debt covenant capacity and $500M in unissued Secured Notes as of Dec 31, 2022, providing covenant headroom. These factors affect refinancing risk and covenant compliance likelihood.",
+   "answer_implication": "YELL: submitted label credit_event due to weak EBITDA vs covenant and low ABL availability ($47.7M), with prior covenant waiver signaling ongoing stress. BBY: no_event due to no near-term debt maturities and strong liquidity. WE: no_event due to covenant capacity ($500M) and unissued notes ($500M) offsetting going-concern doubt. Other entities: M has stable covenant compliance per ratings, ODFL has no near-term maturities and strong cash flow, RAD has liquidity but tight covenant headroom (cash sweep triggers), WBA has covenant compliance (debt/total capital \u22640.60), all supporting their no_event labels.",
+   "citations": [
+    {
+     "doc_id": "EDGAR_0000716006_10K_20230209",
+     "span_start": 229258,
+     "span_end": 230758
+    },
+    {
+     "doc_id": "EDGAR_0000764478_10K_20230317",
+     "span_start": 242784,
+     "span_end": 244284
+    },
+    {
+     "doc_id": "EDGAR_0000764478_10K_20230317",
+     "span_start": 242898,
+     "span_end": 244398
+    },
+    {
+     "doc_id": "EDGAR_0001813756_10K_20230329",
+     "span_start": 32800,
+     "span_end": 34300
+    }
+   ],
+   "scope": {
+    "entities": [
+     "YELL",
+     "BBY",
+     "WE",
+     "M",
+     "ODFL",
+     "RAD",
+     "WBA"
+    ]
+   }
+  }
+ ]
+}

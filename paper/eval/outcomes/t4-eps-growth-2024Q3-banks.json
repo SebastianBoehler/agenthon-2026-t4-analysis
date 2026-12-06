@@ -1,0 +1,159 @@
+{
+  "unit_id": "t4-eps-growth-2024Q3-banks",
+  "target": "eps_yoy_growth_pct",
+  "retrieved": "2026-10-07",
+  "entities": {
+    "BAC": {
+      "value": -10.0,
+      "label": null,
+      "inputs": {
+        "eps_q3_2024_diluted_gaap": 0.81,
+        "prior_year_q_eps_task": 0.9,
+        "prior_year_q_eps_source_xbrl_2023_10q": 0.9,
+        "prior_matches_task": true,
+        "first_published_doc": "earnings 8-K exhibit 99.1",
+        "earnings_8k_accession": "0000070858-24-000266",
+        "earnings_8k_filed": "2024-10-15",
+        "q3_2024_10q_accession": "0000070858-24-000280",
+        "q3_2024_10q_filed": "2024-10-29",
+        "q3_2024_10q_xbrl_value": 0.81,
+        "formula": "(eps_q3_2024 / prior_year_q_eps_task - 1) * 100"
+      },
+      "source": "https://www.sec.gov/Archives/edgar/data/70858/000007085824000266/bac09302024ex991.htm",
+      "notes": "GAAP diluted EPS $0.81 for three months ended 2024-09-30 as first published in the 2024-10-15 earnings 8-K Ex.99.1; identical value tagged us-gaap:EarningsPerShareDiluted in the original Q3-2024 10-Q (0000070858-24-000280, filed 2024-10-29; https://data.sec.gov/api/xbrl/companyconcept/CIK0000070858/us-gaap/EarningsPerShareDiluted.json). Release also shows prior-year quarter $0.90, matching the task's prior_year_q_eps. Growth unrounded = -10.000000%."
+    },
+    "C": {
+      "value": -7.362,
+      "label": null,
+      "inputs": {
+        "eps_q3_2024_diluted_gaap": 1.51,
+        "prior_year_q_eps_task": 1.63,
+        "prior_year_q_eps_source_xbrl_2023_10q": 1.63,
+        "prior_matches_task": true,
+        "first_published_doc": "earnings 8-K exhibit 99.1",
+        "earnings_8k_accession": "0001104659-24-108431",
+        "earnings_8k_filed": "2024-10-15",
+        "q3_2024_10q_accession": "0000831001-24-000134",
+        "q3_2024_10q_filed": "2024-11-07",
+        "q3_2024_10q_xbrl_value": 1.51,
+        "formula": "(eps_q3_2024 / prior_year_q_eps_task - 1) * 100"
+      },
+      "source": "https://www.sec.gov/Archives/edgar/data/831001/000110465924108431/c-20240712xex99d1.htm",
+      "notes": "GAAP diluted EPS $1.51 for three months ended 2024-09-30 as first published in the 2024-10-15 earnings 8-K Ex.99.1; identical value tagged us-gaap:EarningsPerShareDiluted in the original Q3-2024 10-Q (0000831001-24-000134, filed 2024-11-07; https://data.sec.gov/api/xbrl/companyconcept/CIK0000831001/us-gaap/EarningsPerShareDiluted.json). Release also shows prior-year quarter $1.63, matching the task's prior_year_q_eps. Growth unrounded = -7.361963%."
+    },
+    "GS": {
+      "value": 53.5649,
+      "label": null,
+      "inputs": {
+        "eps_q3_2024_diluted_gaap": 8.4,
+        "prior_year_q_eps_task": 5.47,
+        "prior_year_q_eps_source_xbrl_2023_10q": 5.47,
+        "prior_matches_task": true,
+        "first_published_doc": "earnings 8-K exhibit 99.1",
+        "earnings_8k_accession": "0001193125-24-237206",
+        "earnings_8k_filed": "2024-10-15",
+        "q3_2024_10q_accession": "0000886982-24-000025",
+        "q3_2024_10q_filed": "2024-11-04",
+        "q3_2024_10q_xbrl_value": 8.4,
+        "formula": "(eps_q3_2024 / prior_year_q_eps_task - 1) * 100"
+      },
+      "source": "https://www.sec.gov/Archives/edgar/data/886982/000119312524237206/d824176dex991.htm",
+      "notes": "GAAP diluted EPS $8.40 for three months ended 2024-09-30 as first published in the 2024-10-15 earnings 8-K Ex.99.1; identical value tagged us-gaap:EarningsPerShareDiluted in the original Q3-2024 10-Q (0000886982-24-000025, filed 2024-11-04; https://data.sec.gov/api/xbrl/companyconcept/CIK0000886982/us-gaap/EarningsPerShareDiluted.json). Release also shows prior-year quarter $5.47, matching the task's prior_year_q_eps. Growth unrounded = 53.564899%."
+    },
+    "JPM": {
+      "value": 0.9238,
+      "label": null,
+      "inputs": {
+        "eps_q3_2024_diluted_gaap": 4.37,
+        "prior_year_q_eps_task": 4.33,
+        "prior_year_q_eps_source_xbrl_2023_10q": 4.33,
+        "prior_matches_task": true,
+        "first_published_doc": "earnings 8-K exhibit 99.1",
+        "earnings_8k_accession": "0000019617-24-000555",
+        "earnings_8k_filed": "2024-10-11",
+        "q3_2024_10q_accession": "0000019617-24-000611",
+        "q3_2024_10q_filed": "2024-10-30",
+        "q3_2024_10q_xbrl_value": 4.37,
+        "formula": "(eps_q3_2024 / prior_year_q_eps_task - 1) * 100"
+      },
+      "source": "https://www.sec.gov/Archives/edgar/data/19617/000001961724000555/a3q24erfexhibit991narrative.htm",
+      "notes": "GAAP diluted EPS $4.37 for three months ended 2024-09-30 as first published in the 2024-10-11 earnings 8-K Ex.99.1; identical value tagged us-gaap:EarningsPerShareDiluted in the original Q3-2024 10-Q (0000019617-24-000611, filed 2024-10-30; https://data.sec.gov/api/xbrl/companyconcept/CIK0000019617/us-gaap/EarningsPerShareDiluted.json). Release also shows prior-year quarter $4.33, matching the task's prior_year_q_eps. Growth unrounded = 0.923788%."
+    },
+    "MS": {
+      "value": 36.2319,
+      "label": null,
+      "inputs": {
+        "eps_q3_2024_diluted_gaap": 1.88,
+        "prior_year_q_eps_task": 1.38,
+        "prior_year_q_eps_source_xbrl_2023_10q": 1.38,
+        "prior_matches_task": true,
+        "first_published_doc": "earnings 8-K exhibit 99.1",
+        "earnings_8k_accession": "0000895421-24-000484",
+        "earnings_8k_filed": "2024-10-16",
+        "q3_2024_10q_accession": "0000895421-24-000491",
+        "q3_2024_10q_filed": "2024-11-04",
+        "q3_2024_10q_xbrl_value": 1.88,
+        "formula": "(eps_q3_2024 / prior_year_q_eps_task - 1) * 100"
+      },
+      "source": "https://www.sec.gov/Archives/edgar/data/895421/000089542124000484/a3q24msearningsrelease.htm",
+      "notes": "GAAP diluted EPS $1.88 for three months ended 2024-09-30 as first published in the 2024-10-16 earnings 8-K Ex.99.1; identical value tagged us-gaap:EarningsPerShareDiluted in the original Q3-2024 10-Q (0000895421-24-000491, filed 2024-11-04; https://data.sec.gov/api/xbrl/companyconcept/CIK0000895421/us-gaap/EarningsPerShareDiluted.json). Release also shows prior-year quarter $1.38, matching the task's prior_year_q_eps. Growth unrounded = 36.231884%."
+    },
+    "PNC": {
+      "value": -3.0556,
+      "label": null,
+      "inputs": {
+        "eps_q3_2024_diluted_gaap": 3.49,
+        "prior_year_q_eps_task": 3.6,
+        "prior_year_q_eps_source_xbrl_2023_10q": 3.6,
+        "prior_matches_task": true,
+        "first_published_doc": "earnings 8-K exhibit 99.1",
+        "earnings_8k_accession": "0000713676-24-000070",
+        "earnings_8k_filed": "2024-10-15",
+        "q3_2024_10q_accession": "0000713676-24-000081",
+        "q3_2024_10q_filed": "2024-11-01",
+        "q3_2024_10q_xbrl_value": 3.49,
+        "formula": "(eps_q3_2024 / prior_year_q_eps_task - 1) * 100"
+      },
+      "source": "https://www.sec.gov/Archives/edgar/data/713676/000071367624000070/q32024financialhighlightsa.htm",
+      "notes": "GAAP diluted EPS $3.49 for three months ended 2024-09-30 as first published in the 2024-10-15 earnings 8-K Ex.99.1; identical value tagged us-gaap:EarningsPerShareDiluted in the original Q3-2024 10-Q (0000713676-24-000081, filed 2024-11-01; https://data.sec.gov/api/xbrl/companyconcept/CIK0000713676/us-gaap/EarningsPerShareDiluted.json). Release also shows prior-year quarter $3.60, matching the task's prior_year_q_eps. Growth unrounded = -3.055556%."
+    },
+    "USB": {
+      "value": 13.1868,
+      "label": null,
+      "inputs": {
+        "eps_q3_2024_diluted_gaap": 1.03,
+        "prior_year_q_eps_task": 0.91,
+        "prior_year_q_eps_source_xbrl_2023_10q": 0.91,
+        "prior_matches_task": true,
+        "first_published_doc": "earnings 8-K exhibit 99.1",
+        "earnings_8k_accession": "0000036104-24-000062",
+        "earnings_8k_filed": "2024-10-16",
+        "q3_2024_10q_accession": "0000036104-24-000072",
+        "q3_2024_10q_filed": "2024-11-05",
+        "q3_2024_10q_xbrl_value": 1.03,
+        "formula": "(eps_q3_2024 / prior_year_q_eps_task - 1) * 100"
+      },
+      "source": "https://www.sec.gov/Archives/edgar/data/36104/000003610424000062/a3q24earningsrelease.htm",
+      "notes": "GAAP diluted EPS $1.03 for three months ended 2024-09-30 as first published in the 2024-10-16 earnings 8-K Ex.99.1; identical value tagged us-gaap:EarningsPerShareDiluted in the original Q3-2024 10-Q (0000036104-24-000072, filed 2024-11-05; https://data.sec.gov/api/xbrl/companyconcept/CIK0000036104/us-gaap/EarningsPerShareDiluted.json). Release also shows prior-year quarter $0.91, matching the task's prior_year_q_eps. Growth unrounded = 13.186813%."
+    },
+    "WFC": {
+      "value": -4.0541,
+      "label": null,
+      "inputs": {
+        "eps_q3_2024_diluted_gaap": 1.42,
+        "prior_year_q_eps_task": 1.48,
+        "prior_year_q_eps_source_xbrl_2023_10q": 1.48,
+        "prior_matches_task": true,
+        "first_published_doc": "earnings 8-K exhibit 99.1",
+        "earnings_8k_accession": "0000072971-24-000218",
+        "earnings_8k_filed": "2024-10-11",
+        "q3_2024_10q_accession": "0000072971-24-000243",
+        "q3_2024_10q_filed": "2024-10-31",
+        "q3_2024_10q_xbrl_value": 1.42,
+        "formula": "(eps_q3_2024 / prior_year_q_eps_task - 1) * 100"
+      },
+      "source": "https://www.sec.gov/Archives/edgar/data/72971/000007297124000218/wfc3qer10-11x24ex991xrelea.htm",
+      "notes": "GAAP diluted EPS $1.42 for three months ended 2024-09-30 as first published in the 2024-10-11 earnings 8-K Ex.99.1; identical value tagged us-gaap:EarningsPerShareDiluted in the original Q3-2024 10-Q (0000072971-24-000243, filed 2024-10-31; https://data.sec.gov/api/xbrl/companyconcept/CIK0000072971/us-gaap/EarningsPerShareDiluted.json). Release also shows prior-year quarter $1.48, matching the task's prior_year_q_eps. Growth unrounded = -4.054054%."
+    }
+  }
+}

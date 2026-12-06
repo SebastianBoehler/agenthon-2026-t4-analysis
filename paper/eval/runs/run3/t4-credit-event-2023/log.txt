@@ -1,0 +1,5 @@
+mode=retrieval launched={'group': 18, 'cohort': 3} succeeded={'group': 17, 'cohort': 3} requests=21 elapsed=33.1s
+  call failure: g0: HTTPError: HTTP Error 520: <none>
+  cohort: k=2 from counts [2.0, 2.0, 1.0]
+wrote paper/eval/runs/run3/t4-credit-event-2023/answer.json: 8 entities, 16 claims, reasons 3 reasons, 42.0s
+ok

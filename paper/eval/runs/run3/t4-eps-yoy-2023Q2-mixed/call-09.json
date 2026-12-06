@@ -1,0 +1,8 @@
+{
+ "i": 9,
+ "secs": 2.6,
+ "prompt_chars": 93219,
+ "temperature": 0.7,
+ "error": null,
+ "reply": "{\n  \"predictions\": [\n    {\n      \"entity_id\": \"IBM\",\n      \"analysis\": \"GAAP diluted EPS for Q1 2023 was $1.01 vs $0.81 in Q1 2022, up 24.7%. Revenue growth, margin expansion, and lower tax rate support continued YoY EPS growth in Q2 2023.\",\n      \"baseline\": 0.81,\n      \"point_forecast\": 1.05,\n      \"level_forecast\": null,\n      \"base_value\": null,\n      \"sigma\": 0.20,\n      \"lo\": 0.72,\n      \"hi\": 1.38,\n      \"label\": \"up\",\n      \"probability\": 0.85,\n      \"evidence\": [{\"doc_id\": \"EDGAR_0000051143_10Q_20230425\", \"quote\": \"Consolidated earnings per share - assuming dilution $ 1.01 $ 0.81 24.7 %\"}]\n    },\n    {\n      \"entity_id\": \"TMO\",\n      \"analysis\": \"GAAP diluted EPS was $3.32 in Q1 2023 vs $5.61 in Q1 2022, down 41%. Revenue declined 9% YoY due to lower COVID-19 demand, signaling continued YoY EPS decline in Q2 2023.\",\n      \"baseline\": 5.61,\n      \"point_forecast\": 3.20,\n      \"level_forecast\": null,\n      \"base_value\": null,\n      \"sigma\": 0.80,\n      \"lo\": 1.88,\n      \"hi\": 4.52,\n      \"label\": \"down\",\n      \"probability\": 0.90,\n      \"evidence\": [{\"doc_id\": \"EDGAR_0000097745_10Q_20230505\", \"quote\": \"GAAP diluted earnings per share attributable to Thermo Fisher Scientific Inc. 3.32 5.61 (41) %\"}]\n    }\n  ]\n}"
+}

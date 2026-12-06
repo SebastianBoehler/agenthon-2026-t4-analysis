@@ -1,0 +1,8 @@
+{
+ "i": 17,
+ "secs": 2.4,
+ "prompt_chars": 55454,
+ "temperature": 0.7,
+ "error": null,
+ "reply": "{\n  \"entity_id\": \"AAPL\",\n  \"analysis\": \"Abnormal return = company total return minus SPY return from 2024-02-01 close to 2024-02-02 close. Baseline: 0% (no change). Recent earnings reactions show volatility; AAPL's stock tends to move 3-10% on earnings days. No specific forward-looking signals in 10-K (dated 2023-11-03) about Q1 2024 earnings. Expect mean-reversion to zero with high uncertainty.\",\n  \"baseline\": 0,\n  \"point_forecast\": 0,\n  \"level_forecast\": null,\n  \"base_value\": null,\n  \"sigma\": 5,\n  \"lo\": -8.225,\n  \"hi\": 8.225,\n  \"label\": \"flat\",\n  \"probability\": 0.68,\n  \"evidence\": [{\"doc_id\": \"E8\", \"quote\": \"During the fourth quarter of 2023, the Company also utilized the final $4.6 billion under its previous repurchase program\"}]}\n}"
+}

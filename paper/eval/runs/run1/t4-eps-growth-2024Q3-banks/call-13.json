@@ -1,0 +1,8 @@
+{
+ "i": 13,
+ "secs": 4.6,
+ "prompt_chars": 93108,
+ "temperature": 0.7,
+ "error": null,
+ "reply": "{\n  \"predictions\": [\n    {\n      \"entity_id\": \"BAC\",\n      \"analysis\": \"YoY EPS growth percent; base 0.9; baseline 0; Q2 2024 EPS $0.83 (-5.7% YoY); signals: higher provision (+$383M), lower NII, expense up; expect modest improvement but still negative YoY; point -2; level_forecast 0.882; sigma 5\",\n      \"baseline\": 0,\n      \"point_forecast\": -2,\n      \"level_forecast\": 0.882,\n      \"base_value\": 0.9,\n      \"latest_level\": 0.83,\n      \"sigma\": 5,\n      \"lo\": -10.2,\n      \"hi\": 6.2,\n      \"evidence\": [\n        {\n          \"doc_id\": \"EDGAR_0000070858_10Q_20240730\",\n          \"quote\": \"Net income was $6.9 billion and $13.6 billion, or $0.83 and $1.59 per diluted share, for the three and six months ended June 30, 2024\"\n        }\n      ]\n    },\n    {\n      \"entity_id\": \"C\",\n      \"analysis\": \"YoY EPS growth percent; base 1.63; baseline 0; Q2 2024 EPS $1.52 (+14.3% YoY); signals: revenue up 4%, expenses down 2%, cost of credit benefit; expect continued improvement; point 10; level_forecast 1.793; sigma 6\",\n      \"baseline\": 0,\n      \"point_forecast\": 10,\n      \"level_forecast\": 1.793,\n      \"base_value\": 1.63,\n      \"latest_level\": 1.52,\n      \"sigma\": 6,\n      \"lo\": -0.1,\n      \"hi\": 20.1,\n      \"evidence\": [\n        {\n          \"doc_id\": \"EDGAR_0000831001_10Q_20240802\",\n          \"quote\": \"Net income increased 10% versus the prior-year period, as the higher revenues and the lower expenses more than offset the higher cost of credit.\"\n        }\n      ]\n    }\n  ]\n}"
+}

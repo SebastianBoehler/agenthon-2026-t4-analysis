@@ -1,0 +1,365 @@
+{
+ "task_id": "t4-cotpos-202411-us10",
+ "schema_version": "3",
+ "target_type": "ranking",
+ "entity_predictions": [
+  {
+   "entity_id": "CORN_CBT",
+   "point_forecast": 2.0,
+   "interval": {
+    "level": 0.9,
+    "lo": -13.021,
+    "hi": 16.8703
+   },
+   "claims": [
+    {
+     "doc_id": "COT_CORN_CBT_20241025",
+     "span_start": 2901,
+     "span_end": 3026,
+     "claim": "- Over the four reports from 2024-09-24 to 2024-10-22, the net position moved by +82,062 contracts (from -64,222 to +17,840)."
+    },
+    {
+     "doc_id": "COT_CORN_CBT_20241025",
+     "span_start": 2607,
+     "span_end": 2766,
+     "claim": "- Across the 26 weekly reports shown (2024-04-30 through 2024-10-22), the noncommercial net position in corn futures ranged from -239,941 to +36,071 contracts."
+    }
+   ]
+  },
+  {
+   "entity_id": "ES_SP500",
+   "point_forecast": -0.65,
+   "interval": {
+    "level": 0.9,
+    "lo": -9.11747,
+    "hi": 12.4594
+   },
+   "claims": [
+    {
+     "doc_id": "MKT_SNAPSHOT_20241031",
+     "span_start": 1282,
+     "span_end": 1441,
+     "claim": "- The VIX rose from 16.73 on 2024-09-30 to 20.35 on 2024-10-30, an elevated level consistent with hedging demand ahead of the 2024-11-05 U.S. general election."
+    },
+    {
+     "doc_id": "COT_ES_SP500_20241025",
+     "span_start": 2604,
+     "span_end": 2773,
+     "claim": "- Across the 26 weekly reports shown (2024-04-30 through 2024-10-22), the noncommercial net position in e-mini s&p 500 futures ranged from -122,948 to +43,133 contracts."
+    }
+   ]
+  },
+  {
+   "entity_id": "EURO_FX",
+   "point_forecast": 2.0,
+   "interval": {
+    "level": 0.9,
+    "lo": -33.8172,
+    "hi": 18.2926
+   },
+   "claims": [
+    {
+     "doc_id": "MKT_SNAPSHOT_20241031",
+     "span_start": 1161,
+     "span_end": 1281,
+     "claim": "- The broad dollar index rose from 121.29 to 124.82 over October, and the yen weakened from 143.25 to 153.15 per dollar."
+    },
+    {
+     "doc_id": "COT_EURO_FX_20241025",
+     "span_start": 2547,
+     "span_end": 2709,
+     "claim": "- Across the 26 weekly reports shown (2024-04-30 through 2024-10-22), the noncommercial net position in euro fx futures ranged from -28,524 to +100,018 contracts."
+    }
+   ]
+  },
+  {
+   "entity_id": "GOLD_CMX",
+   "point_forecast": -3.0,
+   "interval": {
+    "level": 0.9,
+    "lo": -17.6671,
+    "hi": 8.23177
+   },
+   "claims": [
+    {
+     "doc_id": "MKT_SNAPSHOT_20241031",
+     "span_start": 968,
+     "span_end": 1160,
+     "claim": "- Between 2024-09-30 and 2024-10-30, the 2-year Treasury yield rose from 3.66% to 4.15% and the 10-year from 3.81% to 4.29% \u2014 a sharp October backup in yields after the September Fed rate cut."
+    },
+    {
+     "doc_id": "COT_GOLD_CMX_20241025",
+     "span_start": 2716,
+     "span_end": 2849,
+     "claim": "- As of the 2024-10-22 report, the noncommercial net position was +296,204 contracts (+51.63% of the 573,760-contract open interest)."
+    }
+   ]
+  },
+  {
+   "entity_id": "JPY_CME",
+   "point_forecast": -4.5,
+   "interval": {
+    "level": 0.9,
+    "lo": -33.4358,
+    "hi": 34.9471
+   },
+   "claims": [
+    {
+     "doc_id": "MKT_SNAPSHOT_20241031",
+     "span_start": 1161,
+     "span_end": 1281,
+     "claim": "- The broad dollar index rose from 121.29 to 124.82 over October, and the yen weakened from 143.25 to 153.15 per dollar."
+    },
+    {
+     "doc_id": "COT_JPY_CME_20241025",
+     "span_start": 2540,
+     "span_end": 2707,
+     "claim": "- Across the 26 weekly reports shown (2024-04-30 through 2024-10-22), the noncommercial net position in japanese yen futures ranged from -184,223 to +66,011 contracts."
+    }
+   ]
+  },
+  {
+   "entity_id": "NATGAS_NYMEX",
+   "point_forecast": 1.0,
+   "interval": {
+    "level": 0.9,
+    "lo": -6.29852,
+    "hi": 10.3395
+   },
+   "claims": [
+    {
+     "doc_id": "MKT_SNAPSHOT_20241031",
+     "span_start": 1442,
+     "span_end": 1641,
+     "claim": "- WTI crude was roughly flat over October near $69/bbl, well below its late-July level near $79; Henry Hub natural gas at $2.03 was off its September level (2.65) but above its late-July low ($1.94)."
+    },
+    {
+     "doc_id": "COT_NATGAS_NYMEX_20241025",
+     "span_start": 2618,
+     "span_end": 2794,
+     "claim": "- Across the 26 weekly reports shown (2024-04-30 through 2024-10-22), the noncommercial net position in henry hub natural gas futures ranged from -166,185 to -66,340 contracts."
+    }
+   ]
+  },
+  {
+   "entity_id": "SILVER_CMX",
+   "point_forecast": -2.0,
+   "interval": {
+    "level": 0.9,
+    "lo": -17.1377,
+    "hi": 10.7067
+   },
+   "claims": [
+    {
+     "doc_id": "COT_SILVER_CMX_20241025",
+     "span_start": 2776,
+     "span_end": 2900,
+     "claim": "- Over the four reports from 2024-09-24 to 2024-10-22, the net position moved by +4,157 contracts (from +62,198 to +66,355)."
+    },
+    {
+     "doc_id": "COT_SILVER_CMX_20241025",
+     "span_start": 2482,
+     "span_end": 2642,
+     "claim": "- Across the 26 weekly reports shown (2024-04-30 through 2024-10-22), the noncommercial net position in silver futures ranged from +44,742 to +66,355 contracts."
+    }
+   ]
+  },
+  {
+   "entity_id": "UST_10Y",
+   "point_forecast": 1.5,
+   "interval": {
+    "level": 0.9,
+    "lo": -8.35495,
+    "hi": 18.2941
+   },
+   "claims": [
+    {
+     "doc_id": "MKT_SNAPSHOT_20241031",
+     "span_start": 968,
+     "span_end": 1160,
+     "claim": "- Between 2024-09-30 and 2024-10-30, the 2-year Treasury yield rose from 3.66% to 4.15% and the 10-year from 3.81% to 4.29% \u2014 a sharp October backup in yields after the September Fed rate cut."
+    },
+    {
+     "doc_id": "COT_UST_10Y_20241025",
+     "span_start": 2707,
+     "span_end": 2891,
+     "claim": "- Across the 26 weekly reports shown (2024-04-30 through 2024-10-22), the noncommercial net position in u.s. treasury 10-year note futures ranged from -1,143,889 to -307,692 contracts."
+    }
+   ]
+  },
+  {
+   "entity_id": "UST_2Y",
+   "point_forecast": 1.25,
+   "interval": {
+    "level": 0.9,
+    "lo": -21.0973,
+    "hi": 14.2284
+   },
+   "claims": [
+    {
+     "doc_id": "MKT_SNAPSHOT_20241031",
+     "span_start": 968,
+     "span_end": 1160,
+     "claim": "- Between 2024-09-30 and 2024-10-30, the 2-year Treasury yield rose from 3.66% to 4.15% and the 10-year from 3.81% to 4.29% \u2014 a sharp October backup in yields after the September Fed rate cut."
+    },
+    {
+     "doc_id": "COT_UST_2Y_20241025",
+     "span_start": 2761,
+     "span_end": 2944,
+     "claim": "- Across the 26 weekly reports shown (2024-04-30 through 2024-10-22), the noncommercial net position in u.s. treasury 2-year note futures ranged from -1,380,910 to -964,986 contracts."
+    }
+   ]
+  },
+  {
+   "entity_id": "WTI_NYMEX",
+   "point_forecast": -0.1,
+   "interval": {
+    "level": 0.9,
+    "lo": -7.04768,
+    "hi": 8.48871
+   },
+   "claims": [
+    {
+     "doc_id": "COT_WTI_NYMEX_20241025",
+     "span_start": 2981,
+     "span_end": 3108,
+     "claim": "- Over the four reports from 2024-09-24 to 2024-10-22, the net position moved by +15,134 contracts (from +158,597 to +173,731)."
+    },
+    {
+     "doc_id": "COT_WTI_NYMEX_20241025",
+     "span_start": 2655,
+     "span_end": 2844,
+     "claim": "- Across the 26 weekly reports shown (2024-04-30 through 2024-10-22), the noncommercial net position in wti crude oil futures (physical delivery) ranged from +140,014 to +287,601 contracts."
+    }
+   ]
+  }
+ ],
+ "evidence_trace": "full-context: 12 admitted documents dated on or before 2024-10-31; 23 House requests; forecasts are medians of sampled House replies; claims quote admitted documents verbatim; reasons 3 reasons.",
+ "notes": {
+  "samples_per_entity": {
+   "CORN_CBT": 21,
+   "ES_SP500": 18,
+   "EURO_FX": 18,
+   "GOLD_CMX": 18,
+   "JPY_CME": 18,
+   "NATGAS_NYMEX": 18,
+   "SILVER_CMX": 18,
+   "UST_10Y": 17,
+   "UST_2Y": 18,
+   "WTI_NYMEX": 18
+  }
+ },
+ "submitted_reasons": [
+  {
+   "reason_id": "r1",
+   "premise": "- The broad dollar index rose from 121.29 to 124.82 over October, and the yen weakened from 143.25 to 153.15 per dollar.",
+   "mechanism": "Extreme net long positions in gold (+51.63% OI), silver (+42.19% OI), WTI (+10.54% OI), S&P 500 (+1.05% OI), corn (+1.09% OI), and yen (+6.16% OI) combined with rising yields (2Y: 3.66%\u21924.15%, 10Y: 3.81%\u21924.29%) and dollar strength (DX up to 124.82, yen to 153.15/$) increase vulnerability to profit-taking and short covering if event outcomes reinforce these trends.",
+   "answer_implication": "GOLD_CMX (-3.0): profit-taking from crowded long; SILVER_CMX (-2.0): similar unwind; WTI_NYMEX (-0.1): mild long unwind; ES_SP500 (-0.65): modest long reduction; CORN_CBT (+2.0): less crowded long, room for added longs; JPY_CME (-4.5): crowded long unwind due to dollar strength; EURO_FX (+2.0): short covering from extreme short; UST_10Y (+1.5): modest short covering; UST_2Y (+1.25): short covering despite crowded short; NATGAS_NYMEX (+1.0): modest short covering from extreme short.",
+   "citations": [
+    {
+     "doc_id": "MKT_SNAPSHOT_20241031",
+     "span_start": 930,
+     "span_end": 1743
+    },
+    {
+     "doc_id": "MKT_SNAPSHOT_20241031",
+     "span_start": 370,
+     "span_end": 928
+    },
+    {
+     "doc_id": "COT_CORN_CBT_20241025",
+     "span_start": 2569,
+     "span_end": 3129
+    }
+   ],
+   "scope": {
+    "entities": [
+     "GOLD_CMX",
+     "SILVER_CMX",
+     "WTI_NYMEX",
+     "ES_SP500",
+     "CORN_CBT",
+     "JPY_CME",
+     "EURO_FX",
+     "UST_10Y",
+     "UST_2Y",
+     "NATGAS_NYMEX"
+    ]
+   }
+  },
+  {
+   "reason_id": "r2",
+   "premise": "Cboe VIX index (VIXCLS) | 16.36 | 16.73 | 20.35",
+   "mechanism": "Elevated VIX (20.35) reflects election hedging demand, signaling uncertainty ahead of the 2024-11-05 election and 2024-11-06/07 FOMC. Per COT methodology, large macro events trigger significant speculative repositioning across asset classes, with direction dependent on outcomes. High VIX increases likelihood of volatility-driven strategies, including reduction of directional bets and increased hedging, leading to mean reversion in positioning\u2014especially in crowded longs (e.g., equities, metals, yen) and potential short covering in severely oversold markets (e.g., bonds, euro.",
+   "answer_implication": "ES_SP500 (-0.65): VIX-driven long unwind; GOLD_CMX (-3.0): volatility reduces haven demand; SILVER_CMX (-2.0): similar; JPY_CME (-4.5): yen long unwind; WTI_NYMEX (-0.1): mild commodity long reduction; CORN_CBT (+2.0): reduced hedging demand may allow speculative longs; EURO_FX (+2.0): short covering if election reduces dollar strength; UST_10Y (+1.5): short covering if volatility drives flight-to-quality; UST_2Y (+1.25): similar; NATGAS_NYMEX (+1.0): short covering as hedging demand shifts.",
+   "citations": [
+    {
+     "doc_id": "MKT_SNAPSHOT_20241031",
+     "span_start": 370,
+     "span_end": 928
+    },
+    {
+     "doc_id": "MKT_SNAPSHOT_20241031",
+     "span_start": 930,
+     "span_end": 1743
+    },
+    {
+     "doc_id": "COT_METHODOLOGY_20241025",
+     "span_start": 1522,
+     "span_end": 1996
+    },
+    {
+     "doc_id": "COT_METHODOLOGY_20241025",
+     "span_start": 289,
+     "span_end": 1161
+    }
+   ],
+   "scope": {
+    "entities": [
+     "ES_SP500",
+     "GOLD_CMX",
+     "SILVER_CMX",
+     "JPY_CME",
+     "WTI_NYMEX",
+     "CORN_CBT",
+     "EURO_FX",
+     "UST_10Y",
+     "UST_2Y",
+     "NATGAS_NYMEX"
+    ]
+   }
+  },
+  {
+   "reason_id": "r3",
+   "premise": "- WTI crude was roughly flat over October near $69/bbl, well below its late-July level near $79; Henry Hub natural gas at $2.03 was off its September level (2.65) but above its late-July low ($1.94).",
+   "mechanism": "October backdrop shows S&P 500 near record highs (5,813.67), dollar index up (121.29\u2192124.82), yen weakened (143.25\u2192153.15/$), yields sharply higher (2Y: 3.66%\u21924.15%, 10Y: 3.81%\u21924.29%), VIX up to 20.35, WTI flat near $69/bbl, and gas off Sept highs but above July lows. This environment\u2014strong dollar, higher yields, elevated volatility\u2014favors short covering in dollar-sensitive shorts (euro, yen, bonds) and profit-taking in longs benefiting from prior dollar weakness (metals, commodities, yen), while equities and corn may see mixed flows depending on risk appetite post-event.",
+   "answer_implication": "EURO_FX (+2.0): dollar strength unwinds euro short; JPY_CME (-4.5): dollar strength triggers yen long unwind; UST_10Y (+1.5): higher yields attract shorts but less crowded than 2Y; UST_2Y (+1.25): yield backup extends shorts but covering from extreme levels; GOLD_CMX (-3.0): dollar up, yields up reduce gold longs; SILVER_CMX (-2.0): similar; WTI_NYMEX (-0.1): dollar strength pressures commodity longs; CORN_CBT (+2.0): less impacted by dollar/yields, may gain from risk appetite; ES_SP500 (-0.65): record highs and VIX prompt profit-taking; NATGAS_NYMEX (+1.0): gas off Sept highs, modest covering.",
+   "citations": [
+    {
+     "doc_id": "MKT_SNAPSHOT_20241031",
+     "span_start": 930,
+     "span_end": 1743
+    },
+    {
+     "doc_id": "MKT_SNAPSHOT_20241031",
+     "span_start": 370,
+     "span_end": 928
+    }
+   ],
+   "scope": {
+    "entities": [
+     "EURO_FX",
+     "JPY_CME",
+     "UST_10Y",
+     "UST_2Y",
+     "GOLD_CMX",
+     "SILVER_CMX",
+     "WTI_NYMEX",
+     "CORN_CBT",
+     "ES_SP500",
+     "NATGAS_NYMEX"
+    ]
+   }
+  }
+ ]
+}

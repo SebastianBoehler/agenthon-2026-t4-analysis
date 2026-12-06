@@ -1,0 +1,8 @@
+{
+ "i": 8,
+ "secs": 7.0,
+ "prompt_chars": 92875,
+ "temperature": 0.7,
+ "error": null,
+ "reply": "{\n  \"predictions\": [\n    {\n      \"entity_id\": \"USB\",\n      \"analysis\": \"YoY EPS growth in percent; base value 0.91; baseline 0% (carry forward prior YoY); Q2 2024 EPS $0.97 vs $0.84 YoY +15.5%; net interest income down 8.9% but noninterest income up 3.3%; notable items reduced EPS by $0.01 vs $0.28 prior year; expect continued modest EPS growth QoQ, leading to positive YoY growth for Q3.\",\n      \"baseline\": 0,\n      \"point_forecast\": 15,\n      \"level_forecast\": 1.05,\n      \"base_value\": 0.91,\n      \"latest_level\": 0.97,\n      \"sigma\": 10,\n      \"lo\": 2,\n      \"hi\": 28,\n      \"evidence\": [\n        {\n          \"doc_id\": \"EDGAR_0000036104_10Q_20240806\",\n          \"quote\": \"Per Common Share Earnings per share $ .97 $ .84 15.5 $ 1.75 $ 1.87 (6.4)\"\n        }\n      ]\n    },\n    {\n      \"entity_id\": \"WFC\",\n      \"analysis\": \"YoY EPS growth in percent; base value 1.48; baseline 6% (carry forward Q2 YoY); Q2 2024 EPS $1.33 vs $1.25 YoY +6%; net interest income down 9% but noninterest income up 19%; provision for credit losses down 28%; expect similar trends to continue into Q3, supporting flat to slightly positive YoY EPS growth.\",\n      \"baseline\": 6,\n      \"point_forecast\": 6,\n      \"level_forecast\": 1.57,\n      \"base_value\": 1.48,\n      \"latest_level\": 1.33,\n      \"sigma\": 8,\n      \"lo\": -4,\n      \"hi\": 16,\n      \"evidence\": [\n        {\n          \"doc_id\": \"EDGAR_0000072971_10Q_20240801\",\n          \"quote\": \"Diluted earnings per common share 1.33 1.20 1.25 11 6 2.53 2.48 2\"\n        }\n      ]\n    }\n  ]\n}"
+}

@@ -1,0 +1,278 @@
+{
+ "task_id": "t4-eps-yoy-2023Q2-mixed",
+ "schema_version": "3",
+ "target_type": "classification",
+ "entity_predictions": [
+  {
+   "entity_id": "AMD",
+   "label": "down",
+   "point_forecast": 0.1,
+   "interval": {
+    "level": 0.9,
+    "lo": -0.939131,
+    "hi": 0.720377
+   },
+   "claims": [
+    {
+     "doc_id": "EDGAR_0000002488_10Q_20230503",
+     "span_start": 48760,
+     "span_end": 48892,
+     "claim": "Net loss for the three months ended April 1, 2023 was $139 million compared to net income of $786 million for the prior year period."
+    },
+    {
+     "doc_id": "EDGAR_0000002488_10Q_20230503",
+     "span_start": 36491,
+     "span_end": 36863,
+     "claim": "Three Months Ended April 1, 2023 March 26, 2022 (In\u00a0millions,\u00a0except\u00a0per\u00a0share\u00a0amounts) Numerator Net income (loss) for basic earnings per share $ ( 139 ) $ 786 \u00a0 Denominator Basic weighted average shares 1,611 \u00a0 1,393 \u00a0 Potentially dilutive shares from employee equity plans and warrants \u2014 \u00a0 17 \u00a0 Diluted weighted average shares 1,611 \u00a0 1,410 \u00a0 Earnings (loss) per share:"
+    }
+   ]
+  },
+  {
+   "entity_id": "AMGN",
+   "label": "up",
+   "point_forecast": 5.5,
+   "interval": {
+    "level": 0.9,
+    "lo": 2.11677,
+    "hi": 8.16062
+   },
+   "claims": [
+    {
+     "doc_id": "EDGAR_0000318154_10Q_20230428",
+     "span_start": 90725,
+     "span_end": 91103,
+     "claim": "Three months ended March 31, \u00a0 2023 2022 Change Product sales U.S. $ 3,975\u00a0 $ 4,037\u00a0 (2) % ROW 1,871\u00a0 1,694\u00a0 10\u00a0 % Total product sales 5,846\u00a0 5,731\u00a0 2\u00a0 % Other revenues 259\u00a0 507\u00a0 (49) % Total revenues $ 6,105\u00a0 $ 6,238\u00a0 (2) % Operating expenses $ 4,184\u00a0 $ 3,738\u00a0 12\u00a0 % Operating income $ 1,921\u00a0 $ 2,500\u00a0 (23) % Net income $ 2,841\u00a0 $ 1,476\u00a0 92\u00a0 % Diluted EPS $ 5.28\u00a0 $ 2.68\u00a0 97\u00a0 %"
+    },
+    {
+     "doc_id": "EDGAR_0000318154_10Q_20230428",
+     "span_start": 104796,
+     "span_end": 105139,
+     "claim": "Other income (expense), net The increase in Other income (expense), net, for the three months ended March 31, 2023, was primarily due to the gain recognized from the change in method of accounting for our investment in BeiGene from the equity method to recording the investment at fair value, with changes in fair value recognized in earnings."
+    }
+   ]
+  },
+  {
+   "entity_id": "DOW",
+   "label": "down",
+   "point_forecast": 0.1,
+   "interval": {
+    "level": 0.9,
+    "lo": -2.25216,
+    "hi": 3.1625
+   },
+   "claims": [
+    {
+     "doc_id": "EDGAR_0001751788_10Q_20230426",
+     "span_start": 11445,
+     "span_end": 11640,
+     "claim": "(loss) ( 73 ) 1,552 \u00a0 Net income (loss) attributable to noncontrolling interests 20 \u00a0 ( 17 ) Net income (loss) available for Dow Inc. common stockholders $ ( 93 ) $ 1,569 \u00a0 Per common share data:"
+    },
+    {
+     "doc_id": "EDGAR_0001751788_10Q_20230426",
+     "span_start": 45259,
+     "span_end": 45499,
+     "claim": "payable \u2013 Trade\u201d in the consolidated balance sheets. 19 Table of Contents NOTE 6 - EARNINGS PER SHARE CALCULATIONS The following tables provide earnings per share calculations for Dow Inc. for the three months ended March\u00a031, 2023 and\u00a02022."
+    }
+   ]
+  },
+  {
+   "entity_id": "HON",
+   "label": "up",
+   "point_forecast": 2.2,
+   "interval": {
+    "level": 0.9,
+    "lo": 1.26477,
+    "hi": 3.19604
+   },
+   "claims": [
+    {
+     "doc_id": "EDGAR_0000773840_10Q_20230427",
+     "span_start": 10097,
+     "span_end": 10465,
+     "claim": "Net income attributable to noncontrolling interest 14 \u00a0 \u2014 \u00a0 Net income attributable to Honeywell $ 1,394 \u00a0 $ 1,134 \u00a0 Earnings per share of common stock\u2014basic $ 2.09 \u00a0 $ 1.66 \u00a0 Earnings per share of common stock\u2014assuming dilution $ 2.07 \u00a0 $ 1.64 \u00a0 The Notes to Consolidated Financial Statements are an integral part of this statement. 3\u00a0\u00a0\u00a0\u00a0 Honeywell International Inc."
+    },
+    {
+     "doc_id": "EDGAR_0000773840_10Q_20230427",
+     "span_start": 34302,
+     "span_end": 34636,
+     "claim": "Three Months Ended March 31, 2023 2022 Products, transferred point in time 58 \u00a0 % 59 \u00a0 % Products, transferred over time 13 \u00a0 14 \u00a0 Net product sales 71 \u00a0 73 \u00a0 Services, transferred point in time 9 \u00a0 8 \u00a0 Services, transferred over time 20 \u00a0 19 \u00a0 Net service sales 29 \u00a0 27 \u00a0 Net sales 100 \u00a0 % 100 \u00a0 % 11\u00a0\u00a0\u00a0\u00a0 Honeywell International Inc."
+    }
+   ]
+  },
+  {
+   "entity_id": "IBM",
+   "label": "up",
+   "point_forecast": 1.1,
+   "interval": {
+    "level": 0.9,
+    "lo": 0.506246,
+    "hi": 2.54313
+   },
+   "claims": [
+    {
+     "doc_id": "EDGAR_0000051143_10Q_20230425",
+     "span_start": 121093,
+     "span_end": 121464,
+     "claim": "operations margin \u200b \u00a0 6.6 %\u00a0\u00a0 \u00a0 4.7 %\u00a0\u00a0 1.9 pts. Income/(loss) from discontinued operations, net of tax \u200b $ (7) \u200b $ 71 \u200b nm \u200b Net income \u200b $ 927 \u200b $ 733 \u00a0 26.5 % Earnings per share from continuing operations - assuming dilution \u200b $ 1.02 \u200b $ 0.73 \u00a0 39.7 % Consolidated earnings per share - assuming dilution \u200b $ 1.01 \u200b $ 0.81 \u200b 24.7 % Weighted-average shares outstanding -"
+    },
+    {
+     "doc_id": "EDGAR_0000051143_10Q_20230425",
+     "span_start": 165669,
+     "span_end": 166048,
+     "claim": "Table of Contents Management Discussion \u2013 (continued) \u200b \u200b \u200b \u200b \u200b \u200b \u200b \u200b \u200b \u200b \u200b \u200b \u200b \u200b \u200b \u200b \u200b \u200b Yr.\u00a0to\u00a0Yr. \u00a0 \u200b \u200b \u200b \u200b \u200b \u200b \u200b \u200b Percent \u00a0 For\u00a0the\u00a0three months ended March\u00a031: \u00a0\u00a0\u00a0\u00a0 2023 \u00a0\u00a0\u00a0\u00a0 2022 \u00a0\u00a0\u00a0\u00a0 Change \u00a0 Earnings per share of common stock from continuing operations: \u00a0 \u200b \u00a0\u00a0 \u00a0 \u200b \u00a0\u00a0 \u00a0 \u00a0\u00a0 \u200b Assuming dilution \u200b $ 1.02 \u200b $ 0.73 \u00a0 39.7 % Basic \u200b $ 1.03 \u200b $ 0.74 \u00a0 39.2 % Diluted operating"
+    }
+   ]
+  },
+  {
+   "entity_id": "TMO",
+   "label": "down",
+   "point_forecast": 3.5,
+   "interval": {
+    "level": 0.9,
+    "lo": -0.033858,
+    "hi": 6.1824
+   },
+   "claims": [
+    {
+     "doc_id": "EDGAR_0000097745_10Q_20230505",
+     "span_start": 56657,
+     "span_end": 56872,
+     "claim": "% 29.2\u00a0 % (7.4) \u00a0pt GAAP diluted earnings per share attributable to Thermo Fisher Scientific Inc. 3.32\u00a0 5.61\u00a0 (41) % Adjusted earnings per share (non-GAAP measure) 5.03\u00a0 7.25\u00a0 (31) % 21 THERMO FISHER SCIENTIFIC INC."
+    },
+    {
+     "doc_id": "EDGAR_0000097745_10Q_20230505",
+     "span_start": 50550,
+     "span_end": 50783,
+     "claim": "Three months ended (In millions) April 1, 2023 Life Sciences Solutions $ 60 \u00a0 Analytical Instruments \u2014 \u00a0 Specialty Diagnostics 8 \u00a0 Laboratory Products and Biopharma Services 43 \u00a0 Corporate 1 \u00a0 $ 112 \u00a0 19 THERMO FISHER SCIENTIFIC INC."
+    }
+   ]
+  }
+ ],
+ "evidence_trace": "retrieval: 6 admitted documents dated on or before 2023-07-14; 24 House requests; forecasts are medians of sampled House replies; claims quote admitted documents verbatim; reasons 3 reasons.",
+ "notes": {
+  "samples_per_entity": {
+   "AMD": 7,
+   "AMGN": 7,
+   "DOW": 7,
+   "HON": 7,
+   "IBM": 7,
+   "TMO": 7
+  }
+ },
+ "submitted_reasons": [
+  {
+   "reason_id": "r1",
+   "premise": "Three months ended March 31, \u00a0 2023 2022 Change Product sales U.S. $ 3,975\u00a0 $ 4,037\u00a0 (2) % ROW 1,871\u00a0 1,694\u00a0 10\u00a0 % Total product sales 5,846\u00a0 5,731\u00a0 2\u00a0 % Other revenues 259\u00a0 507\u00a0 (49) % Total revenues $ 6,105\u00a0 $ 6,238\u00a0 (2) % Operating expenses $ 4,184\u00a0 $ 3,738\u00a0 12\u00a0 % Operating income $ 1,921\u00a0 $ 2,500\u00a0 (23) % Net income $ 2,841\u00a0 $ 1,476\u00a0 92\u00a0 % Diluted EPS $ 5.28\u00a0 $ 2.68\u00a0 97\u00a0 %",
+   "mechanism": "AMGN Q1 2023 GAAP diluted EPS $5.28 vs $2.68 prior year; AMD Q1 2023 GAAP diluted loss $(0.09) vs $0.56 prior year (implied from R1 net loss $139M vs net income $786M); DOW Q1 2023 GAAP diluted loss $(0.13) vs $2.11 prior year (implied from R5 net loss $93M vs net income $1,569M); HON Q1 2023 GAAP diluted EPS $2.07 vs $1.64 prior year; IBM Q1 2023 GAAP diluted EPS $1.01 vs $0.81 prior year; TMO Q1 2023 GAAP diluted EPS $3.32 vs $5.61 prior year.",
+   "answer_implication": "AMGN up (submitted label up, point forecast within [2.11677, 8.16062]) as strong Q1 EPS growth ($5.28 vs $2.68) supports continuation; AMD down (submitted label down, interval [-0.939131, 0.720377]) as Q1 EPS turned negative ($(0.09) vs $0.56) and trend suggests further decline; DOW down (submitted label down, interval [-2.25216, 3.1625]) as Q1 EPS turned negative ($(0.13) vs $2.11) and trend suggests continued weakness; HON up (submitted label up, interval [1.26477, 3.19604]) as Q1 EPS growth ($2.07 vs $1.64) supports continued increase; IBM up (submitted label up, interval [0.506246, 2.54313]) as Q1 EPS growth ($1.01 vs $0.81) supports continued increase; TMO down (submitted label down, interval [-0.033858, 6.1824]) as Q1 EPS decline ($3.32 vs $5.61) supports further decrease.",
+   "citations": [
+    {
+     "doc_id": "EDGAR_0000318154_10Q_20230428",
+     "span_start": 90164,
+     "span_end": 91664
+    },
+    {
+     "doc_id": "EDGAR_0000002488_10Q_20230503",
+     "span_start": 48076,
+     "span_end": 49576
+    },
+    {
+     "doc_id": "EDGAR_0001751788_10Q_20230426",
+     "span_start": 10793,
+     "span_end": 12293
+    },
+    {
+     "doc_id": "EDGAR_0000773840_10Q_20230427",
+     "span_start": 9531,
+     "span_end": 11031
+    }
+   ],
+   "scope": {
+    "entities": [
+     "AMD",
+     "AMGN",
+     "DOW",
+     "HON",
+     "IBM",
+     "TMO"
+    ]
+   }
+  },
+  {
+   "reason_id": "r2",
+   "premise": "Net loss for the three months ended April 1, 2023 was $139 million compared to net income of $786 million for the prior year period.",
+   "mechanism": "AMGN total revenues $6,105M vs $6,238M (down 2%) but product sales up 2% U.S. and 10% ROW; AMD net loss $139M vs net income $786M reflecting lower revenue environment; DOW net loss $93M vs net income $1,569M reflecting lower sales volumes and prices; HON net sales 100% both years with product/service mix shifts but income growth; IBM income from continuing operations up 41.1% YoY reflecting revenue strength; TMO revenue decreased 9% YoY driven by lower COVID-19 volumes.",
+   "answer_implication": "AMGN up (submitted label up) as product sales growth (2% total, 10% ROW) offsets other revenue decline and supports EPS growth despite flat total revenue; AMD down (submitted label down) as lower net revenue environment (implied from loss vs profit) drives EPS decline; DOW down (submitted label down) as lower prices and volumes (implied from large loss vs profit) drive EPS decline; HON up (submitted label up) as pricing strength and segment profit growth (implied from EPS increase despite flat net sales %) supports EPS growth; IBM up (submitted label up) as revenue strength driving 41.1% YoY income growth supports EPS increase; TMO down (submitted label down) as 9% revenue decline driven by lower COVID volumes drives EPS decline.",
+   "citations": [
+    {
+     "doc_id": "EDGAR_0000002488_10Q_20230503",
+     "span_start": 48076,
+     "span_end": 49576
+    },
+    {
+     "doc_id": "EDGAR_0001751788_10Q_20230426",
+     "span_start": 10793,
+     "span_end": 12293
+    },
+    {
+     "doc_id": "EDGAR_0000773840_10Q_20230427",
+     "span_start": 9531,
+     "span_end": 11031
+    },
+    {
+     "doc_id": "EDGAR_0000051143_10Q_20230425",
+     "span_start": 120529,
+     "span_end": 122029
+    }
+   ],
+   "scope": {
+    "entities": [
+     "AMD",
+     "AMGN",
+     "DOW",
+     "HON",
+     "IBM",
+     "TMO"
+    ]
+   }
+  },
+  {
+   "reason_id": "r3",
+   "premise": "(loss) ( 73 ) 1,552 \u00a0 Net income (loss) attributable to noncontrolling interests 20 \u00a0 ( 17 ) Net income (loss) available for Dow Inc. common stockholders $ ( 93 ) $ 1,569 \u00a0 Per common share data:",
+   "mechanism": "AMGN operating income $1,921M vs $2,500M (down 23%) but net income up 92% due to other income; AMD higher operating expenses and increased amortization from Xilinx acquisition (implied from R1 loss vs profit); DOW evidence shows severe deterioration in Q1 2023 EPS vs Q1 2022 (implied from R5 loss vs profit); HON lower repositioning charges and pricing strength (implied from R7 EPS growth); IBM operating margin up 1.9 pts to 6.6%; TMO Life Sciences Solutions and Specialty Diagnostics segments down significantly.",
+   "answer_implication": "AMGN up (submitted label up) as lower other revenues offset by gain from BeiGene accounting change and cost discipline support EPS growth despite operating income decline; AMD down (submitted label down) as higher operating expenses and Xilinx amortization (implied from loss vs profit) drive EPS decline; DOW down (submitted label down) as macroeconomic headwinds (lower prices, volumes) implied from loss vs profit drive EPS decline; HON up (submitted label up) as lower repositioning charges and pricing strength (implied from EPS growth) support continued increase; IBM up (submitted label up) as operating margin expansion to 6.6% supports EPS growth; TMO down (submitted label down) as segment declines in Life Sciences and Specialty Diagnostics drive EPS decrease.",
+   "citations": [
+    {
+     "doc_id": "EDGAR_0001751788_10Q_20230426",
+     "span_start": 10793,
+     "span_end": 12293
+    },
+    {
+     "doc_id": "EDGAR_0000002488_10Q_20230503",
+     "span_start": 48076,
+     "span_end": 49576
+    },
+    {
+     "doc_id": "EDGAR_0000773840_10Q_20230427",
+     "span_start": 9531,
+     "span_end": 11031
+    },
+    {
+     "doc_id": "EDGAR_0000051143_10Q_20230425",
+     "span_start": 120529,
+     "span_end": 122029
+    }
+   ],
+   "scope": {
+    "entities": [
+     "AMD",
+     "AMGN",
+     "DOW",
+     "HON",
+     "IBM",
+     "TMO"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+% Pipeline overview. Blue: language-model calls. Grey: deterministic code. Dashed: inputs and outputs.
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}[
+  font=\scriptsize,
+  node distance=7mm and 5mm,
+  box/.style={rounded corners=2pt, align=center, inner sep=2.5pt, minimum height=12mm, text width=20mm},
+  code/.style={box, draw=black!55, fill=black!13, line width=0.6pt},
+  llm/.style={box, draw=method, fill=method!22, line width=0.9pt},
+  io/.style={box, draw=black!45, dashed, fill=white, line width=0.6pt},
+  arr/.style={-{Stealth[length=3.5pt]}, line width=0.7pt, draw=black!65},
+  lab/.style={font=\tiny, text=black!70, inner sep=1pt},
+]
+% top row: the forecast
+\node[io] (in) {\textbf{Question}\\ question, entity table, documents up to cutoff};
+\node[code, right=of in] (ev) {\textbf{Evidence}\\ whole documents or BM25 excerpts; table statistics};
+\node[llm, right=of ev, double copy shadow={shadow xshift=2pt, shadow yshift=2pt, draw=method, fill=method!22}]
+  (fc) {\textbf{Forecast calls}\\ repeated samples, 4--21 per entity};
+\node[code, right=of fc, xshift=3mm] (agg) {\textbf{Aggregation}\\ weighted median, vote, pooled band $\times 2.3$};
+\node[io, right=of agg] (ans) {\textbf{Forecast}\\ point, label or rank, 90\% interval};
+% bottom row: the evidence
+\node[code, below=of fc] (qc) {\textbf{Quote check}\\ keep exact substrings at stated offsets};
+\node[llm, below=of agg] (rs) {\textbf{Reasons call}\\ after pooling, cites checked passages};
+\node[io, below=of ans] (cl) {\textbf{Evidence}\\ 1--2 quotes per entity, 3 reasons per question};
+
+\draw[arr] (in) -- (ev);
+\draw[arr] (ev) -- (fc);
+\draw[arr] ([xshift=2pt]fc.east) -- (agg);
+\draw[arr] (agg) -- (ans);
+\draw[arr] (fc) -- node[lab, right] {quotes} (qc);
+\draw[arr] (agg) -- node[lab, right] {forecasts} (rs);
+\draw[arr] (qc) -- (rs);
+\draw[arr] (rs) -- (cl);
+
+% legend
+\node[code, text width=, minimum height=2.6mm, minimum width=5mm, inner sep=0pt, below=4mm of in.south west, anchor=north west] (l1) {};
+\node[lab, right=1mm of l1, font=\scriptsize] (t1) {deterministic code};
+\node[llm, text width=, minimum height=2.6mm, minimum width=5mm, inner sep=0pt, below=1.5mm of l1] (l2) {};
+\node[lab, right=1mm of l2, font=\scriptsize] {language-model call};
+\node[io, text width=, minimum height=2.6mm, minimum width=5mm, inner sep=0pt, below=1.5mm of l2] (l3) {};
+\node[lab, right=1mm of l3, font=\scriptsize] {input or output};
+\end{tikzpicture}
+\caption{The agent on one question. The model proposes values and quotes; code turns the
+proposals into one forecast and keeps only quotes found verbatim in the documents. Budget per
+question: 25 model calls, 600 seconds.}
+\label{fig:pipeline}
+\end{figure}

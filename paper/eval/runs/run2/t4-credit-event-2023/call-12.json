@@ -1,0 +1,8 @@
+{
+ "i": 12,
+ "secs": 1.7,
+ "prompt_chars": 52032,
+ "temperature": 0.7,
+ "error": null,
+ "reply": "{\n  \"expected_count\": 3,\n  \"ranking\": [\"BBBY\", \"RAD\", \"WE\"],\n  \"why\": \"BBBY shows going concern warning, defaults, and negative cash flows; RAD has high leverage and refinancing risk; WE has liquidity but significant debt and going concern risk. Others show stronger solvency and liquidity.\"\n}"
+}

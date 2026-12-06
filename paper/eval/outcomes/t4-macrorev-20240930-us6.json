@@ -1,0 +1,325 @@
+{
+ "unit_id": "t4-macrorev-20240930-us6",
+ "target": "next_estimate_revision_direction",
+ "retrieved": "2026-10-07",
+ "value_definition": "value = reference-month level in the ALFRED vintage dated resolving_release_date; label = up/down vs latest_precutoff_estimate",
+ "entities": {
+  "DGORDER_2024-07_20241025": {
+   "value": 289419.0,
+   "label": "down",
+   "inputs": {
+    "series_id": "DGORDER",
+    "ref_month": "2024-07",
+    "latest_precutoff_estimate_task": 289587.0,
+    "alfred_value_at_latest_precutoff_vintage": 289587.0,
+    "precutoff_matches_task": true,
+    "resolving_vintage": "2024-10-25",
+    "value_at_resolving_vintage": 289419.0,
+    "revision_vs_precutoff": -168.0,
+    "value_in_vintage_before_resolving_date": {
+     "2024-10-24": 289419.0
+    },
+    "ref_month_value_by_vintage": {
+     "2024-09-26": 289587.0,
+     "2024-10-03": 289419.0,
+     "2024-10-25": 289419.0
+    },
+    "first_postcutoff_vintage_changing_series": "2024-10-03",
+    "alfred_csv_sha256_resolving": "6a805c06fd81b7d9b20bdf9c9107c1cbaa11db50b70bb0f976cfe2011f81df36",
+    "alfred_csv_sha256_precutoff": "db10b311c3a4ea7967e3cb5cb479e41b590f36e81812a7a5616977f728b7cb66"
+   },
+   "source": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=DGORDER&vintage_date=2024-10-25",
+   "notes": "ALFRED vintage 2024-10-25 value for 2024-07 = 289419 vs latest pre-cutoff 289587 (vintage 2024-09-26, verified identical in ALFRED) -> down. A new vintage was published on 2024-10-25 (latest observation advances from 2024-08 to 2024-09 vs the 2024-10-24 vintage). Vintage dates in the chain were located by bisecting ALFRED as-of vintages for changes in 2023+ observations. Caveat: July was already revised to 289419 in the intermediate 2024-10-03 vintage (M3 full report); the 2024-10-25 vintage carries that same value, so the literally-next estimate and the resolving-date estimate agree (both down)."
+  },
+  "DGORDER_2024-08_20241025": {
+   "value": 287018.0,
+   "label": "down",
+   "inputs": {
+    "series_id": "DGORDER",
+    "ref_month": "2024-08",
+    "latest_precutoff_estimate_task": 289720.0,
+    "alfred_value_at_latest_precutoff_vintage": 289720.0,
+    "precutoff_matches_task": true,
+    "resolving_vintage": "2024-10-25",
+    "value_at_resolving_vintage": 287018.0,
+    "revision_vs_precutoff": -2702.0,
+    "value_in_vintage_before_resolving_date": {
+     "2024-10-24": 289557.0
+    },
+    "ref_month_value_by_vintage": {
+     "2024-09-26": 289720.0,
+     "2024-10-03": 289557.0,
+     "2024-10-25": 287018.0
+    },
+    "first_postcutoff_vintage_changing_series": "2024-10-03",
+    "alfred_csv_sha256_resolving": "6a805c06fd81b7d9b20bdf9c9107c1cbaa11db50b70bb0f976cfe2011f81df36",
+    "alfred_csv_sha256_precutoff": "db10b311c3a4ea7967e3cb5cb479e41b590f36e81812a7a5616977f728b7cb66"
+   },
+   "source": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=DGORDER&vintage_date=2024-10-25",
+   "notes": "ALFRED vintage 2024-10-25 value for 2024-08 = 287018 vs latest pre-cutoff 289720 (vintage 2024-09-26, verified identical in ALFRED) -> down. A new vintage was published on 2024-10-25 (latest observation advances from 2024-08 to 2024-09 vs the 2024-10-24 vintage). Vintage dates in the chain were located by bisecting ALFRED as-of vintages for changes in 2023+ observations. Intermediate 2024-10-03 vintage had August = 289557 (also down); 2024-10-25 = 287018. Both interpretations give down."
+  },
+  "HOUST_2024-07_20241018": {
+   "value": 1262.0,
+   "label": "up",
+   "inputs": {
+    "series_id": "HOUST",
+    "ref_month": "2024-07",
+    "latest_precutoff_estimate_task": 1237.0,
+    "alfred_value_at_latest_precutoff_vintage": 1237.0,
+    "precutoff_matches_task": true,
+    "resolving_vintage": "2024-10-18",
+    "value_at_resolving_vintage": 1262.0,
+    "revision_vs_precutoff": 25.0,
+    "value_in_vintage_before_resolving_date": {
+     "2024-10-17": 1237.0
+    },
+    "ref_month_value_by_vintage": {
+     "2024-09-18": 1237.0,
+     "2024-10-18": 1262.0
+    },
+    "first_postcutoff_vintage_changing_series": "2024-10-18",
+    "alfred_csv_sha256_resolving": "c38692c0c60a1508e4e9155289de1bc14daa174cae8ef3a00af43c9914e7a84d",
+    "alfred_csv_sha256_precutoff": "d85b30169a63a25600000b6851e923dd4c72bc53fad9d535e5ba482017b8e3c2"
+   },
+   "source": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=HOUST&vintage_date=2024-10-18",
+   "notes": "ALFRED vintage 2024-10-18 value for 2024-07 = 1262 vs latest pre-cutoff 1237 (vintage 2024-09-18, verified identical in ALFRED) -> up. A new vintage was published on 2024-10-18 (latest observation advances from 2024-08 to 2024-09 vs the 2024-10-17 vintage). Vintage dates in the chain were located by bisecting ALFRED as-of vintages for changes in 2023+ observations. No intermediate vintage between 2024-09-18 and 2024-10-18."
+  },
+  "INDPRO_2024-07_20241017": {
+   "value": 102.5863,
+   "label": "up",
+   "inputs": {
+    "series_id": "INDPRO",
+    "ref_month": "2024-07",
+    "latest_precutoff_estimate_task": 102.3058,
+    "alfred_value_at_latest_precutoff_vintage": 102.3058,
+    "precutoff_matches_task": true,
+    "resolving_vintage": "2024-10-17",
+    "value_at_resolving_vintage": 102.5863,
+    "revision_vs_precutoff": 0.2805,
+    "value_in_vintage_before_resolving_date": {
+     "2024-10-16": 102.3058
+    },
+    "ref_month_value_by_vintage": {
+     "2024-09-17": 102.3058,
+     "2024-10-17": 102.5863
+    },
+    "first_postcutoff_vintage_changing_series": "2024-10-17",
+    "alfred_csv_sha256_resolving": "31dac41254876dd0be6f152e734e1e1e9dfc5de90fce81db40c9444a614f4bb0",
+    "alfred_csv_sha256_precutoff": "5018c79bc15fe6f7c326f00af59e9bebd3766d0ea10b05e3add1ef1fa323e1ec"
+   },
+   "source": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=INDPRO&vintage_date=2024-10-17",
+   "notes": "ALFRED vintage 2024-10-17 value for 2024-07 = 102.586 vs latest pre-cutoff 102.306 (vintage 2024-09-17, verified identical in ALFRED) -> up. A new vintage was published on 2024-10-17 (latest observation advances from 2024-08 to 2024-09 vs the 2024-10-16 vintage). Vintage dates in the chain were located by bisecting ALFRED as-of vintages for changes in 2023+ observations. No intermediate vintage between 2024-09-17 and 2024-10-17. Value is the index level as stored in ALFRED (4 dp)."
+  },
+  "INDPRO_2024-08_20241017": {
+   "value": 102.9329,
+   "label": "down",
+   "inputs": {
+    "series_id": "INDPRO",
+    "ref_month": "2024-08",
+    "latest_precutoff_estimate_task": 103.1389,
+    "alfred_value_at_latest_precutoff_vintage": 103.1389,
+    "precutoff_matches_task": true,
+    "resolving_vintage": "2024-10-17",
+    "value_at_resolving_vintage": 102.9329,
+    "revision_vs_precutoff": -0.206,
+    "value_in_vintage_before_resolving_date": {
+     "2024-10-16": 103.1389
+    },
+    "ref_month_value_by_vintage": {
+     "2024-09-17": 103.1389,
+     "2024-10-17": 102.9329
+    },
+    "first_postcutoff_vintage_changing_series": "2024-10-17",
+    "alfred_csv_sha256_resolving": "31dac41254876dd0be6f152e734e1e1e9dfc5de90fce81db40c9444a614f4bb0",
+    "alfred_csv_sha256_precutoff": "5018c79bc15fe6f7c326f00af59e9bebd3766d0ea10b05e3add1ef1fa323e1ec"
+   },
+   "source": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=INDPRO&vintage_date=2024-10-17",
+   "notes": "ALFRED vintage 2024-10-17 value for 2024-08 = 102.933 vs latest pre-cutoff 103.139 (vintage 2024-09-17, verified identical in ALFRED) -> down. A new vintage was published on 2024-10-17 (latest observation advances from 2024-08 to 2024-09 vs the 2024-10-16 vintage). Vintage dates in the chain were located by bisecting ALFRED as-of vintages for changes in 2023+ observations. No intermediate vintage between 2024-09-17 and 2024-10-17. Value is the index level as stored in ALFRED (4 dp)."
+  },
+  "PAYEMS_2024-07_20241004": {
+   "value": 158692.0,
+   "label": "up",
+   "inputs": {
+    "series_id": "PAYEMS",
+    "ref_month": "2024-07",
+    "latest_precutoff_estimate_task": 158637.0,
+    "alfred_value_at_latest_precutoff_vintage": 158637.0,
+    "precutoff_matches_task": true,
+    "resolving_vintage": "2024-10-04",
+    "value_at_resolving_vintage": 158692.0,
+    "revision_vs_precutoff": 55.0,
+    "value_in_vintage_before_resolving_date": {
+     "2024-10-03": 158637.0
+    },
+    "ref_month_value_by_vintage": {
+     "2024-09-06": 158637.0,
+     "2024-10-04": 158692.0
+    },
+    "first_postcutoff_vintage_changing_series": "2024-10-04",
+    "alfred_csv_sha256_resolving": "e2f6f5bae3697f31153ce2d1f7f9cffb18704d5a2b7c214cef210309f1ce6416",
+    "alfred_csv_sha256_precutoff": "8d08e7ceab3233ff5293e154c629415a58373ab70e6d15c1ecde56b1ff94bef7"
+   },
+   "source": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=PAYEMS&vintage_date=2024-10-04",
+   "notes": "ALFRED vintage 2024-10-04 value for 2024-07 = 158692 vs latest pre-cutoff 158637 (vintage 2024-09-06, verified identical in ALFRED) -> up. A new vintage was published on 2024-10-04 (latest observation advances from 2024-08 to 2024-09 vs the 2024-10-03 vintage). Vintage dates in the chain were located by bisecting ALFRED as-of vintages for changes in 2023+ observations. Cross-check: BLS Employment Situation 2024-10-04 (https://www.bls.gov/news.release/archives/empsit_10042024.htm) states July change revised up by 55,000 (+89k to +144k); Table B-1 Total nonfarm Jul 2024 = 158,692."
+  },
+  "PAYEMS_2024-08_20241004": {
+   "value": 158851.0,
+   "label": "up",
+   "inputs": {
+    "series_id": "PAYEMS",
+    "ref_month": "2024-08",
+    "latest_precutoff_estimate_task": 158779.0,
+    "alfred_value_at_latest_precutoff_vintage": 158779.0,
+    "precutoff_matches_task": true,
+    "resolving_vintage": "2024-10-04",
+    "value_at_resolving_vintage": 158851.0,
+    "revision_vs_precutoff": 72.0,
+    "value_in_vintage_before_resolving_date": {
+     "2024-10-03": 158779.0
+    },
+    "ref_month_value_by_vintage": {
+     "2024-09-06": 158779.0,
+     "2024-10-04": 158851.0
+    },
+    "first_postcutoff_vintage_changing_series": "2024-10-04",
+    "alfred_csv_sha256_resolving": "e2f6f5bae3697f31153ce2d1f7f9cffb18704d5a2b7c214cef210309f1ce6416",
+    "alfred_csv_sha256_precutoff": "8d08e7ceab3233ff5293e154c629415a58373ab70e6d15c1ecde56b1ff94bef7"
+   },
+   "source": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=PAYEMS&vintage_date=2024-10-04",
+   "notes": "ALFRED vintage 2024-10-04 value for 2024-08 = 158851 vs latest pre-cutoff 158779 (vintage 2024-09-06, verified identical in ALFRED) -> up. A new vintage was published on 2024-10-04 (latest observation advances from 2024-08 to 2024-09 vs the 2024-10-03 vintage). Vintage dates in the chain were located by bisecting ALFRED as-of vintages for changes in 2023+ observations. Cross-check: BLS Employment Situation 2024-10-04 states August change revised up by 17,000 (+142k to +159k); Table B-1 Total nonfarm Aug 2024 = 158,851 (= +55 July + +17 Aug = +72 vs 158,779)."
+  },
+  "PAYEMS_2024-08_20241101": {
+   "value": 158770.0,
+   "label": "down",
+   "inputs": {
+    "series_id": "PAYEMS",
+    "ref_month": "2024-08",
+    "latest_precutoff_estimate_task": 158779.0,
+    "alfred_value_at_latest_precutoff_vintage": 158779.0,
+    "precutoff_matches_task": true,
+    "resolving_vintage": "2024-11-01",
+    "value_at_resolving_vintage": 158770.0,
+    "revision_vs_precutoff": -9.0,
+    "value_in_vintage_before_resolving_date": {
+     "2024-10-31": 158851.0
+    },
+    "ref_month_value_by_vintage": {
+     "2024-09-06": 158779.0,
+     "2024-10-04": 158851.0,
+     "2024-11-01": 158770.0
+    },
+    "first_postcutoff_vintage_changing_series": "2024-10-04",
+    "alfred_csv_sha256_resolving": "05ec40c7248490065926d31086e884c6b3d594019af7e11bb2eb3f19bbca0b90",
+    "alfred_csv_sha256_precutoff": "8d08e7ceab3233ff5293e154c629415a58373ab70e6d15c1ecde56b1ff94bef7"
+   },
+   "source": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=PAYEMS&vintage_date=2024-11-01",
+   "notes": "ALFRED vintage 2024-11-01 value for 2024-08 = 158770 vs latest pre-cutoff 158779 (vintage 2024-09-06, verified identical in ALFRED) -> down. A new vintage was published on 2024-11-01 (latest observation advances from 2024-09 to 2024-10 vs the 2024-10-31 vintage). Vintage dates in the chain were located by bisecting ALFRED as-of vintages for changes in 2023+ observations. Intermediate 2024-10-04 estimate was 158851 (up); comparison per task is vs the pre-cutoff 158779, giving down (-9); also down vs the 2024-10-04 estimate (-81). Cross-check: BLS Employment Situation 2024-11-01 (https://www.bls.gov/news.release/archives/empsit_11012024.htm) states August change revised down by 81,000 (+159k to +78k); July is not revised in that release, so Aug level = 158,692 + 78 = 158,770."
+  },
+  "PI_2024-07_20241031": {
+   "value": 24819.3,
+   "label": "up",
+   "inputs": {
+    "series_id": "PI",
+    "ref_month": "2024-07",
+    "latest_precutoff_estimate_task": 24803.2,
+    "alfred_value_at_latest_precutoff_vintage": 24803.2,
+    "precutoff_matches_task": true,
+    "resolving_vintage": "2024-10-31",
+    "value_at_resolving_vintage": 24819.3,
+    "revision_vs_precutoff": 16.1,
+    "value_in_vintage_before_resolving_date": {
+     "2024-10-30": 24803.2
+    },
+    "ref_month_value_by_vintage": {
+     "2024-09-27": 24803.2,
+     "2024-10-31": 24819.3
+    },
+    "first_postcutoff_vintage_changing_series": "2024-10-31",
+    "alfred_csv_sha256_resolving": "f6c77a4f8928a298f48557df216849b34a3382a44867e09fc324cafe0a60d023",
+    "alfred_csv_sha256_precutoff": "8d8b8dbe973a52d1d5e3168ad63b01f20aefcdf87baaf565b280288c0917747e"
+   },
+   "source": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=PI&vintage_date=2024-10-31",
+   "notes": "ALFRED vintage 2024-10-31 value for 2024-07 = 24819.3 vs latest pre-cutoff 24803.2 (vintage 2024-09-27, verified identical in ALFRED) -> up. A new vintage was published on 2024-10-31 (latest observation advances from 2024-08 to 2024-09 vs the 2024-10-30 vintage). Vintage dates in the chain were located by bisecting ALFRED as-of vintages for changes in 2023+ observations. The 2024-10-31 vintage is the first post-cutoff vintage that changed the series; no intermediate revision."
+  },
+  "PI_2024-08_20241127": {
+   "value": 24740.2,
+   "label": "down",
+   "inputs": {
+    "series_id": "PI",
+    "ref_month": "2024-08",
+    "latest_precutoff_estimate_task": 24853.7,
+    "alfred_value_at_latest_precutoff_vintage": 24853.7,
+    "precutoff_matches_task": true,
+    "resolving_vintage": "2024-11-27",
+    "value_at_resolving_vintage": 24740.2,
+    "revision_vs_precutoff": -113.5,
+    "value_in_vintage_before_resolving_date": {
+     "2024-11-26": 24876.3
+    },
+    "ref_month_value_by_vintage": {
+     "2024-09-27": 24853.7,
+     "2024-10-31": 24876.3,
+     "2024-11-27": 24740.2
+    },
+    "first_postcutoff_vintage_changing_series": "2024-10-31",
+    "alfred_csv_sha256_resolving": "3c3202fc6808aa94c94a39c0a80f0a891ec209646196c98e75ac9b8361f07d74",
+    "alfred_csv_sha256_precutoff": "8d8b8dbe973a52d1d5e3168ad63b01f20aefcdf87baaf565b280288c0917747e"
+   },
+   "source": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=PI&vintage_date=2024-11-27",
+   "notes": "ALFRED vintage 2024-11-27 value for 2024-08 = 24740.2 vs latest pre-cutoff 24853.7 (vintage 2024-09-27, verified identical in ALFRED) -> down. A new vintage was published on 2024-11-27 (latest observation advances from 2024-09 to 2024-10 vs the 2024-11-26 vintage). Vintage dates in the chain were located by bisecting ALFRED as-of vintages for changes in 2023+ observations. Caveat: the literally-next post-cutoff estimate (2024-10-31 vintage) was 24876.3, i.e. UP vs 24853.7; the task row identifies the 2024-11-27 release, whose value 24740.2 is DOWN. Label recorded per the task row (resolving_release_date)."
+  },
+  "RSAFS_2024-07_20241017": {
+   "value": 710851.0,
+   "label": "up",
+   "inputs": {
+    "series_id": "RSAFS",
+    "ref_month": "2024-07",
+    "latest_precutoff_estimate_task": 710409.0,
+    "alfred_value_at_latest_precutoff_vintage": 710409.0,
+    "precutoff_matches_task": true,
+    "resolving_vintage": "2024-10-17",
+    "value_at_resolving_vintage": 710851.0,
+    "revision_vs_precutoff": 442.0,
+    "value_in_vintage_before_resolving_date": {
+     "2024-10-16": 710409.0
+    },
+    "ref_month_value_by_vintage": {
+     "2024-09-17": 710409.0,
+     "2024-10-17": 710851.0
+    },
+    "first_postcutoff_vintage_changing_series": "2024-10-17",
+    "alfred_csv_sha256_resolving": "a8eca57e51a15927d24e652e562953702a9ccdbbd4b9e4b201b64d67f6d3ddb0",
+    "alfred_csv_sha256_precutoff": "6146ba7d90d13f47f39b9e6f1bf0baa6523113aef389eca30b1d871feae5ecc1"
+   },
+   "source": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=RSAFS&vintage_date=2024-10-17",
+   "notes": "ALFRED vintage 2024-10-17 value for 2024-07 = 710851 vs latest pre-cutoff 710409 (vintage 2024-09-17, verified identical in ALFRED) -> up. A new vintage was published on 2024-10-17 (latest observation advances from 2024-08 to 2024-09 vs the 2024-10-16 vintage). Vintage dates in the chain were located by bisecting ALFRED as-of vintages for changes in 2023+ observations. The 2024-10-17 vintage is the first post-cutoff vintage that changed the series."
+  },
+  "RSAFS_2024-08_20241115": {
+   "value": 710038.0,
+   "label": "down",
+   "inputs": {
+    "series_id": "RSAFS",
+    "ref_month": "2024-08",
+    "latest_precutoff_estimate_task": 710773.0,
+    "alfred_value_at_latest_precutoff_vintage": 710773.0,
+    "precutoff_matches_task": true,
+    "resolving_vintage": "2024-11-15",
+    "value_at_resolving_vintage": 710038.0,
+    "revision_vs_precutoff": -735.0,
+    "value_in_vintage_before_resolving_date": {
+     "2024-11-14": 711291.0
+    },
+    "ref_month_value_by_vintage": {
+     "2024-09-17": 710773.0,
+     "2024-10-17": 711291.0,
+     "2024-11-15": 710038.0
+    },
+    "first_postcutoff_vintage_changing_series": "2024-10-17",
+    "alfred_csv_sha256_resolving": "bcad9710a2f652de5b91e95c5180a17a19c9f851b1d308784e775541ec0e32c2",
+    "alfred_csv_sha256_precutoff": "6146ba7d90d13f47f39b9e6f1bf0baa6523113aef389eca30b1d871feae5ecc1"
+   },
+   "source": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=RSAFS&vintage_date=2024-11-15",
+   "notes": "ALFRED vintage 2024-11-15 value for 2024-08 = 710038 vs latest pre-cutoff 710773 (vintage 2024-09-17, verified identical in ALFRED) -> down. A new vintage was published on 2024-11-15 (latest observation advances from 2024-09 to 2024-10 vs the 2024-11-14 vintage). Vintage dates in the chain were located by bisecting ALFRED as-of vintages for changes in 2023+ observations. Caveat: the literally-next post-cutoff estimate (2024-10-17 vintage) was 711291, i.e. UP vs 710773; the task row identifies the 2024-11-15 release, whose value 710038 is DOWN. Label recorded per the task row (resolving_release_date)."
+  }
+ }
+}

@@ -25,13 +25,18 @@ procedure, not how to reproduce the sealed outcome.
 | October 10–11 | Design, operational diagnostics | Compared 4 and 8 forecast workers with the hosted stand-in; adopted 8 and ended collection at the reasons window once all entities had three samples. A separate slow-wave control motivated a ready-state extra call if predicted to finish by 360 s (scaled with the card). A synthetic retrieval-timeout control motivated halving evidence on retry, up to twice; a three-unit live check saw no timeouts and was unchanged. Timing regimes are not production parity, and these checks did not measure forecast skill. |
 | October 11 | Design, reasoning proxy; no outcomes | Three driver-assignment prompt variants failed the predeclared local proxy adoption criteria; the current reasons prompt stayed. Proxy rerun noise and a non-organizer judge prevent a claim about official reason quality. Other investigated options included thinking mode, latest-level anchoring, shrinking points toward the naive estimate and alternate pooling. Their historical rejection is not a controlled finding and did not qualify them for Final selection ([provenance][prov]). |
 | Final and verification, October | Final procedure only | The [public artifact][artifact] pins the submitted container and release-source lineage. The organizer's Final evaluation used sealed units. These records establish which implementation was submitted, not component effects, confidence intervals, or transfer. |
+| December 6; after the competition | Public practice, technical report | Three fresh full runs of source 42cce92 (agent code identical to the submitted 629bc4c) on the ten practice units, with the same hosted Nemotron 3 Super stand-in. Used only for the report's analysis: per-question scores against the naive rule, an offline ablation (one answer vs. pooled vs. widened, re-parsed from the logged replies), coverage before and after widening, a leave-one-unit-out check of the widening factor, and a rated random sample of 30 quotes. No code or constant changed. In-sample, since the same outcomes selected the widening factor and label rules in October ([report evaluation][eval]). |
 
 ## What is and is not released
 
 Only aggregate public-practice comparisons, synthetic control summaries,
-and public organizer statements are included. This record contains no
-private or Final unit rows, resolving values, hidden scores, private logs
-or prompts, protected documents, or vendor data. The local Development
+and public organizer statements are included in this record. It contains no
+private or Final unit rows, hidden scores, protected documents, or vendor
+data. During the competition, practice outcomes were kept private by the
+frozen evaluation plan of 7 October. After the competition, the practice
+outcomes we collected from public sources, the three December runs with
+every model call, and the analysis scripts are released for the technical
+report ([report evaluation][eval]). The local Development
 notes were used to order events and preserve failures; where they are the
 sole record of a count, that is identified explicitly. The exact candidate
 exception, real service latency profile, independent interval coverage, and
@@ -42,3 +47,4 @@ budget-matched component effects remain unresolved.
 [scorer]: https://github.com/Agenthon-2026/track4-analysis-public/tree/11852111d268766fef7772ce5edfaccc1718c763
 [practice]: https://github.com/Agenthon-2026/track4-analysis-public/issues/24#issuecomment-6090644107
 [crash]: https://github.com/Agenthon-2026/track4-analysis-public/issues/22#issuecomment-5985154706
+[eval]: ../paper/eval/README.md

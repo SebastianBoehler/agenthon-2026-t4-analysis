@@ -1,0 +1,8 @@
+{
+ "i": 21,
+ "secs": 4.4,
+ "prompt_chars": 93072,
+ "temperature": 0.7,
+ "error": null,
+ "reply": "{\"predictions\": [{\"entity_id\": \"M\", \"analysis\": \"Target: credit_event_12m (probability of credit event in 12 months after 2023-03-31). Baseline: 0 (no prior event in table). Signals: M has $2.996B total debt, $2.531B ABL availability, investment-grade credit ratings (Ba1/BBB-/BBB-), positive operating cash flow ($1.615B), and no going-concern language. Leverage is manageable with strong liquidity and covenant compliance. No near-term distress signals.\", \"baseline\": 0, \"point_forecast\": 0.05, \"level_forecast\": null, \"base_value\": null, \"sigma\": 0.1, \"lo\": 0, \"hi\": 0.223, \"label\": \"no_event\", \"probability\": 0.95, \"evidence\": [{\"doc_id\": \"EDGAR_0000794367_10K_20230324\", \"quote\": \"As of January 28, 2023, the aggregate principal amount of our total outstanding indebtedness was $2,996 million.\"}]}, {\"entity_id\": \"ODFL\", \"analysis\": \"Target: credit_event_12m (probability of credit event in 12 months after 2023-03-31). Baseline: 0 (no prior event in table). Signals: ODFL has zero long-term debt maturities due within one year, $211.3M ABL availability, positive operating cash flow ($1.377B), no going-concern language, and strong profitability. Balance sheet shows no current debt maturities and minimal leverage. No near-term distress signals.\", \"baseline\": 0, \"point_forecast\": 0.01, \"level_forecast\": null, \"base_value\": null, \"sigma\": 0.05, \"lo\": 0, \"hi\": 0.092, \"label\": \"no_event\", \"probability\": 0.99, \"evidence\": [{\"doc_id\": \"EDGAR_0000878927_10K_20230222\", \"quote\": \"Total maturities due after one year $ 79,963\"}]}]}"
+}

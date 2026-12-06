@@ -1,0 +1,8 @@
+{
+ "i": 8,
+ "secs": 5.3,
+ "prompt_chars": 93026,
+ "temperature": 0.7,
+ "error": null,
+ "reply": "{\n  \"predictions\": [\n    {\n      \"entity_id\": \"DOW\",\n      \"analysis\": \"GAAP diluted EPS for Q2 2023: forecast lower than Q2 2022 base of $2.26. Baseline: $2.26. Q1 2023 EPS was -$0.13 (loss) vs $2.11 in Q1 2022, showing sharp decline. Revenue down 22% ex-Hydrocarbons, volumes down across segments, operating EBIT down significantly. No improvement signals; expect continued weakness.\",\n      \"baseline\": 2.26,\n      \"point_forecast\": 0.40,\n      \"level_forecast\": 0.40,\n      \"base_value\": 2.26,\n      \"sigma\": 0.60,\n      \"lo\": -0.59,\n      \"hi\": 1.39,\n      \"label\": \"down\",\n      \"probability\": 0.85,\n      \"evidence\": [{\"doc_id\": \"EDGAR_0001751788_10Q_20230426\", \"quote\": \"Net income (loss) available for Dow Inc. common stockholders $ (93) $ 1,569\"}]\n    },\n    {\n      \"entity_id\": \"HON\",\n      \"analysis\": \"GAAP diluted EPS for Q2 2023: forecast higher than Q2 2022 base of $1.84. Baseline: $1.84. Q1 2023 EPS was $2.07 (diluted) vs $1.64 in Q1 2022, up 26%. Segment profit up across Aerospace, Building Tech, PMT, Safety. Repositioning charges down vs prior year. Strong organic sales growth, margin expansion. Expect continued improvement.\",\n      \"baseline\": 1.84,\n      \"point_forecast\": 2.25,\n      \"level_forecast\": 2.25,\n      \"base_value\": 1.84,\n      \"sigma\": 0.25,\n      \"lo\": 1.83,\n      \"hi\": 2.67,\n      \"label\": \"up\",\n      \"probability\": 0.80,\n      \"evidence\": [{\"doc_id\": \"EDGAR_0000773840_10Q_20230427\", \"quote\": \"Earnings per share of common stock\u2014assuming dilution $ 2.07 \u00a0 $ 1.64\"}]\n    }\n  ]\n}"
+}

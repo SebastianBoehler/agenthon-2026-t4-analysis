@@ -1,0 +1,8 @@
+{
+ "i": 16,
+ "secs": 8.3,
+ "prompt_chars": 93501,
+ "temperature": 0.7,
+ "error": null,
+ "reply": "{\"predictions\": [{\"entity_id\": \"AMD\", \"analysis\": \"GAAP diluted EPS for June-2023 quarter; prior year quarter EPS $0.27. Baseline: $0.27. Signals: Q1 2023 GAAP diluted EPS was $(0.09) vs $0.56 prior year; net loss $139M vs net income $786M prior year; revenue down 9%; operating loss $145M vs operating income $951M prior year. Expect continued weakness in Client segment, offset by Embedded growth. Forecast lower EPS year-over-year.\", \"baseline\": 0.27, \"point_forecast\": 0.00, \"level_forecast\": 0.00, \"base_value\": 0.27, \"sigma\": 0.30, \"lo\": -0.39, \"hi\": 0.39, \"label\": \"down\", \"probability\": 0.70, \"evidence\": [{\"doc_id\": \"EDGAR_0000002488_10Q_20230503\", \"quote\": \"Net loss for the three months ended April 1, 2023 was $139 million compared to net income of $786 million for the prior year period.\"}]}, {\"entity_id\": \"AMGN\", \"analysis\": \"GAAP diluted EPS for June-2023 quarter; prior year quarter EPS $2.45. Baseline: $2.45. Signals: Q1 2023 GAAP diluted EPS $5.28 vs $2.68 prior year; net income $2,841M vs $1,476M prior year; operating income down 23% but net income up 92% due to lower tax expense and BeiGene fair value gain. Expect continued strength from Horizon acquisition financing and product demand.\", \"baseline\": 2.45, \"point_forecast\": 5.00, \"level_forecast\": 5.00, \"base_value\": 2.45, \"sigma\": 1.00, \"lo\": 3.36, \"hi\": 6.64, \"label\": \"up\", \"probability\": 0.80, \"evidence\": [{\"doc_id\": \"EDGAR_0000318154_10Q_20230428\", \"quote\": \"Diluted EPS $ 5.28 \u00a0 $ 2.68 \u00a0\"}]}]}"
+}

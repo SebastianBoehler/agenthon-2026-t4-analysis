@@ -1,0 +1,8 @@
+{
+ "i": 17,
+ "secs": 6.0,
+ "prompt_chars": 93026,
+ "temperature": 0.7,
+ "error": null,
+ "reply": "{\"predictions\": [{\"entity_id\": \"DOW\", \"analysis\": \"Diluted EPS for the quarter ended June 30, 2023 (USD/share). Prior-year quarter EPS: 2.26. Baseline: prior-year quarter EPS (2.26). Q1 2023 EPS was -0.13 vs +2.11 YoY, reflecting lower prices, volumes, and equity earnings. Outlook cites cost actions and inflation navigation but no EPS guidance. Weak Q1 trend suggests continued pressure; no reversal signals in evidence. Expected level near zero or slightly negative, down vs prior year.\", \"baseline\": 2.26, \"point_forecast\": 0.00, \"level_forecast\": 0.00, \"base_value\": 2.26, \"sigma\": 1.00, \"lo\": -1.65, \"hi\": 1.65, \"label\": \"down\", \"probability\": 0.70, \"evidence\": [{\"doc_id\": \"EDGAR_0001751788_10Q_20230426\", \"quote\": \"Net income (loss) available for Dow Inc. common stockholders $ (93) $ 1,569\"}]}, {\"entity_id\": \"HON\", \"analysis\": \"Diluted EPS for the quarter ended June 30, 2023 (USD/share). Prior-year quarter EPS: 1.84. Baseline: prior-year quarter EPS (1.84). Q1 2023 EPS was 2.07 vs 1.64 YoY, up 26%. Signals: segment profit up across all segments, lower repositioning charges (benefit ~$0.34 EPS), higher segment profit (~$0.21 EPS), partially offset by lower pension income (~$0.15 EPS). Net EPS change guidance: +0.40. Trend and momentum support continuation.\", \"baseline\": 1.84, \"point_forecast\": 2.24, \"level_forecast\": 2.24, \"base_value\": 1.84, \"sigma\": 0.25, \"lo\": 1.82, \"hi\": 2.66, \"label\": \"up\", \"probability\": 0.80, \"evidence\": [{\"doc_id\": \"EDGAR_0000773840_10Q_20230427\", \"quote\": \"Earnings per share of common stock\u2014assuming dilution $ 2.07 \u00a0 $ 1.64\"}]}]}"
+}

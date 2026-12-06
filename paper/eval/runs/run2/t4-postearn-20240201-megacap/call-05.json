@@ -1,0 +1,8 @@
+{
+ "i": 5,
+ "secs": 4.2,
+ "prompt_chars": 55454,
+ "temperature": 0.7,
+ "error": null,
+ "reply": "{\n  \"entity_id\": \"AAPL\",\n  \"analysis\": \"Target: one-day abnormal return (%). Baseline: 0% (no change). Apple's 10-K shows declining net sales (-3% YoY) due to foreign currency weakness, partially offset by Services growth (+9%). Share repurchases continued ($76.6B in 2023). No specific earnings guidance or forward-looking statements in excerpts. Recent stock performance trends and macro risks suggest moderate uncertainty. Typical one-day earnings reaction for large caps like AAPL is 2-4%, implying sigma ~2.5%. Forecast assumes neutral reaction with slight downside risk from sales decline.\",\n  \"baseline\": 0,\n  \"point_forecast\": -0.5,\n  \"level_forecast\": null,\n  \"base_value\": null,\n  \"sigma\": 2.5,\n  \"lo\": -4.6,\n  \"hi\": 3.6,\n  \"label\": \"flat\",\n  \"probability\": 0.6,\n  \"evidence\": [{\"doc_id\": \"E10\", \"quote\": \"The Company\u2019s total net sales were $383.3 billion and net income was $97.0 billion during 2023. The Company\u2019s total net sales decreased 3% or $11.0 billion during 2023 compared to 2022.\"}]}\n}"
+}

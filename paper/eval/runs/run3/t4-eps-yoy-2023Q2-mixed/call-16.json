@@ -1,0 +1,8 @@
+{
+ "i": 16,
+ "secs": 4.1,
+ "prompt_chars": 93501,
+ "temperature": 0.7,
+ "error": null,
+ "reply": "{\"predictions\": [{\"entity_id\": \"AMD\", \"analysis\": \"GAAP diluted EPS for Q2 2023 (June quarter) vs prior year quarter's $0.27. Baseline: $0.27. Q1 2023 diluted EPS was $(0.09) per 10-Q. Signals: Revenue down 9% YoY, operating loss of $145M vs $951M income YoY, net loss of $139M vs $786M income YoY. Expect continued decline. Point forecast: -$0.10. Level forecast: -$0.10. Sigma: 0.15 (based on typical EPS volatility).\", \"baseline\": 0.27, \"point_forecast\": -0.1, \"level_forecast\": -0.1, \"base_value\": 0.27, \"sigma\": 0.15, \"lo\": -0.346, \"hi\": 0.146, \"label\": \"down\", \"probability\": 0.85, \"evidence\": [{\"doc_id\": \"EDGAR_0000002488_10Q_20230503\", \"quote\": \"Net loss for the three months ended April 1, 2023 was $139 million compared to net income of $786 million for the prior year period.\"}]}, {\"entity_id\": \"AMGN\", \"analysis\": \"GAAP diluted EPS for Q2 2023 (June quarter) vs prior year quarter's $2.45. Baseline: $2.45. Q1 2023 diluted EPS was $5.28 per 10-Q. Signals: Net income up 92% YoY to $2.841B, diluted EPS up 97% YoY to $5.28, driven by Horizon acquisition financing and BeiGene fair value gain. Expect continued strength. Point forecast: $5.0. Level forecast: $5.0. Sigma: 0.5 (based on typical EPS volatility).\", \"baseline\": 2.45, \"point_forecast\": 5.0, \"level_forecast\": 5.0, \"base_value\": 2.45, \"sigma\": 0.5, \"lo\": 4.178, \"hi\": 5.822, \"label\": \"up\", \"probability\": 0.9, \"evidence\": [{\"doc_id\": \"EDGAR_0000318154_10Q_20230428\", \"quote\": \"Net income $ 2,841 \u00a0 $ 1,476 \u00a0 Earnings per share: Basic $ 5.32 \u00a0 $ 2.69 \u00a0 Diluted $ 5.28 \u00a0 $ 2.68 \u00a0\"}]}]}"
+}

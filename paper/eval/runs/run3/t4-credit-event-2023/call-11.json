@@ -1,0 +1,8 @@
+{
+ "i": 11,
+ "secs": 4.0,
+ "prompt_chars": 93683,
+ "temperature": 0.7,
+ "error": null,
+ "reply": "{\"predictions\": [{\"entity_id\": \"RAD\", \"analysis\": \"Credit event probability: net loss $508.6M (39wks to Nov 2022), high leverage, revolver capacity $1.27B, cash sweep covenants, liquidity $1.32B. No near-term maturity pressure; debt extended to 2026. Going concern not disclosed. Baseline: no_event. Signals: losses offset by liquidity and covenant headroom.\", \"baseline\": 0, \"point_forecast\": 0.15, \"level_forecast\": null, \"base_value\": null, \"sigma\": 0.1, \"lo\": 0.05, \"hi\": 0.25, \"label\": \"no_event\", \"probability\": 0.85, \"evidence\": [{\"doc_id\": \"EDGAR_0000084129_10Q_20230104\", \"quote\": \"Net loss for the thirty-nine week period ended November 26, 2022 was $508.6 million\"}]}]}, {\"entity_id\": \"WBA\", \"analysis\": \"Credit event probability: net loss $3.0B (6mos to Feb 2023), but strong liquidity $2.0B cash, compliance with debt covenants (debt/total cap \u22640.60), investment-grade ratings (BBB/Baa3), no going concern disclosure. Baseline: no_event. Signals: losses partially offset by liquidity and covenant headroom.\", \"baseline\": 0, \"point_forecast\": 0.05, \"level_forecast\": null, \"base_value\": null, \"sigma\": 0.05, \"lo\": 0.0, \"hi\": 0.1, \"label\": \"no_event\", \"probability\": 0.95, \"evidence\": [{\"doc_id\": \"EDGAR_0001618921_10Q_20230328\", \"quote\": \"As of February 28, 2023, the Company was in compliance with all such applicable covenants.\"}]}]}"
+}

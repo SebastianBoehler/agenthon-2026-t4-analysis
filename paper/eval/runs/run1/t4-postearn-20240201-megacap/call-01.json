@@ -1,0 +1,8 @@
+{
+ "i": 1,
+ "secs": 3.6,
+ "prompt_chars": 55454,
+ "temperature": 0.0,
+ "error": null,
+ "reply": "{\n  \"entity_id\": \"AAPL\",\n  \"analysis\": \"Abnormal return = company total return minus SPY return over 2024-02-01 close to 2024-02-02 close. Baseline is 0% (no change). Evidence shows Apple's Q4 2023 results (released 2023-11-02) had total net sales down 3% YoY, Services up 9%, and gross margin pressure from FX. No direct 2024-02-01 earnings guidance in corpus. Typical one-day earnings reaction for large caps is 2-4% sigma. No strong directional signal; expect flat reaction.\",\n  \"baseline\": 0,\n  \"point_forecast\": 0,\n  \"level_forecast\": null,\n  \"base_value\": null,\n  \"sigma\": 2.5,\n  \"lo\": -4.1,\n  \"hi\": 4.1,\n  \"label\": \"flat\",\n  \"probability\": 0.6,\n  \"evidence\": [{\"doc_id\": \"E1\", \"quote\": \"On November\u00a02, 2023, Apple\u00a0Inc. issued a press release regarding Apple\u2019s financial results for its fourth fiscal quarter ended September\u00a030, 2023.\"}]\n}"
+}

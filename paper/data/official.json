@@ -1,0 +1,26 @@
+{
+  "source_dev": "Organizer per-unit table for Development submission 978697 (submitted image RC23, 629bc4c), received 2026-10-12; scorer 5.3.0",
+  "dev_board_score": 0.5536,
+  "dev_analysis_score": 0.6485,
+  "dev_units": {
+    "t4-auction-btc-202411-us7": 0.4977,
+    "t4-cotpos-202411-us10": 0.7575,
+    "t4-cpicomp-202410-us11": 0.6233,
+    "t4-credit-event-2023": 0.7500,
+    "t4-eps-growth-2024Q3-banks": 0.5628,
+    "t4-eps-yoy-2023Q2-mixed": 0.8627,
+    "t4-fomc-curve-20220728": 0.5424,
+    "t4-fomc-curve-20240918": 0.5113,
+    "t4-macrorev-20240930-us6": 0.5833,
+    "t4-postearn-20240201-megacap": 0.7942
+  },
+  "source_final": "https://www.agenthon.net/2026/results/ (Track 4, 63 ranked teams)",
+  "final_top": [
+    ["Salt-Lake-Agent", 0.4892],
+    ["Proof of Alpha", 0.4857],
+    ["Pluto", 0.4768],
+    ["Sitadel Insecurities", 0.4641],
+    ["Zeal", 0.4615]
+  ],
+  "final_teams": 63
+}

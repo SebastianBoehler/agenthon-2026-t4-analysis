@@ -1,0 +1,8 @@
+{
+ "i": 13,
+ "secs": 1.8,
+ "prompt_chars": 52032,
+ "temperature": 0.7,
+ "error": null,
+ "reply": "{\n  \"expected_count\": 2,\n  \"ranking\": [\"BBBY\", \"WE\", \"RAD\", \"YELL\", \"M\", \"WBA\", \"BBY\", \"ODFL\"],\n  \"why\": \"BBBY has explicit going-concern doubts and covenant defaults; WE has high leverage and refinancing risk; RAD shows liquidity strain and high debt; YELL faces margin pressure and economic cyclicality; others have stronger liquidity, profitability, or covenant headroom.\"\n}"
+}

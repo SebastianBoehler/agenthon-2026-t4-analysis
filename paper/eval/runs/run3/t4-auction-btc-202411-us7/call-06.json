@@ -1,0 +1,8 @@
+{
+ "i": 6,
+ "secs": 5.7,
+ "prompt_chars": 29181,
+ "temperature": 0.7,
+ "error": null,
+ "reply": "{\"predictions\": [{\"entity_id\": \"AUC_10Y_20241105\", \"analysis\": \"Bid-to-cover ratio; baseline 2.48; mean-reverting with recent average 2.505; offering size unchanged at $42B; expect slight increase to 2.52.\", \"baseline\": 2.48, \"point_forecast\": 2.52, \"level_forecast\": null, \"base_value\": null, \"sigma\": 0.10, \"lo\": 2.36, \"hi\": 2.68, \"evidence\": [{\"doc_id\": \"TDIRECT_AUCTIONS_10Y_20241031\", \"quote\": \"one-step backtest over 9 rows: the mean of the previous 4 rows (now 2.505) missed the next row by 0.1042 on average\"}]}]}"
+}

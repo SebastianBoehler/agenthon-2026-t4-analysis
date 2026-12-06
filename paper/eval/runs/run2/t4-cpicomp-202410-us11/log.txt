@@ -1,0 +1,3 @@
+mode=full-context launched={'unit': 21} succeeded={'unit': 21} requests=21 elapsed=107.6s
+wrote paper/eval/runs/run2/t4-cpicomp-202410-us11/answer.json: 11 entities, 22 claims, reasons 3 reasons, 117.4s
+ok
