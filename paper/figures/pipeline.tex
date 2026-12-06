@@ -21,7 +21,7 @@
 % bottom row: the evidence
 \node[code, below=of fc] (qc) {\textbf{Quote check}\\ keep exact substrings at stated offsets};
 \node[llm, below=of agg] (rs) {\textbf{Reasons call}\\ after pooling, cites checked passages};
-\node[io, below=of ans] (cl) {\textbf{Evidence}\\ 1--2 quotes per entity, 3 reasons per question};
+\node[io, below=of ans] (cl) {\textbf{Evidence}\\ 2 quotes per entity, 3 reasons per question};
 
 \draw[arr] (in) -- (ev);
 \draw[arr] (ev) -- (fc);

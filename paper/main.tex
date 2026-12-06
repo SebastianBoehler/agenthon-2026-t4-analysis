@@ -54,8 +54,8 @@ known limitations. They are overconfident: they overestimate their confidence in
 claimed \cite{alce}.
 
 Track~4 of Agenthon 2026 \cite{competition,guide} requires all three parts. For each question, the
-agent is provided with a table of three to twelve companies or economic series and the documents
-published up to a cutoff date. For every row, it has to return a point forecast, a label or rank, a
+agent is provided with a table of companies or economic series and the documents published up to
+a cutoff date. For every row, it has to return a point forecast, a label or rank, a
 90\% interval and verbatim quotes as evidence. All teams are provided with the same
 organizer-hosted model under the same budget, so score differences reflect differences in
 approaches, not different model choices. For example, one question asks for the October 2024
@@ -90,10 +90,9 @@ All scores are measured against a naive rule for each question, usually the last
 or ``no change''. The organizers publish only the rule for regression, so the naive values in
 Table~\ref{tab:perquestion} are our own version unless marked. For regression, the point quality is
 $q = \mathrm{MAE}_{\text{naive}}/(\mathrm{MAE}_{\text{naive}}+\mathrm{MAE})$. It is $0.5$ when the
-forecast is as good as the naive rule and approaches $1$ for a perfect forecast. For labels,
-$q = 0.5 + 0.5\,(\mathrm{acc}-\mathrm{acc}_{\text{naive}})/(1-\mathrm{acc}_{\text{naive}})$, and for
-rankings the rank correlation is compared to the naive ranking (the exact formula is not
-published). Intervals are scored with the interval score \cite{gneiting}:
+forecast is as good as the naive rule and approaches $1$ for a perfect forecast. For labels and
+rankings, the accuracy or the rank correlation (rescaled to $[0,1]$) is mapped linearly so that $0$
+stays $0$, the naive rule scores $0.5$ and a perfect answer scores $1$. Intervals are scored with the interval score \cite{gneiting}:
 \begin{equation*}
 \mathrm{IS}_\alpha(l,u;y) = (u-l) + \tfrac{2}{\alpha}(l-y)\,\mathbb{1}[y<l] + \tfrac{2}{\alpha}(y-u)\,\mathbb{1}[y>u],\qquad \alpha=0.1.
 \end{equation*}
@@ -102,8 +101,9 @@ twenty times the distance to the interval on top. So narrow intervals pay off, b
 right. The interval quality is anchored in the same way as the point quality,
 $q_{\text{interval}} = \mathrm{IS}_{\text{naive}}/(\mathrm{IS}_{\text{naive}}+\mathrm{IS})$. The
 score of a question is $0.7\,q + 0.3\min(q_{\text{interval}}, \max(0.5, q))$ (only $q$ for pure
-label questions), so a good interval cannot make up for a bad point forecast. The score is
-multiplied by a penalty if a quote is contradicted by the documents. The final leaderboard shows
+label questions), so a good interval cannot make up for a bad point forecast. Each quote that the
+organizers' checks find false, for example because the cited passage contradicts it, costs a share
+of the question score. The final leaderboard shows
 $-0.27 + 1.27$ times the mean question score plus $0.25$ times a grade for the reasons. This grade
 was not published, so we cannot convert our 0.4857 back to the question scale: without the reasons
 term it would be 0.595, with a reasons grade of 0.5 about 0.50, which is the naive level.
@@ -125,8 +125,9 @@ Otherwise, each entity gets up to 44{,}000 characters of excerpts, selected by B
 the spread a random walk would produce over the forecast horizon. The prompt gives the naive value
 as a starting point. For growth targets, it asks for the level first, and code then computes the
 growth from it. We send the same prompts repeatedly, first at temperature 0 and then at 0.7, as
-long as time and budget allow. On average, an entity collects between 4 and 21 answers, depending
-on the question; questions with many entities get fewer answers per entity.
+long as time and budget allow. If the documents fit in full, one prompt covers all entities, and
+each entity collects 16 to 21 answers on average. Otherwise, the prompts cover single entities or
+small groups, and each entity collects 4 to 8.
 
 \paragraph{Aggregation.}
 For each entity, code takes the weighted median of the proposed points and the majority vote of the
@@ -155,7 +156,7 @@ Code searches each quote the model proposes in its document, after normalising w
 Unicode forms. If the quote is found, we output the original passage with its exact offsets;
 otherwise, the quote is dropped. This way, every submitted quote is a real substring of a document.
 However, this does not guarantee that the quote supports the forecast. After the forecast is fixed,
-a final call writes the reasons; if it fails, it is retried once. A scheduler keeps eight calls
+up to three calls, two at a time, write the reasons, and the most complete reply is kept. A scheduler keeps eight calls
 running at the same time. If an entity gets no answer at all, it falls back to its last value,
 which never happened in our runs.
 
@@ -238,8 +239,8 @@ absolute error of the growth forecast from 19.4 to 9.3 percentage points.
 \subsection{Interval calibration}
 \label{sec:calibration}
 
-A 90\% interval should contain the outcome nine out of ten times. After pooling and the
-random-walk floor, but before widening, our intervals only do so in 56\% of cases on average across
+After pooling and the random-walk floor, but before widening, our 90\% intervals contain the
+outcome in only 56\% of cases on average across
 questions (Fig.~\ref{fig:coverage}). This is consistent with the interval overconfidence reported
 for other models \cite{fermieval,quantsight}.
 
@@ -267,11 +268,11 @@ score, but no outcome falls inside: yields rose by 57 to 113 basis points, while
 \subsection{Quotes and a failure case}
 \label{sec:failures}
 
-The organizers check that each cited passage entails the claim text \cite{guide}. Since our claims
-are the quoted passages themselves, they pass this check by design. However, a real quote is not
+The organizers mark a quote as false if, for example, its cited passage contradicts it or it
+contains a figure the passage does not carry \cite{guide}. Since our quotes are the cited passages
+themselves, they pass these checks by design. However, a real quote is not
 necessarily a relevant one. We randomly drew 30 of the 154 quotes from one run and had an LLM
-(Claude) rate whether each quote supports its forecast; the ratings and their reasons are in the
-repository. Half of them (15/30, 95\% interval 0.33--0.67) give evidence that
+(Claude) rate whether each quote supports its forecast. Half of them (15/30, 95\% interval 0.33--0.67) give evidence that
 relates to the forecast, such as the entity's latest print or past revisions. Thirteen are generic:
 table headers, boilerplate from filings or commentary that is reused across entities. Two point
 against the forecast. One of them shows Yellow Corp.\ with \$6.7 million of borrowing headroom next
@@ -300,11 +301,10 @@ organizers retired the practice questions because their outcomes may be in the m
 data. (4) Each question has only three to twelve entities, so the per-question numbers are noisy.
 
 \paragraph{Code and data.}
-Our repository contains the submitted container \texttt{vector-rc23-629bc4c} and its source code
-\cite{artifact}. Following the agent-native research artifact approach \cite{liu2026ara}, it also
-documents the experiment lineage, including discarded options and failed runs, and the rule behind
-each design choice. For this report, we added the practice outcomes with their sources, the three
-fresh runs with every model call, and the scripts that compute each number in
+Our repository \cite{artifact} contains the submitted container \texttt{vector-rc23-629bc4c}, its
+source code and, following the agent-native research artifact approach \cite{liu2026ara}, the
+experiment lineage with discarded options and failed runs. It also holds the practice outcomes with
+their sources, the three fresh runs with every model call, and the scripts behind each number in
 \S\ref{sec:results}. We used coding assistants.
 
 \footnotesize\setlength{\bibsep}{0.5pt plus 0.5pt}
