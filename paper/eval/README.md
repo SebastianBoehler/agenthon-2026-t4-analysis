@@ -40,4 +40,4 @@ To produce new runs, put `OPENROUTER_API_KEY` in the repository's git-ignored `.
   (`../../docs/experiment-lineage.md`). All practice-question results are therefore in-sample.
 - Naive references in `evaluate.py` are our reimplementation. For credit events and macro
   revisions they differ from the organizers' naive rule; the report uses the organizers' values.
-- Quote ratings are a first pass and are confirmed by us before publication.
+- Quote ratings were made by an LLM (Claude), each with a one-line reason; they are not hand-checked.

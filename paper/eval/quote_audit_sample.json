@@ -5,7 +5,7 @@
   "points against": "passage argues for a different value or label"
  },
  "sampling": "30 of 154 claims in run1, random.Random(0).shuffle",
- "rated_by": "first pass by Claude; we confirm each rating",
+ "rated_by": "Claude (LLM), not hand-checked",
  "claims": [
   {
    "unit": "t4-cotpos-202411-us10",

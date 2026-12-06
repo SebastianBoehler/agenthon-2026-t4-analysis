@@ -11,7 +11,7 @@
 \definecolor{method}{HTML}{0F4D92}
 \definecolor{baseline}{HTML}{B64342}
 
-\title{Evidence-Grounded Financial Prediction\\ Under a Fixed Inference Budget}
+\title{Financial Forecasting from Documents\\ Under a Fixed Inference Budget}
 \author{Sebastian B\"ohler\\
 University of T\"ubingen\\
 \texttt{s.boehler@student.uni-tuebingen.de}}
@@ -32,11 +32,12 @@ with the same language model and budget. Our agent asks the model the same
 question several times and combines the answers in code: the median for the point forecast, a vote
 for labels, and the spread of the answers, widened by a fixed factor, for the interval. Quotes are
 only kept if they appear word for word in the documents. On ten public practice questions, the
-official scores of our submission are above the organizers' naive rule on nine and equal to it on
-one. Pooling the answers lowers the interval score (lower is better) by 27\% compared to a single
-answer. Before widening, the pooled 90\% intervals contain the outcome in only 56\% of cases on
-average; widening raises this to 77\%. However, widening does not help when the point forecast
-itself is far off, for example for yield changes after the July 2022 FOMC meeting.
+official scores of our submission are above the organizers' naive rule on nine and at the naive
+level on one. In fresh runs on these questions, which we also used for tuning, pooling lowers the
+interval score (lower is better) by 27\% compared to a single answer. Widening raises the share of
+outcomes inside the 90\% intervals from 56\% to 77\% and lowers the interval score by 9\% when the
+factor is chosen without the question being scored. It cannot fix a point forecast that is far off,
+as for yield changes after the July 2022 FOMC meeting.
 \end{abstract}
 
 %=====================================================================
@@ -57,17 +58,18 @@ agent is provided with a table of three to twelve companies or economic series a
 published up to a cutoff date. For every row, it has to return a point forecast, a label or rank, a
 90\% interval and verbatim quotes as evidence. All teams are provided with the same
 organizer-hosted model under the same budget, so score differences reflect differences in
-approaches, not different model choices. One question, for example, asks for the October 2024
-monthly change of eleven CPI components, such as gasoline or shelter, given the price reports up to
-that month.
+approaches, not different model choices. For example, one question asks for the October 2024
+change of eleven CPI components, such as gasoline.
 
+\begin{samepage}
 We placed 2nd of 63 with a final score of 0.4857, 0.0035 behind the winner. This report describes
 the submitted system and measures what each part contributes. We contribute:
 \begin{enumerate}[leftmargin=1.4em,itemsep=0pt,topsep=2pt]
   \item a description of the agent, in which the model proposes and code decides (\S\ref{sec:system});
-  \item an ablation on the ten public practice questions showing that, of the parts we tested, pooling repeated answers gives the largest gain (\S\ref{sec:ablation});
-  \item a calibration analysis: before widening, 90\% intervals contain about half of the outcomes; a fixed widening raises this, and the misses that remain come from point forecasts that are far off (\S\ref{sec:calibration}).
+  \item an ablation showing that, of the parts we tested, pooling repeated answers gives the largest gain (\S\ref{sec:ablation});
+  \item a calibration analysis: widening raises the share of outcomes inside the 90\% intervals from 56\% to 77\%, and most remaining misses (27 of 37) come from point forecasts that are far off (\S\ref{sec:calibration}).
 \end{enumerate}
+\end{samepage}
 
 %=====================================================================
 \section{Task and scoring}
@@ -84,8 +86,9 @@ quotes with character offsets into a document. It can also add up to three short
 question. The model is Nemotron 3 Super, with a limit of 25 calls and 600 seconds per question.
 Our agent uses at most 24 calls and keeps one in reserve.
 
-All scores are measured against a naive rule that is declared for each question, usually the last
-observed value or ``no change''. For regression, the point quality is
+All scores are measured against a naive rule for each question, usually the last observed value
+or ``no change''. The organizers publish only the rule for regression, so the naive values in
+Table~\ref{tab:perquestion} are our own version unless marked. For regression, the point quality is
 $q = \mathrm{MAE}_{\text{naive}}/(\mathrm{MAE}_{\text{naive}}+\mathrm{MAE})$. It is $0.5$ when the
 forecast is as good as the naive rule and approaches $1$ for a perfect forecast. For labels,
 $q = 0.5 + 0.5\,(\mathrm{acc}-\mathrm{acc}_{\text{naive}})/(1-\mathrm{acc}_{\text{naive}})$, and for
@@ -98,11 +101,12 @@ In words: you always pay the width of the interval, and if the outcome falls out
 twenty times the distance to the interval on top. So narrow intervals pay off, but only if they are
 right. The interval quality is anchored in the same way as the point quality,
 $q_{\text{interval}} = \mathrm{IS}_{\text{naive}}/(\mathrm{IS}_{\text{naive}}+\mathrm{IS})$. The
-score of a question is $0.7\,q + 0.3\,q_{\text{interval}}$ (only $q$ for pure label questions) and
-is multiplied by a penalty if a quote is contradicted by the documents. In the final round, a grade
-for the reasons is added. The public leaderboard shows $-0.27 + 1.27$ times the mean question
-score. Our 0.4857 therefore corresponds to 0.595 on the question scale, which is above the naive
-0.5, assuming the final round uses the same conversion as the development round.
+score of a question is $0.7\,q + 0.3\min(q_{\text{interval}}, \max(0.5, q))$ (only $q$ for pure
+label questions), so a good interval cannot make up for a bad point forecast. The score is
+multiplied by a penalty if a quote is contradicted by the documents. The final leaderboard shows
+$-0.27 + 1.27$ times the mean question score plus $0.25$ times a grade for the reasons. This grade
+was not published, so we cannot convert our 0.4857 back to the question scale: without the reasons
+term it would be 0.595, with a reasons grade of 0.5 about 0.50, which is the naive level.
 
 %=====================================================================
 \section{System}
@@ -175,9 +179,10 @@ this ordering is more than noise.
 
 In the official development scores, the submitted container is above 0.5 (the naive level) on nine
 of the ten practice questions and at 0.498 on the tenth, Treasury auction demand
-(Table~\ref{tab:perquestion}). The mean is 0.65. The highest scores are on the label and ranking
-questions (0.75--0.86) and on CPI components (0.62, Fig.~\ref{fig:example}). Bank EPS growth, macro
-revisions and both FOMC questions are within 0.08 of naive. In our fresh runs, the forecasts for
+(Table~\ref{tab:perquestion}). The mean is 0.65. The highest scores are on EPS direction,
+post-earnings reactions, futures positioning and credit events (0.75--0.86) and on CPI components
+(0.62, Fig.~\ref{fig:example}). Bank EPS growth, macro revisions and both FOMC questions are within
+0.09 of naive. In our fresh runs, the forecasts for
 the 2024 FOMC question are worse than predicting no change (MAE 73.7 against 69.8\,bp). On credit
 events, the fresh runs get 5.7 of 8 correct on average, which is below the naive 6 of 8, while the
 submitted container scored 7 of 8.
@@ -216,10 +221,10 @@ Post-earnings reaction & class. & 3 & 0.79 & accuracy & 0.78 (0.67--1.00) & 0.00
 We re-scored the logged model answers of the three fresh
 runs with parts of the system removed. Pooling has the largest effect. Compared to the average
 single answer, it lowers the interval score by 27\% (geometric mean; lower on all nine numeric
-questions) and the absolute error by 9\% (lower on six of nine).
+questions, by 4 to 77\%, median 12\%) and the absolute error by 9\% (lower on six of nine). Much of
+the average comes from futures positioning; without it, the reductions are 15\% and 3\%.
 
-With four answers, the interval
-score is already within 6\% of its value with nine. We see two reasons for the gain: the pooled
+With four answers, the interval score is on average already within 6\% of its value with nine. We see two reasons for the gain: the pooled
 interval gets wider where the answers disagree, and the median is not moved by single outlying
 answers.
 
@@ -241,7 +246,8 @@ for other models \cite{fermieval,quantsight}.
 \begin{figure}[t]
 \centering
 \includegraphics[width=\linewidth]{figures/coverage.pdf}
-\caption{Share of outcomes inside the 90\% interval, before and after widening (three runs pooled).}
+\caption{Share of outcomes inside the 90\% interval, before and after widening (in-sample). $n$
+counts entities times three runs; the runs give similar answers, so these are not independent.}
 \label{fig:coverage}
 \end{figure}
 
@@ -250,19 +256,22 @@ runs, take the factor that minimises the mean log interval score over the seven 
 whose first published values are documented. Applied to the fresh runs, the same rule gives 1.8
 (2.0 over all nine questions). Widening raises the average coverage to 77\% and lowers the interval
 score by 20\% (geometric mean; lower on six of nine questions). If the factor for each question is
-chosen only on the other questions, the reduction is 9\% (lower on seven of nine). Widening makes
-the interval score worse on auction demand, bank EPS and futures positioning. There, every outcome
-already falls inside the widened interval, so the extra width only adds cost. It also cannot help
-on the 2022 FOMC question: yields rose by 57 to 113 basis points, while the forecasts were 5 to 25.
-This is a failure of the point forecast, which widening cannot fix.
+chosen only on the other questions, the reduction is 9\% (lower on seven of nine). Most of the gain
+comes from the two FOMC questions. Without them, the reduction is 3\%, and widening is worse on
+three of seven: auction demand, bank EPS and futures positioning. There, the intervals before
+widening already contained 62 to 79\% of the outcomes and the misses were small, so the extra width
+costs more than the penalties it saves. On the 2022 FOMC question, widening halves the interval
+score, but no outcome falls inside: yields rose by 57 to 113 basis points, while the forecasts were
+5 to 25. This is a failure of the point forecast, which widening cannot fix.
 
 \subsection{Quotes and a failure case}
 \label{sec:failures}
 
 The organizers check that each cited passage entails the claim text \cite{guide}. Since our claims
 are the quoted passages themselves, they pass this check by design. However, a real quote is not
-necessarily a relevant one. We randomly drew 30 of the 154 quotes from one run and rated whether
-each quote supports its forecast. Half of them (15/30, 95\% interval 0.33--0.67) give evidence that
+necessarily a relevant one. We randomly drew 30 of the 154 quotes from one run and had an LLM
+(Claude) rate whether each quote supports its forecast; the ratings and their reasons are in the
+repository. Half of them (15/30, 95\% interval 0.33--0.67) give evidence that
 relates to the forecast, such as the entity's latest print or past revisions. Thirteen are generic:
 table headers, boilerplate from filings or commentary that is reused across entities. Two point
 against the forecast. One of them shows Yellow Corp.\ with \$6.7 million of borrowing headroom next
